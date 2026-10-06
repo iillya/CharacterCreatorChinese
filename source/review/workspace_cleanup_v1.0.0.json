@@ -1,0 +1,54 @@
+{
+  "time": "2026-09-26T15:55:10.6233066+08:00",
+  "root": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator",
+  "removed_files": 61,
+  "removed_bytes": 42571770.0,
+  "targets": [
+    {
+      "path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\obj",
+      "files": 5,
+      "bytes": 2847278.0
+    },
+    {
+      "path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\tests",
+      "files": 18,
+      "bytes": 8462445.0
+    },
+    {
+      "path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\launcher-smoke",
+      "files": 19,
+      "bytes": 28248153.0
+    },
+    {
+      "path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\crash",
+      "files": 16,
+      "bytes": 2753404.0
+    },
+    {
+      "path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\inno\\support.obj",
+      "files": 1,
+      "bytes": 258002.0
+    },
+    {
+      "path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\inno\\support.lib",
+      "files": 1,
+      "bytes": 1716.0
+    },
+    {
+      "path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\inno\\support.exp",
+      "files": 1,
+      "bytes": 772.0
+    }
+  ],
+  "retained": [
+    "dist\\CharacterCreatorChineseInstaller.exe",
+    "build\\out",
+    "build\\inno\\manifest.json",
+    "build\\inno\\support.dll",
+    "build\\extraction",
+    "source",
+    "icon",
+    "performance reproduction inputs",
+    "build\\release-audit\\hook_at_reported_crash.dll"
+  ]
+}

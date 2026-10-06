@@ -1,0 +1,228 @@
+=== build ===
+hook.cpp
+  正在创建库 C:\Users\win10\Desktop\Chinese\CharacterCreator\build\obj\hook.lib 和对象 C:\Users\win10\Desktop\Chinese\CharacterCreator\build\obj\hook.exp
+launcher.cpp
+support.cpp
+  正在创建库 C:\Users\win10\Desktop\Chinese\CharacterCreator\source\..\build\inno\support.lib 和对象 C:\Users\win10\Desktop\Chinese\CharacterCreator\source\..\build\inno\support.exp
+Inno Setup 7 Command-Line Compiler
+Copyright (C) 1997-2026 Jordan Russell. All rights reserved.
+Portions Copyright (C) 2000-2026 Martijn Laan. All rights reserved.
+Portions Copyright (C) 2001-2004 Alex Yackimoff. All rights reserved.
+https://www.innosetup.com
+
+Compiler engine version: Inno Setup 7.1.0
+Non-commercial use only
+
+Preprocessing
+   Reading file: C:\Users\win10\Desktop\Chinese\_ThirdParty\InnoSetup\7.1.0\ISPPBuiltins.iss
+   Line 71: Including file: C:\Users\win10\Desktop\Chinese\CharacterCreator\build\inno\package-5py33y71\payload.iss
+   Reading file: C:\Users\win10\Desktop\Chinese\CharacterCreator\build\inno\package-5py33y71\payload.iss
+   Line 90: Including file: C:\Users\win10\Desktop\Chinese\CharacterCreator\build\inno\package-5py33y71\payload-code.iss
+   Reading file: C:\Users\win10\Desktop\Chinese\CharacterCreator\build\inno\package-5py33y71\payload-code.iss
+   Line 191: Including file: C:\Users\win10\Desktop\Chinese\CharacterCreator\source\inno\cleanup.iss
+   Reading file: C:\Users\win10\Desktop\Chinese\CharacterCreator\source\inno\cleanup.iss
+   Line 192: Including file: C:\Users\win10\Desktop\Chinese\CharacterCreator\source\inno\association.iss
+   Reading file: C:\Users\win10\Desktop\Chinese\CharacterCreator\source\inno\association.iss
+Parsing [Setup] section, line 13
+Parsing [Setup] section, line 14
+Parsing [Setup] section, line 15
+Parsing [Setup] section, line 16
+Parsing [Setup] section, line 17
+Parsing [Setup] section, line 18
+Parsing [Setup] section, line 19
+Parsing [Setup] section, line 20
+Parsing [Setup] section, line 21
+Parsing [Setup] section, line 22
+Parsing [Setup] section, line 23
+Parsing [Setup] section, line 24
+Parsing [Setup] section, line 25
+Parsing [Setup] section, line 26
+Parsing [Setup] section, line 27
+Parsing [Setup] section, line 28
+Parsing [Setup] section, line 29
+Parsing [Setup] section, line 30
+Parsing [Setup] section, line 31
+Parsing [Setup] section, line 32
+Parsing [Setup] section, line 33
+Parsing [Setup] section, line 34
+Parsing [Setup] section, line 35
+Parsing [Setup] section, line 36
+Parsing [Setup] section, line 37
+Parsing [Setup] section, line 38
+Parsing [Setup] section, line 39
+Parsing [Setup] section, line 40
+Parsing [Setup] section, line 41
+Parsing [Setup] section, line 42
+Parsing [Setup] section, line 43
+Parsing [Setup] section, line 44
+Parsing [Setup] section, line 48
+Reading file (WizardImageFile)
+Reading file (WizardSmallImageFile)
+Preparing Setup program executable
+   Verification successful
+   Updating icons and style (SetupCustomStyle.e64)
+   Updating version info (SetupCustomStyle.e64)
+Determining language code pages
+Parsing [Languages] section, line 52
+   Reading file: C:\Users\win10\Desktop\Chinese\_ThirdParty\InnoSetup\7.1.0\Languages\ChineseSimplified.isl
+   Messages in script file
+Reading default messages from Default.isl
+Parsing [Languages] section, line 52
+   Reading file: C:\Users\win10\Desktop\Chinese\_ThirdParty\InnoSetup\7.1.0\Languages\ChineseSimplified.isl
+Parsing [LangOptions], [Messages], and [CustomMessages] sections
+   Messages in script file
+Reading [Code] section
+Parsing [Tasks] section, line 63
+Parsing [Tasks] section, line 64
+Parsing [Tasks] section, line 65
+Parsing [Icons] section, line 75
+Parsing [Icons] section, line 76
+Parsing [Files] section, line 70
+Parsing [Files] section, line 1 of C:\Users\win10\Desktop\Chinese\CharacterCreator\build\inno\package-5py33y71\payload.iss
+Parsing [Files] section, line 2 of C:\Users\win10\Desktop\Chinese\CharacterCreator\build\inno\package-5py33y71\payload.iss
+Parsing [Files] section, line 3 of C:\Users\win10\Desktop\Chinese\CharacterCreator\build\inno\package-5py33y71\payload.iss
+Parsing [Files] section, line 4 of C:\Users\win10\Desktop\Chinese\CharacterCreator\build\inno\package-5py33y71\payload.iss
+Parsing [Files] section, line 5 of C:\Users\win10\Desktop\Chinese\CharacterCreator\build\inno\package-5py33y71\payload.iss
+Parsing [Files] section, line 6 of C:\Users\win10\Desktop\Chinese\CharacterCreator\build\inno\package-5py33y71\payload.iss
+Compiling [Code] section
+Creating setup files
+   Verification successful
+   Updating icons (Setup.exe)
+   Compressing: \\?\C:\Users\win10\Desktop\Chinese\CharacterCreator\build\inno\support.dll
+   Compressing: \\?\C:\Users\win10\Desktop\Chinese\CharacterCreator\icon\charactercreator.ico
+   Compressing: \\?\C:\Users\win10\Desktop\Chinese\CharacterCreator\build\out\CharacterCreatorChineseHook.dll
+   Compressing: \\?\C:\Users\win10\Desktop\Chinese\CharacterCreator\build\out\CharacterCreatorChineseLauncher.exe
+   Compressing: \\?\C:\Users\win10\Desktop\Chinese\CharacterCreator\source\translations\dictionary_ui_zh.json
+   Compressing: \\?\C:\Users\win10\Desktop\Chinese\CharacterCreator\source\translations\dictionary_qm_zh.json
+   Compressing: \\?\C:\Users\win10\Desktop\Chinese\CharacterCreator\source\translations\dictionary_qt_source_zh.json
+   Compressing Setup program executable
+   Updating version info (Setup.exe)
+   Updating manifest (Setup.exe)
+
+
+Successful compile (1.469 sec). Resulting Setup program filename is:
+C:\Users\win10\Desktop\Chinese\CharacterCreator\build\inno\package-5py33y71\CharacterCreatorChineseInstaller.exe
+Built Inno Setup package: C:\Users\win10\Desktop\Chinese\CharacterCreator\dist\CharacterCreatorChineseInstaller.exe
+
+=== run_compat ===
+compatibility.cpp
+family=1 imports=PASS
+family=1 imports=PASS
+family=0 imports=REJECTED
+family=0 imports=REJECTED
+family=0 imports=REJECTED
+family=0 imports=REJECTED
+PASS: missing Qt component
+PASS: mixed Qt component versions
+PASS: wrong Qt architecture
+
+=== run_launcher_smoke ===
+launcher_smoke.cpp
+late_metrics.cpp
+  正在创建库 C:\Users\win10\Desktop\Chinese\CharacterCreator\build\tests\late_metrics.lib 和对象 C:\Users\win10\Desktop\Chinese\CharacterCreator\build\tests\late_metrics.exp
+PASS: actual launcher/DLL, QML model/toggle and full-height content rendering on Qt 5.12.5
+PASS: actual launcher/DLL, QML model/toggle and full-height content rendering on Qt 5.15.2
+
+=== run_menu_bar ===
+menu_bar.cpp
+  正在创建库 C:\Users\win10\Desktop\Chinese\CharacterCreator\build\tests\menu_bar.lib 和对象 C:\Users\win10\Desktop\Chinese\CharacterCreator\build\tests\menu_bar.exp
+menu actions PASS
+translated width PASS
+explicit font length PASS
+background metrics PASS
+hotkey dialog layout PASS
+combo popup display PASS
+menu hover style PASS
+combo lazy initialization PASS
+native combo paint and values PASS
+button rendered alignment PASS
+Qt Quick model text PASS
+incremental Qt Quick lifecycle PASS
+visual-only Qt Quick attachment PASS
+batched imports and fallback PASS
+Qt Quick viewport geometry PASS
+content dynamic messages PASS
+wrapped panel label PASS
+shortcut priority PASS
+ambiguous elision PASS
+callback object lifetime PASS
+English mode menu lifecycle PASS
+menu actions PASS
+translated width PASS
+explicit font length PASS
+background metrics PASS
+hotkey dialog layout PASS
+combo popup display PASS
+menu hover style PASS
+combo lazy initialization PASS
+native combo paint and values PASS
+button rendered alignment PASS
+Qt Quick model text PASS
+incremental Qt Quick lifecycle PASS
+visual-only Qt Quick attachment PASS
+batched imports and fallback PASS
+Qt Quick viewport geometry PASS
+content dynamic messages PASS
+wrapped panel label PASS
+shortcut priority PASS
+ambiguous elision PASS
+callback object lifetime PASS
+English mode menu lifecycle PASS
+
+=== run_matching ===
+matching.cpp
+  正在创建库 C:\Users\win10\Desktop\Chinese\CharacterCreator\build\tests\matching.lib 和对象 C:\Users\win10\Desktop\Chinese\CharacterCreator\build\tests\matching.exp
+case separators and full-width letters PASS
+guarded resource typo PASS
+strict threshold boundary PASS
+critical words numbers and signs PASS
+paths markup expressions and length PASS
+ambiguous alias blocks fallback PASS
+different translations need margin PASS
+same translation candidates cooperate PASS
+disabled fuzzy mode PASS
+merged real catalog lookup PASS
+English mode bypasses cached fuzzy result PASS
+dictionary reload clears stale cache PASS
+Quick display model and live binding restore PASS
+resource context overrides UI term and restores English PASS
+clipped label cannot bypass ambiguous prefix guard PASS
+Qt 5.12.5, entries 10912, load 50.6912 ms, cold lookup 6.46 us, cached 20000 lookups 0.3709 ms
+case separators and full-width letters PASS
+guarded resource typo PASS
+strict threshold boundary PASS
+critical words numbers and signs PASS
+paths markup expressions and length PASS
+ambiguous alias blocks fallback PASS
+different translations need margin PASS
+same translation candidates cooperate PASS
+disabled fuzzy mode PASS
+merged real catalog lookup PASS
+English mode bypasses cached fuzzy result PASS
+dictionary reload clears stale cache PASS
+Quick display model and live binding restore PASS
+resource context overrides UI term and restores English PASS
+clipped label cannot bypass ambiguous prefix guard PASS
+Qt 5.15.2, entries 10912, load 37.8663 ms, cold lookup 6.05615 us, cached 20000 lookups 0.335 ms
+
+=== run_qt_source ===
+qt_source.cpp
+Malformed catalogs rejected; failed reload preserves dictionary: PASS
+bindingAfterExternalWrite=retained
+quickTextType=QQuickText
+quickTextSignal=textChanged(QString)
+quickTextSignals=2
+Qt Quick catalog translation and live toggle: PASS
+Malformed catalogs rejected; failed reload preserves dictionary: PASS
+bindingAfterExternalWrite=retained
+quickTextType=QQuickText
+quickTextSignal=textChanged(QString)
+quickTextSignals=2
+Qt Quick catalog translation and live toggle: PASS
+
+=== association ===
+PASS: absent
+PASS: previous
+PASS: later_change
+PASS: opt_out
+PASS: isolated association install/upgrade/restore and Unicode project path C:\Program Files\Reallusion\Character Creator 5\Bin64

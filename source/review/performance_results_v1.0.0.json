@@ -1,0 +1,42 @@
+{
+  "version": "1.0.0",
+  "date": "2026-09-26",
+  "compiler": "/O2 /MD /W4 /WX",
+  "groups": 7,
+  "statistic": "median",
+  "workload": "12 Qt Quick views, 300 text items and a small branch per view; child construction/event processing; production module refresh; 20000 cache lookups",
+  "before_source_sha256": "9a0c177959466d07e7c168457a4a9c7677886c67007c9986549eea5faeb9fbd0",
+  "after_source_sha256": "7b82f871ef54c1bdc21d5fd0b8647bf11668e9908b5a02b258fa97600c5c3911",
+  "results": [
+    {
+      "qt": "5.12.5",
+      "after": {
+        "qt": "5.12.5",
+        "quick_increment_ms": 0.006727,
+        "module_refresh_ms": 0.57992,
+        "lookup_20000_ms": 0.37455
+      },
+      "before": {
+        "qt": "5.12.5",
+        "quick_increment_ms": 4.29959,
+        "module_refresh_ms": 1.13991,
+        "lookup_20000_ms": 0.34951
+      }
+    },
+    {
+      "qt": "5.15.2",
+      "after": {
+        "qt": "5.15.2",
+        "quick_increment_ms": 0.007295,
+        "module_refresh_ms": 0.63571,
+        "lookup_20000_ms": 0.36501
+      },
+      "before": {
+        "qt": "5.15.2",
+        "quick_increment_ms": 3.852807,
+        "module_refresh_ms": 1.2389,
+        "lookup_20000_ms": 0.36439
+      }
+    }
+  ]
+}

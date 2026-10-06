@@ -1,0 +1,501 @@
+{
+  "qml_files_scanned": 263,
+  "source_messages": 741,
+  "translated_messages": 681,
+  "retained_format_brand_or_link_messages": 60,
+  "unresolved_messages": [],
+  "contexts": {
+    "AIContentManager": 3,
+    "CCCreateCloth": 29,
+    "CCCreateFaceHair": 22,
+    "CCCreateHair": 10,
+    "CCEditHighHeel": 1,
+    "CCEditNormal": 7,
+    "CCExportCurrentAvatarObj": 12,
+    "CCustomMorphRenameUi": 7,
+    "CategoryToolbar": 2,
+    "CharacterizeFullDummy": 2,
+    "CharacterizeLeftFootDummy": 1,
+    "CharacterizeLeftHandDummy": 2,
+    "CharacterizeNeckDummy": 1,
+    "CharacterizeRightFootDummy": 1,
+    "CharacterizeRightHandDummy": 1,
+    "CharacterizeSpineDummy": 1,
+    "Characterize_main": 35,
+    "ContentCell": 2,
+    "ContentDeveloper": 2,
+    "ContentPropertiesWidget": 16,
+    "ContentTagEditor": 1,
+    "ContentView": 7,
+    "CustomButtonMenubar": 3,
+    "DBExportPackDialog": 7,
+    "DBExportTagDialog": 7,
+    "DBImportLibraryOptionDialog": 3,
+    "DBImportTagDialog": 5,
+    "DBStatusMask": 6,
+    "DatabaseGonePopup": 6,
+    "DeploymentExportDialog": 1,
+    "DetailContentView": 15,
+    "DownloadingList": 2,
+    "Eula": 5,
+    "ExportBvhDialog": 28,
+    "ExportFacialHairFbx": 17,
+    "ExportFbxDialog": 75,
+    "ExportFbxOption": 45,
+    "FilteringTree": 3,
+    "FirstTimeUseMask": 5,
+    "FirstTimeUseMaskV2": 3,
+    "FromPack": 3,
+    "ImportFileNotSupportDialog": 2,
+    "ImportFileOptionDialog": 6,
+    "LODplug": 28,
+    "LoginMask": 5,
+    "MetadataEditor": 18,
+    "MovePackFiles": 9,
+    "PathsManagerListViewRect": 1,
+    "PosePreset": 4,
+    "ProgressDialog": 2,
+    "QmlString": 109,
+    "RLEditableComboBox": 1,
+    "RequestContentUpdate": 10,
+    "SaveOptionDialog": 11,
+    "SearchBox": 3,
+    "Settings": 21,
+    "SilentBakeSubstanceDlg": 4,
+    "SkinBoneListView": 2,
+    "SkinBoneTreeView": 2,
+    "SkinWeightDataTableView": 2,
+    "SkinWeightEditor": 50,
+    "SmartGallery": 8,
+    "StarterKit": 3,
+    "StyleCategory": 1,
+    "Suggestion": 1,
+    "SyncLocalContent": 5,
+    "TagEditor": 4,
+    "UploadActionEditor": 17,
+    "UploadReplaceItemDialog": 4,
+    "showlogUI": 4
+  },
+  "retained_messages": [
+    {
+      "context": "CCCreateCloth",
+      "source": "",
+      "display": [
+        ""
+      ]
+    },
+    {
+      "context": "CCCreateCloth",
+      "source": "Support *.ccCloth",
+      "display": [
+        "*.ccCloth"
+      ]
+    },
+    {
+      "context": "CCCreateCloth",
+      "source": " ",
+      "display": [
+        " "
+      ]
+    },
+    {
+      "context": "Characterize_main",
+      "source": "Human IK :",
+      "display": [
+        "HumanIK :"
+      ]
+    },
+    {
+      "context": "DBExportPackDialog",
+      "source": "[CM2Plugin]DB Export/Import How to hyperlink URL",
+      "display": [
+        "https://www.reallusion.com/linkcount/linkcount.aspx?lid=RLS18"
+      ]
+    },
+    {
+      "context": "DBExportTagDialog",
+      "source": "[CM2Plugin]DB Export/Import Know More hyperlink URL",
+      "display": [
+        "https://www.reallusion.com/linkcount/linkcount.aspx?lid=RLS19"
+      ]
+    },
+    {
+      "context": "DBImportTagDialog",
+      "source": "[CM2Plugin]DB Export/Import Know More hyperlink URL",
+      "display": [
+        "https://www.reallusion.com/linkcount/linkcount.aspx?lid=RLS17"
+      ]
+    },
+    {
+      "context": "ExportBvhDialog",
+      "source": "...",
+      "display": [
+        "..."
+      ]
+    },
+    {
+      "context": "ExportFacialHairFbx",
+      "source": "OpenGL ( Y+ )",
+      "display": [
+        "OpenGL ( Y+ )"
+      ]
+    },
+    {
+      "context": "ExportFacialHairFbx",
+      "source": "iClone / Maya / Blender",
+      "display": [
+        "iClone / Maya / Blender"
+      ]
+    },
+    {
+      "context": "ExportFacialHairFbx",
+      "source": "DirectX ( Y- )",
+      "display": [
+        "DirectX ( Y- )"
+      ]
+    },
+    {
+      "context": "ExportFacialHairFbx",
+      "source": "3ds Max",
+      "display": [
+        "3ds Max"
+      ]
+    },
+    {
+      "context": "ExportFbxDialog",
+      "source": "[link] EXPORT_FBX_MORE_UNITY",
+      "display": [
+        "https://www.reallusion.com/linkcount/linkcount.aspx?lid=CC4_019"
+      ]
+    },
+    {
+      "context": "ExportFbxDialog",
+      "source": "[link] EXPORT_FBX_MORE_UNREAL",
+      "display": [
+        "https://www.reallusion.com/linkcount/linkcount.aspx?lid=CC4_020"
+      ]
+    },
+    {
+      "context": "ExportFbxDialog",
+      "source": "Level 0",
+      "display": [
+        "SubD 0"
+      ]
+    },
+    {
+      "context": "ExportFbxDialog",
+      "source": "Level 1",
+      "display": [
+        "SubD 1"
+      ]
+    },
+    {
+      "context": "ExportFbxDialog",
+      "source": "Level 2",
+      "display": [
+        "SubD 2"
+      ]
+    },
+    {
+      "context": "ExportFbxDialog",
+      "source": "...",
+      "display": [
+        "..."
+      ]
+    },
+    {
+      "context": "ExportFbxOption",
+      "source": "X",
+      "display": [
+        "X"
+      ]
+    },
+    {
+      "context": "ExportFbxOption",
+      "source": "Y",
+      "display": [
+        "Y"
+      ]
+    },
+    {
+      "context": "ExportFbxOption",
+      "source": "Z",
+      "display": [
+        "Z"
+      ]
+    },
+    {
+      "context": "ExportFbxOption",
+      "source": "UDIM",
+      "display": [
+        "UDIM"
+      ]
+    },
+    {
+      "context": "ExportFbxOption",
+      "source": "OpenGL ( Y+ )",
+      "display": [
+        "OpenGL ( Y+ )"
+      ]
+    },
+    {
+      "context": "ExportFbxOption",
+      "source": "DirectX ( Y- )",
+      "display": [
+        "DirectX ( Y- )"
+      ]
+    },
+    {
+      "context": "ExportFbxOption",
+      "source": "iClone / Maya / Blender / Unity / Marmoset Toolbag",
+      "display": [
+        "iClone / Maya / Blender / Unity / Marmoset Toolbag"
+      ]
+    },
+    {
+      "context": "ExportFbxOption",
+      "source": "3ds Max / Unreal",
+      "display": [
+        "3ds Max / Unreal"
+      ]
+    },
+    {
+      "context": "ExportFbxOption",
+      "source": "Unity",
+      "display": [
+        "Unity"
+      ]
+    },
+    {
+      "context": "FilteringTree",
+      "source": " / ",
+      "display": [
+        " / "
+      ]
+    },
+    {
+      "context": "LODplug",
+      "source": "InstaLOD",
+      "display": [
+        "InstaLOD"
+      ]
+    },
+    {
+      "context": "LODplug",
+      "source": "Level 0",
+      "display": [
+        "SubD 0"
+      ]
+    },
+    {
+      "context": "LODplug",
+      "source": "Level 1",
+      "display": [
+        "SubD 1"
+      ]
+    },
+    {
+      "context": "LODplug",
+      "source": "Level 2",
+      "display": [
+        "SubD 2"
+      ]
+    },
+    {
+      "context": "LODplug",
+      "source": "1",
+      "display": [
+        "1"
+      ]
+    },
+    {
+      "context": "LODplug",
+      "source": "2",
+      "display": [
+        "2"
+      ]
+    },
+    {
+      "context": "LODplug",
+      "source": "3",
+      "display": [
+        "3"
+      ]
+    },
+    {
+      "context": "LODplug",
+      "source": "4",
+      "display": [
+        "4"
+      ]
+    },
+    {
+      "context": "LODplug",
+      "source": "5",
+      "display": [
+        "5"
+      ]
+    },
+    {
+      "context": "QmlString",
+      "source": "[CM2Plugin]what include IC URL",
+      "display": [
+        "https://www.reallusion.com/linkcount/linkcount.aspx?lid=RLS15"
+      ]
+    },
+    {
+      "context": "QmlString",
+      "source": "[CM2Plugin]what include CC URL",
+      "display": [
+        "https://www.reallusion.com/linkcount/linkcount.aspx?lid=RLS16"
+      ]
+    },
+    {
+      "context": "QmlString",
+      "source": "[CM2Plugin]what include CTA URL",
+      "display": [
+        "https://www.reallusion.com/linkcount/linkcount.aspx?lid=RLS16_CTA"
+      ]
+    },
+    {
+      "context": "QmlString",
+      "source": "[CM2Plugin]Url",
+      "display": [
+        "URL"
+      ]
+    },
+    {
+      "context": "QmlString",
+      "source": "[CM2Plugin]AI Content",
+      "display": [
+        "AI Studio"
+      ]
+    },
+    {
+      "context": "QmlString",
+      "source": "[CM2Plugin] Deep Search MoreInfo Linkcount",
+      "display": [
+        "https://www.reallusion.com/linkcount/linkcount.aspx?lid=RLSS05_CC"
+      ]
+    },
+    {
+      "context": "QmlString",
+      "source": "[CM2Plugin] Deep Search Tutorial Linkcount",
+      "display": [
+        "https://www.reallusion.com/linkcount/linkcount.aspx?lid=RLSS06_CC"
+      ]
+    },
+    {
+      "context": "QmlString",
+      "source": "[CM2Plugin] Deep Search Manual Linkcount",
+      "display": [
+        "https://www.reallusion.com/linkcount/linkcount.aspx?lid=RLSS04"
+      ]
+    },
+    {
+      "context": "QmlString",
+      "source": "[CM2Plugin] General Search MoreInfo Linkcount",
+      "display": [
+        "https://www.reallusion.com/linkcount/linkcount.aspx?lid=RLSS02_CC"
+      ]
+    },
+    {
+      "context": "QmlString",
+      "source": "[CM2Plugin] General Search Tutorial Linkcount",
+      "display": [
+        "https://www.reallusion.com/linkcount/linkcount.aspx?lid=RLSS03_CC"
+      ]
+    },
+    {
+      "context": "QmlString",
+      "source": "[CM2Plugin] General Search Manual Linkcount",
+      "display": [
+        "https://www.reallusion.com/linkcount/linkcount.aspx?lid=RLSS01"
+      ]
+    },
+    {
+      "context": "QmlString",
+      "source": "[CM2Plugin] https://www.reallusion.com/",
+      "display": [
+        "https://www.reallusion.com/linkcount/linkcount.aspx?lid=RLSS09"
+      ]
+    },
+    {
+      "context": "RLEditableComboBox",
+      "source": "...",
+      "display": [
+        "..."
+      ]
+    },
+    {
+      "context": "Settings",
+      "source": "[CM2Plugin]Library hyperlink URL",
+      "display": [
+        "https://www.reallusion.com/linkcount/linkcount.aspx?lid=RLS14"
+      ]
+    },
+    {
+      "context": "SkinWeightEditor",
+      "source": " ",
+      "display": [
+        " "
+      ]
+    },
+    {
+      "context": "SkinWeightEditor",
+      "source": "0",
+      "display": [
+        "0"
+      ]
+    },
+    {
+      "context": "SkinWeightEditor",
+      "source": ".1",
+      "display": [
+        ".1"
+      ]
+    },
+    {
+      "context": "SkinWeightEditor",
+      "source": ".25",
+      "display": [
+        ".25"
+      ]
+    },
+    {
+      "context": "SkinWeightEditor",
+      "source": ".5",
+      "display": [
+        ".5"
+      ]
+    },
+    {
+      "context": "SkinWeightEditor",
+      "source": ".75",
+      "display": [
+        ".75"
+      ]
+    },
+    {
+      "context": "SkinWeightEditor",
+      "source": ".9",
+      "display": [
+        ".9"
+      ]
+    },
+    {
+      "context": "SkinWeightEditor",
+      "source": "1",
+      "display": [
+        "1"
+      ]
+    },
+    {
+      "context": "showlogUI",
+      "source": "#",
+      "display": [
+        "#"
+      ]
+    }
+  ]
+}

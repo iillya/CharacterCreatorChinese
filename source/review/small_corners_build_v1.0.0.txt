@@ -1,0 +1,104 @@
+hook.cpp
+  正在创建库 C:\Users\win10\Desktop\Chinese\CharacterCreator\build\obj\hook.lib 和对象 C:\Users\win10\Desktop\Chinese\CharacterCreator\build\obj\hook.exp
+launcher.cpp
+support.cpp
+  正在创建库 C:\Users\win10\Desktop\Chinese\CharacterCreator\source\..\build\inno\support.lib 和对象 C:\Users\win10\Desktop\Chinese\CharacterCreator\source\..\build\inno\support.exp
+Inno Setup 7 Command-Line Compiler
+Copyright (C) 1997-2026 Jordan Russell. All rights reserved.
+Portions Copyright (C) 2000-2026 Martijn Laan. All rights reserved.
+Portions Copyright (C) 2001-2004 Alex Yackimoff. All rights reserved.
+https://www.innosetup.com
+
+Compiler engine version: Inno Setup 7.1.0
+Non-commercial use only
+
+Preprocessing
+   Reading file: C:\Users\win10\Desktop\Chinese\_ThirdParty\InnoSetup\7.1.0\ISPPBuiltins.iss
+   Line 71: Including file: C:\Users\win10\Desktop\Chinese\CharacterCreator\build\inno\package-6j_s83l3\payload.iss
+   Reading file: C:\Users\win10\Desktop\Chinese\CharacterCreator\build\inno\package-6j_s83l3\payload.iss
+   Line 90: Including file: C:\Users\win10\Desktop\Chinese\CharacterCreator\build\inno\package-6j_s83l3\payload-code.iss
+   Reading file: C:\Users\win10\Desktop\Chinese\CharacterCreator\build\inno\package-6j_s83l3\payload-code.iss
+   Line 191: Including file: C:\Users\win10\Desktop\Chinese\CharacterCreator\source\inno\cleanup.iss
+   Reading file: C:\Users\win10\Desktop\Chinese\CharacterCreator\source\inno\cleanup.iss
+   Line 192: Including file: C:\Users\win10\Desktop\Chinese\CharacterCreator\source\inno\association.iss
+   Reading file: C:\Users\win10\Desktop\Chinese\CharacterCreator\source\inno\association.iss
+Parsing [Setup] section, line 13
+Parsing [Setup] section, line 14
+Parsing [Setup] section, line 15
+Parsing [Setup] section, line 16
+Parsing [Setup] section, line 17
+Parsing [Setup] section, line 18
+Parsing [Setup] section, line 19
+Parsing [Setup] section, line 20
+Parsing [Setup] section, line 21
+Parsing [Setup] section, line 22
+Parsing [Setup] section, line 23
+Parsing [Setup] section, line 24
+Parsing [Setup] section, line 25
+Parsing [Setup] section, line 26
+Parsing [Setup] section, line 27
+Parsing [Setup] section, line 28
+Parsing [Setup] section, line 29
+Parsing [Setup] section, line 30
+Parsing [Setup] section, line 31
+Parsing [Setup] section, line 32
+Parsing [Setup] section, line 33
+Parsing [Setup] section, line 34
+Parsing [Setup] section, line 35
+Parsing [Setup] section, line 36
+Parsing [Setup] section, line 37
+Parsing [Setup] section, line 38
+Parsing [Setup] section, line 39
+Parsing [Setup] section, line 40
+Parsing [Setup] section, line 41
+Parsing [Setup] section, line 42
+Parsing [Setup] section, line 43
+Parsing [Setup] section, line 44
+Parsing [Setup] section, line 48
+Reading file (WizardImageFile)
+Reading file (WizardSmallImageFile)
+Preparing Setup program executable
+   Verification successful
+   Updating icons and style (SetupCustomStyle.e64)
+   Updating version info (SetupCustomStyle.e64)
+Determining language code pages
+Parsing [Languages] section, line 52
+   Reading file: C:\Users\win10\Desktop\Chinese\_ThirdParty\InnoSetup\7.1.0\Languages\ChineseSimplified.isl
+   Messages in script file
+Reading default messages from Default.isl
+Parsing [Languages] section, line 52
+   Reading file: C:\Users\win10\Desktop\Chinese\_ThirdParty\InnoSetup\7.1.0\Languages\ChineseSimplified.isl
+Parsing [LangOptions], [Messages], and [CustomMessages] sections
+   Messages in script file
+Reading [Code] section
+Parsing [Tasks] section, line 63
+Parsing [Tasks] section, line 64
+Parsing [Tasks] section, line 65
+Parsing [Icons] section, line 75
+Parsing [Icons] section, line 76
+Parsing [Files] section, line 70
+Parsing [Files] section, line 1 of C:\Users\win10\Desktop\Chinese\CharacterCreator\build\inno\package-6j_s83l3\payload.iss
+Parsing [Files] section, line 2 of C:\Users\win10\Desktop\Chinese\CharacterCreator\build\inno\package-6j_s83l3\payload.iss
+Parsing [Files] section, line 3 of C:\Users\win10\Desktop\Chinese\CharacterCreator\build\inno\package-6j_s83l3\payload.iss
+Parsing [Files] section, line 4 of C:\Users\win10\Desktop\Chinese\CharacterCreator\build\inno\package-6j_s83l3\payload.iss
+Parsing [Files] section, line 5 of C:\Users\win10\Desktop\Chinese\CharacterCreator\build\inno\package-6j_s83l3\payload.iss
+Parsing [Files] section, line 6 of C:\Users\win10\Desktop\Chinese\CharacterCreator\build\inno\package-6j_s83l3\payload.iss
+Compiling [Code] section
+Creating setup files
+   Verification successful
+   Updating icons (Setup.exe)
+   Compressing: \\?\C:\Users\win10\Desktop\Chinese\CharacterCreator\build\inno\support.dll
+   Compressing: \\?\C:\Users\win10\Desktop\Chinese\CharacterCreator\icon\charactercreator.ico
+   Compressing: \\?\C:\Users\win10\Desktop\Chinese\CharacterCreator\build\out\CharacterCreatorChineseHook.dll
+   Compressing: \\?\C:\Users\win10\Desktop\Chinese\CharacterCreator\build\out\CharacterCreatorChineseLauncher.exe
+   Compressing: \\?\C:\Users\win10\Desktop\Chinese\CharacterCreator\source\translations\dictionary_ui_zh.json
+   Compressing: \\?\C:\Users\win10\Desktop\Chinese\CharacterCreator\source\translations\dictionary_qm_zh.json
+   Compressing: \\?\C:\Users\win10\Desktop\Chinese\CharacterCreator\source\translations\dictionary_qt_source_zh.json
+   Compressing Setup program executable
+   Updating version info (Setup.exe)
+   Updating manifest (Setup.exe)
+
+
+Successful compile (1.172 sec). Resulting Setup program filename is:
+C:\Users\win10\Desktop\Chinese\CharacterCreator\build\inno\package-6j_s83l3\CharacterCreatorChineseInstaller.exe
+Built Inno Setup package: C:\Users\win10\Desktop\Chinese\CharacterCreator\dist\CharacterCreatorChineseInstaller.exe

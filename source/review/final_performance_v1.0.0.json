@@ -1,0 +1,315 @@
+{
+  "version": "1.0.0",
+  "groups": 7,
+  "workload": "12 Quick views with 300 labels each; incremental lifecycle, module refresh, 20000 cached lookups; memory deltas are fixture-specific",
+  "baseline_sha256": "2be9a050fb11cbeb6ed2771c2770681a25a49296451c9b894c7686da3b247d71",
+  "source_sha256": "4f7f5dbc5f3b17a45684b00136498b4f7dae71ef6fc41dbeeb47814c25bef5ba",
+  "results": [
+    {
+      "qt": "5.12.5",
+      "median": {
+        "before": {
+          "quick_increment_ms": 0.008088,
+          "module_refresh_ms": 0.71809,
+          "lookup_20000_ms": 0.35379,
+          "dictionary_load_ms": 37.2786,
+          "dictionary_private_bytes": 8601600,
+          "views_private_bytes": 109154304
+        },
+        "after": {
+          "quick_increment_ms": 0.008082,
+          "module_refresh_ms": 0.72821,
+          "lookup_20000_ms": 0.34488,
+          "dictionary_load_ms": 37.0428,
+          "dictionary_private_bytes": 8507392,
+          "views_private_bytes": 109129728
+        }
+      },
+      "samples": {
+        "before": [
+          {
+            "qt": "5.12.5",
+            "quick_increment_ms": 0.016753,
+            "module_refresh_ms": 0.73967,
+            "lookup_20000_ms": 0.3594,
+            "dictionary_load_ms": 35.8864,
+            "dictionary_private_bytes": 8433664,
+            "views_private_bytes": 109031424
+          },
+          {
+            "qt": "5.12.5",
+            "quick_increment_ms": 0.008088,
+            "module_refresh_ms": 0.72047,
+            "lookup_20000_ms": 0.35539,
+            "dictionary_load_ms": 38.3624,
+            "dictionary_private_bytes": 8663040,
+            "views_private_bytes": 109207552
+          },
+          {
+            "qt": "5.12.5",
+            "quick_increment_ms": 0.007798,
+            "module_refresh_ms": 0.73048,
+            "lookup_20000_ms": 0.35379,
+            "dictionary_load_ms": 37.8888,
+            "dictionary_private_bytes": 8601600,
+            "views_private_bytes": 109006848
+          },
+          {
+            "qt": "5.12.5",
+            "quick_increment_ms": 0.007783,
+            "module_refresh_ms": 0.69897,
+            "lookup_20000_ms": 0.3323,
+            "dictionary_load_ms": 36.191,
+            "dictionary_private_bytes": 8626176,
+            "views_private_bytes": 109154304
+          },
+          {
+            "qt": "5.12.5",
+            "quick_increment_ms": 0.0076,
+            "module_refresh_ms": 0.71809,
+            "lookup_20000_ms": 0.3386,
+            "dictionary_load_ms": 35.7092,
+            "dictionary_private_bytes": 8609792,
+            "views_private_bytes": 109060096
+          },
+          {
+            "qt": "5.12.5",
+            "quick_increment_ms": 0.011718,
+            "module_refresh_ms": 0.68616,
+            "lookup_20000_ms": 0.32892,
+            "dictionary_load_ms": 37.2786,
+            "dictionary_private_bytes": 8511488,
+            "views_private_bytes": 109264896
+          },
+          {
+            "qt": "5.12.5",
+            "quick_increment_ms": 0.00857,
+            "module_refresh_ms": 0.6004,
+            "lookup_20000_ms": 0.35944,
+            "dictionary_load_ms": 37.983,
+            "dictionary_private_bytes": 8589312,
+            "views_private_bytes": 109563904
+          }
+        ],
+        "after": [
+          {
+            "qt": "5.12.5",
+            "quick_increment_ms": 0.00847,
+            "module_refresh_ms": 0.70693,
+            "lookup_20000_ms": 0.34521,
+            "dictionary_load_ms": 37.6666,
+            "dictionary_private_bytes": 8613888,
+            "views_private_bytes": 109117440
+          },
+          {
+            "qt": "5.12.5",
+            "quick_increment_ms": 0.008085,
+            "module_refresh_ms": 0.7574,
+            "lookup_20000_ms": 0.31883,
+            "dictionary_load_ms": 37.7007,
+            "dictionary_private_bytes": 8507392,
+            "views_private_bytes": 109129728
+          },
+          {
+            "qt": "5.12.5",
+            "quick_increment_ms": 0.008495,
+            "module_refresh_ms": 0.72821,
+            "lookup_20000_ms": 0.34065,
+            "dictionary_load_ms": 36.6385,
+            "dictionary_private_bytes": 8630272,
+            "views_private_bytes": 108863488
+          },
+          {
+            "qt": "5.12.5",
+            "quick_increment_ms": 0.00773,
+            "module_refresh_ms": 0.72571,
+            "lookup_20000_ms": 0.34217,
+            "dictionary_load_ms": 37.0428,
+            "dictionary_private_bytes": 8503296,
+            "views_private_bytes": 109359104
+          },
+          {
+            "qt": "5.12.5",
+            "quick_increment_ms": 0.007915,
+            "module_refresh_ms": 0.75832,
+            "lookup_20000_ms": 0.34527,
+            "dictionary_load_ms": 35.8556,
+            "dictionary_private_bytes": 8368128,
+            "views_private_bytes": 109465600
+          },
+          {
+            "qt": "5.12.5",
+            "quick_increment_ms": 0.00775,
+            "module_refresh_ms": 0.73119,
+            "lookup_20000_ms": 0.34488,
+            "dictionary_load_ms": 41.6657,
+            "dictionary_private_bytes": 8589312,
+            "views_private_bytes": 109043712
+          },
+          {
+            "qt": "5.12.5",
+            "quick_increment_ms": 0.008082,
+            "module_refresh_ms": 0.71855,
+            "lookup_20000_ms": 0.34531,
+            "dictionary_load_ms": 35.974,
+            "dictionary_private_bytes": 8470528,
+            "views_private_bytes": 109498368
+          }
+        ]
+      }
+    },
+    {
+      "qt": "5.15.2",
+      "median": {
+        "before": {
+          "quick_increment_ms": 0.00851,
+          "module_refresh_ms": 0.64246,
+          "lookup_20000_ms": 0.34771,
+          "dictionary_load_ms": 38.3572,
+          "dictionary_private_bytes": 8478720,
+          "views_private_bytes": 206483456
+        },
+        "after": {
+          "quick_increment_ms": 0.009442,
+          "module_refresh_ms": 0.64462,
+          "lookup_20000_ms": 0.34585,
+          "dictionary_load_ms": 38.1316,
+          "dictionary_private_bytes": 8536064,
+          "views_private_bytes": 206409728
+        }
+      },
+      "samples": {
+        "before": [
+          {
+            "qt": "5.15.2",
+            "quick_increment_ms": 0.008698,
+            "module_refresh_ms": 0.64246,
+            "lookup_20000_ms": 0.39159,
+            "dictionary_load_ms": 38.6498,
+            "dictionary_private_bytes": 8577024,
+            "views_private_bytes": 206512128
+          },
+          {
+            "qt": "5.15.2",
+            "quick_increment_ms": 0.00851,
+            "module_refresh_ms": 0.6461,
+            "lookup_20000_ms": 0.35168,
+            "dictionary_load_ms": 38.8822,
+            "dictionary_private_bytes": 8495104,
+            "views_private_bytes": 206872576
+          },
+          {
+            "qt": "5.15.2",
+            "quick_increment_ms": 0.00847,
+            "module_refresh_ms": 0.75282,
+            "lookup_20000_ms": 0.34771,
+            "dictionary_load_ms": 38.3572,
+            "dictionary_private_bytes": 8302592,
+            "views_private_bytes": 206352384
+          },
+          {
+            "qt": "5.15.2",
+            "quick_increment_ms": 0.008382,
+            "module_refresh_ms": 0.6447,
+            "lookup_20000_ms": 0.3589,
+            "dictionary_load_ms": 37.8595,
+            "dictionary_private_bytes": 8437760,
+            "views_private_bytes": 206446592
+          },
+          {
+            "qt": "5.15.2",
+            "quick_increment_ms": 0.008457,
+            "module_refresh_ms": 0.62996,
+            "lookup_20000_ms": 0.34071,
+            "dictionary_load_ms": 37.746,
+            "dictionary_private_bytes": 8470528,
+            "views_private_bytes": 206131200
+          },
+          {
+            "qt": "5.15.2",
+            "quick_increment_ms": 0.00974,
+            "module_refresh_ms": 0.60956,
+            "lookup_20000_ms": 0.33881,
+            "dictionary_load_ms": 39.8336,
+            "dictionary_private_bytes": 8478720,
+            "views_private_bytes": 206483456
+          },
+          {
+            "qt": "5.15.2",
+            "quick_increment_ms": 0.008945,
+            "module_refresh_ms": 0.62592,
+            "lookup_20000_ms": 0.34111,
+            "dictionary_load_ms": 37.8802,
+            "dictionary_private_bytes": 8585216,
+            "views_private_bytes": 206704640
+          }
+        ],
+        "after": [
+          {
+            "qt": "5.15.2",
+            "quick_increment_ms": 0.01249,
+            "module_refresh_ms": 0.77331,
+            "lookup_20000_ms": 0.35139,
+            "dictionary_load_ms": 38.2658,
+            "dictionary_private_bytes": 8404992,
+            "views_private_bytes": 206811136
+          },
+          {
+            "qt": "5.15.2",
+            "quick_increment_ms": 0.030307,
+            "module_refresh_ms": 0.65181,
+            "lookup_20000_ms": 0.34585,
+            "dictionary_load_ms": 37.5822,
+            "dictionary_private_bytes": 8536064,
+            "views_private_bytes": 206245888
+          },
+          {
+            "qt": "5.15.2",
+            "quick_increment_ms": 0.01036,
+            "module_refresh_ms": 0.63737,
+            "lookup_20000_ms": 0.33664,
+            "dictionary_load_ms": 37.7782,
+            "dictionary_private_bytes": 8507392,
+            "views_private_bytes": 206618624
+          },
+          {
+            "qt": "5.15.2",
+            "quick_increment_ms": 0.0088,
+            "module_refresh_ms": 0.64938,
+            "lookup_20000_ms": 0.35235,
+            "dictionary_load_ms": 38.1316,
+            "dictionary_private_bytes": 8540160,
+            "views_private_bytes": 206675968
+          },
+          {
+            "qt": "5.15.2",
+            "quick_increment_ms": 0.009442,
+            "module_refresh_ms": 0.63893,
+            "lookup_20000_ms": 0.33543,
+            "dictionary_load_ms": 38.4891,
+            "dictionary_private_bytes": 8450048,
+            "views_private_bytes": 206278656
+          },
+          {
+            "qt": "5.15.2",
+            "quick_increment_ms": 0.008515,
+            "module_refresh_ms": 0.64462,
+            "lookup_20000_ms": 0.35168,
+            "dictionary_load_ms": 37.2662,
+            "dictionary_private_bytes": 8585216,
+            "views_private_bytes": 206295040
+          },
+          {
+            "qt": "5.15.2",
+            "quick_increment_ms": 0.008837,
+            "module_refresh_ms": 0.63921,
+            "lookup_20000_ms": 0.33338,
+            "dictionary_load_ms": 38.6064,
+            "dictionary_private_bytes": 8552448,
+            "views_private_bytes": 206409728
+          }
+        ]
+      }
+    }
+  ]
+}

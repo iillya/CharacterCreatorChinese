@@ -1,0 +1,419 @@
+Crash stack
+module C:\Program Files\Reallusion\Character Creator 5\Bin64\Qt5Core.dll image bytes 6019848 symbols 7ffdce640000 error 0
+module C:\Program Files\Reallusion\Character Creator 5\Bin64\ChineseLauncher\CharacterCreatorChineseHook.dll image bytes 576000 symbols 7ffdbea70000 error 0
+thread 41568 exception 0xc0000409 param0 0x7
+Qt5Core.dll+0x20578 {nearest export ?qmljsDebugArgumentsString@QCoreApplicationPrivate@@QEAA?AVQString@@XZ+0x98} [0x7ffdce660578]
+00 sp=0x3c380bf450 Qt5Core.dll+0x20578 {nearest export ?qmljsDebugArgumentsString@QCoreApplicationPrivate@@QEAA?AVQString@@XZ+0x98} [0x7ffdce660578]
+01 sp=0x3c380bf480 Qt5Core.dll+0x1e7cd {nearest export ?fatal@QMessageLogger@@QEBAXPEBDZZ+0x6d} [0x7ffdce65e7cd]
+02 sp=0x3c380bf4e0 Qt5Core.dll+0x23cbe {nearest export ??1QThread@@UEAA@XZ+0xde} [0x7ffdce663cbe]
+03 sp=0x3c380bf540 Qt5Core.dll+0x28560 {nearest export ??_FQThreadPool@@QEAAXXZ+0x60} [0x7ffdce668560]
+04 sp=0x3c380bf570 Qt5Core.dll+0x23d4d {nearest export ??1QThread@@UEAA@XZ+0x16d} [0x7ffdce663d4d]
+05 sp=0x3c380bf5a0 Qt5Core.dll+0x24211 {nearest export ?currentThread@QThread@@SAPEAV1@XZ+0x41} [0x7ffdce664211]
+06 sp=0x3c380bf5d0 Qt5Core.dll+0x1f2454 {nearest export ??1QObjectPrivate@@UEAA@XZ+0xf4} [0x7ffdce832454]
+07 sp=0x3c380bf620 Qt5Core.dll+0x219783 {nearest export ??1QEventDispatcherWin32Private@@UEAA@XZ+0x2e3} [0x7ffdce859783]
+08 sp=0x3c380bf650 Qt5Core.dll+0x1f2300 {nearest export ??1QObject@@UEAA@XZ+0x530} [0x7ffdce832300]
+09 sp=0x3c380bf720 Qt5Core.dll+0x2196ed {nearest export ??1QEventDispatcherWin32Private@@UEAA@XZ+0x24d} [0x7ffdce8596ed]
+10 sp=0x3c380bf750 Qt5Core.dll+0x252de {nearest export ?currentThreadId@QThread@@SAPEAXXZ+0x15e} [0x7ffdce6652de]
+11 sp=0x3c380bf790 Qt5Core.dll+0x25ffb {nearest export ?start@QThread@@QEAAXW4Priority@1@@Z+0x36b} [0x7ffdce665ffb]
+12 sp=0x3c380bf7c0 kernel32.dll+0x2e8d7 {nearest export BaseThreadInitThunk+0x17} [0x7ffee928e8d7]
+13 sp=0x3c380bf7f0 ntdll.dll+0x8c53c {nearest export RtlUserThreadStart+0x2c} [0x7ffee974c53c]
+
+
+Previous unrelated paint stack
+module C:\Program Files\Reallusion\Character Creator 5\Bin64\Qt5Core.dll image bytes 6019848 symbols 7ffdcdbf0000 error 0
+module C:\Program Files\Reallusion\Character Creator 5\Bin64\ChineseLauncher\CharacterCreatorChineseHook.dll image bytes 576000 symbols 7ffdc0f60000 error 0
+thread 38060 exception 0xc0000005 param0 0x0
+Qt5Gui.dll+0x38330a {nearest export ?newFallbackSurface@QRhiGles2InitParams@@SAPEAVQOffscreenSurface@@AEBVQSurfaceFormat@@@Z+0x1818a} [0x7ffdc522330a]
+00 sp=0x5e2c3c8860 Qt5Gui.dll+0x38330a {nearest export ?newFallbackSurface@QRhiGles2InitParams@@SAPEAVQOffscreenSurface@@AEBVQSurfaceFormat@@@Z+0x1818a} [0x7ffdc522330a]
+01 sp=0x5e2c3c89b0 Qt5Gui.dll+0x22f1f6 {nearest export ?drawImage@QRasterPaintEngine@@UEAAXAEBVQRectF@@AEBVQImage@@0V?$QFlags@W4ImageConversionFlag@Qt@@@@@Z+0xec6} [0x7ffdc50cf1f6]
+02 sp=0x5e2c3c8c80 Qt5Gui.dll+0x22e2f7 {nearest export ?drawImage@QRasterPaintEngine@@UEAAXAEBVQPointF@@AEBVQImage@@@Z+0x3b7} [0x7ffdc50ce2f7]
+03 sp=0x5e2c3c8d80 Qt5Gui.dll+0x22ff1e {nearest export ?drawPixmap@QRasterPaintEngine@@UEAAXAEBVQPointF@@AEBVQPixmap@@@Z+0x16e} [0x7ffdc50cff1e]
+04 sp=0x5e2c3c8e30 Qt5Gui.dll+0x23e896 {nearest export ?drawPixmap@QPainter@@QEAAXAEBVQPointF@@AEBVQPixmap@@@Z+0x66} [0x7ffdc50de896]
+05 sp=0x5e2c3c8ef0 Qt5Gui.dll+0x783e {nearest export ?drawPixmap@QPainter@@QEAAXHHAEBVQPixmap@@@Z+0x2e} [0x7ffdc4ea783e]
+06 sp=0x5e2c3c8f30 RLQtCustomWidgetPluginU.dll+0x4ddd9 {nearest export ?paintEvent@QStartEndIndicatorWidget@@MEAAXPEAVQPaintEvent@@@Z+0x49} [0x7ffdc085ddd9]
+07 sp=0x5e2c3c8f70 Qt5Widgets.dll+0x37c5a {nearest export ?event@QWidget@@MEAA_NPEAVQEvent@@@Z+0x57a} [0x7ffdc4447c5a]
+08 sp=0x5e2c3c9000 Qt5Widgets.dll+0x14980 {nearest export ?notify_helper@QApplicationPrivate@@QEAA_NPEAVQObject@@PEAVQEvent@@@Z+0x110} [0x7ffdc4424980]
+09 sp=0x5e2c3c9030 Qt5Widgets.dll+0x13a03 {nearest export ?notify@QApplication@@UEAA_NPEAVQObject@@PEAVQEvent@@@Z+0x18b3} [0x7ffdc4423a03]
+10 sp=0x5e2c3c9570 Qt5Core.dll+0x1d1e2a {nearest export ?notifyInternal2@QCoreApplication@@CA_NPEAVQObject@@PEAVQEvent@@@Z+0xba} [0x7ffdcddc1e2a]
+11 sp=0x5e2c3c95e0 Qt5Widgets.dll+0x3726e {nearest export ?drawWidget@QWidgetPrivate@@QEAAXPEAVQPaintDevice@@AEBVQRegion@@AEBVQPoint@@V?$QFlags@W4DrawWidgetFlag@QWidgetPrivate@@@@PEAVQPainter@@PEAVQWidgetRepaintManager@@@Z+0xb4e} [0x7ffdc444726e]
+12 sp=0x5e2c3c97a0 Qt5Widgets.dll+0x3d227 {nearest export ?paintSiblingsRecursive@QWidgetPrivate@@QEAAXPEAVQPaintDevice@@AEBV?$QList@PEAVQObject@@@@HAEBVQRegion@@AEBVQPoint@@V?$QFlags@W4DrawWidgetFlag@QWidgetPrivate@@@@PEAVQPainter@@PEAVQWidgetRepaintManager@@@Z+0x387} [0x7ffdc444d227]
+13 sp=0x5e2c3c98c0 Qt5Widgets.dll+0x3d155 {nearest export ?paintSiblingsRecursive@QWidgetPrivate@@QEAAXPEAVQPaintDevice@@AEBV?$QList@PEAVQObject@@@@HAEBVQRegion@@AEBVQPoint@@V?$QFlags@W4DrawWidgetFlag@QWidgetPrivate@@@@PEAVQPainter@@PEAVQWidgetRepaintManager@@@Z+0x2b5} [0x7ffdc444d155]
+14 sp=0x5e2c3c99e0 Qt5Widgets.dll+0x373c7 {nearest export ?drawWidget@QWidgetPrivate@@QEAAXPEAVQPaintDevice@@AEBVQRegion@@AEBVQPoint@@V?$QFlags@W4DrawWidgetFlag@QWidgetPrivate@@@@PEAVQPainter@@PEAVQWidgetRepaintManager@@@Z+0xca7} [0x7ffdc44473c7]
+15 sp=0x5e2c3c9ba0 Qt5Widgets.dll+0x3d227 {nearest export ?paintSiblingsRecursive@QWidgetPrivate@@QEAAXPEAVQPaintDevice@@AEBV?$QList@PEAVQObject@@@@HAEBVQRegion@@AEBVQPoint@@V?$QFlags@W4DrawWidgetFlag@QWidgetPrivate@@@@PEAVQPainter@@PEAVQWidgetRepaintManager@@@Z+0x387} [0x7ffdc444d227]
+16 sp=0x5e2c3c9cc0 Qt5Widgets.dll+0x373c7 {nearest export ?drawWidget@QWidgetPrivate@@QEAAXPEAVQPaintDevice@@AEBVQRegion@@AEBVQPoint@@V?$QFlags@W4DrawWidgetFlag@QWidgetPrivate@@@@PEAVQPainter@@PEAVQWidgetRepaintManager@@@Z+0xca7} [0x7ffdc44473c7]
+17 sp=0x5e2c3c9e80 Qt5Widgets.dll+0x3d227 {nearest export ?paintSiblingsRecursive@QWidgetPrivate@@QEAAXPEAVQPaintDevice@@AEBV?$QList@PEAVQObject@@@@HAEBVQRegion@@AEBVQPoint@@V?$QFlags@W4DrawWidgetFlag@QWidgetPrivate@@@@PEAVQPainter@@PEAVQWidgetRepaintManager@@@Z+0x387} [0x7ffdc444d227]
+18 sp=0x5e2c3c9fa0 Qt5Widgets.dll+0x373c7 {nearest export ?drawWidget@QWidgetPrivate@@QEAAXPEAVQPaintDevice@@AEBVQRegion@@AEBVQPoint@@V?$QFlags@W4DrawWidgetFlag@QWidgetPrivate@@@@PEAVQPainter@@PEAVQWidgetRepaintManager@@@Z+0xca7} [0x7ffdc44473c7]
+19 sp=0x5e2c3ca160 Qt5Widgets.dll+0x3d227 {nearest export ?paintSiblingsRecursive@QWidgetPrivate@@QEAAXPEAVQPaintDevice@@AEBV?$QList@PEAVQObject@@@@HAEBVQRegion@@AEBVQPoint@@V?$QFlags@W4DrawWidgetFlag@QWidgetPrivate@@@@PEAVQPainter@@PEAVQWidgetRepaintManager@@@Z+0x387} [0x7ffdc444d227]
+20 sp=0x5e2c3ca280 Qt5Widgets.dll+0x373c7 {nearest export ?drawWidget@QWidgetPrivate@@QEAAXPEAVQPaintDevice@@AEBVQRegion@@AEBVQPoint@@V?$QFlags@W4DrawWidgetFlag@QWidgetPrivate@@@@PEAVQPainter@@PEAVQWidgetRepaintManager@@@Z+0xca7} [0x7ffdc44473c7]
+21 sp=0x5e2c3ca440 Qt5Widgets.dll+0x3d227 {nearest export ?paintSiblingsRecursive@QWidgetPrivate@@QEAAXPEAVQPaintDevice@@AEBV?$QList@PEAVQObject@@@@HAEBVQRegion@@AEBVQPoint@@V?$QFlags@W4DrawWidgetFlag@QWidgetPrivate@@@@PEAVQPainter@@PEAVQWidgetRepaintManager@@@Z+0x387} [0x7ffdc444d227]
+22 sp=0x5e2c3ca560 Qt5Widgets.dll+0x3d155 {nearest export ?paintSiblingsRecursive@QWidgetPrivate@@QEAAXPEAVQPaintDevice@@AEBV?$QList@PEAVQObject@@@@HAEBVQRegion@@AEBVQPoint@@V?$QFlags@W4DrawWidgetFlag@QWidgetPrivate@@@@PEAVQPainter@@PEAVQWidgetRepaintManager@@@Z+0x2b5} [0x7ffdc444d155]
+23 sp=0x5e2c3ca680 Qt5Widgets.dll+0x373c7 {nearest export ?drawWidget@QWidgetPrivate@@QEAAXPEAVQPaintDevice@@AEBVQRegion@@AEBVQPoint@@V?$QFlags@W4DrawWidgetFlag@QWidgetPrivate@@@@PEAVQPainter@@PEAVQWidgetRepaintManager@@@Z+0xca7} [0x7ffdc44473c7]
+24 sp=0x5e2c3ca840 Qt5Widgets.dll+0x3d227 {nearest export ?paintSiblingsRecursive@QWidgetPrivate@@QEAAXPEAVQPaintDevice@@AEBV?$QList@PEAVQObject@@@@HAEBVQRegion@@AEBVQPoint@@V?$QFlags@W4DrawWidgetFlag@QWidgetPrivate@@@@PEAVQPainter@@PEAVQWidgetRepaintManager@@@Z+0x387} [0x7ffdc444d227]
+25 sp=0x5e2c3ca960 Qt5Widgets.dll+0x3d155 {nearest export ?paintSiblingsRecursive@QWidgetPrivate@@QEAAXPEAVQPaintDevice@@AEBV?$QList@PEAVQObject@@@@HAEBVQRegion@@AEBVQPoint@@V?$QFlags@W4DrawWidgetFlag@QWidgetPrivate@@@@PEAVQPainter@@PEAVQWidgetRepaintManager@@@Z+0x2b5} [0x7ffdc444d155]
+26 sp=0x5e2c3caa80 Qt5Widgets.dll+0x3d155 {nearest export ?paintSiblingsRecursive@QWidgetPrivate@@QEAAXPEAVQPaintDevice@@AEBV?$QList@PEAVQObject@@@@HAEBVQRegion@@AEBVQPoint@@V?$QFlags@W4DrawWidgetFlag@QWidgetPrivate@@@@PEAVQPainter@@PEAVQWidgetRepaintManager@@@Z+0x2b5} [0x7ffdc444d155]
+27 sp=0x5e2c3caba0 Qt5Widgets.dll+0x3d155 {nearest export ?paintSiblingsRecursive@QWidgetPrivate@@QEAAXPEAVQPaintDevice@@AEBV?$QList@PEAVQObject@@@@HAEBVQRegion@@AEBVQPoint@@V?$QFlags@W4DrawWidgetFlag@QWidgetPrivate@@@@PEAVQPainter@@PEAVQWidgetRepaintManager@@@Z+0x2b5} [0x7ffdc444d155]
+28 sp=0x5e2c3cacc0 Qt5Widgets.dll+0x3d155 {nearest export ?paintSiblingsRecursive@QWidgetPrivate@@QEAAXPEAVQPaintDevice@@AEBV?$QList@PEAVQObject@@@@HAEBVQRegion@@AEBVQPoint@@V?$QFlags@W4DrawWidgetFlag@QWidgetPrivate@@@@PEAVQPainter@@PEAVQWidgetRepaintManager@@@Z+0x2b5} [0x7ffdc444d155]
+29 sp=0x5e2c3cade0 Qt5Widgets.dll+0x373c7 {nearest export ?drawWidget@QWidgetPrivate@@QEAAXPEAVQPaintDevice@@AEBVQRegion@@AEBVQPoint@@V?$QFlags@W4DrawWidgetFlag@QWidgetPrivate@@@@PEAVQPainter@@PEAVQWidgetRepaintManager@@@Z+0xca7} [0x7ffdc44473c7]
+30 sp=0x5e2c3cafa0 Qt5Widgets.dll+0x1f6a6 {nearest export ?moveRect@QWidgetPrivate@@QEAAXAEBVQRect@@HH@Z+0x1be6} [0x7ffdc442f6a6]
+31 sp=0x5e2c3cb2e0 Qt5Widgets.dll+0x3808f {nearest export ?event@QWidget@@MEAA_NPEAVQEvent@@@Z+0x9af} [0x7ffdc444808f]
+32 sp=0x5e2c3cb370 Qt5Widgets.dll+0x14980 {nearest export ?notify_helper@QApplicationPrivate@@QEAA_NPEAVQObject@@PEAVQEvent@@@Z+0x110} [0x7ffdc4424980]
+33 sp=0x5e2c3cb3a0 Qt5Widgets.dll+0x13a03 {nearest export ?notify@QApplication@@UEAA_NPEAVQObject@@PEAVQEvent@@@Z+0x18b3} [0x7ffdc4423a03]
+34 sp=0x5e2c3cb8e0 Qt5Core.dll+0x1d1e2a {nearest export ?notifyInternal2@QCoreApplication@@CA_NPEAVQObject@@PEAVQEvent@@@Z+0xba} [0x7ffdcddc1e2a]
+35 sp=0x5e2c3cb950 Qt5Widgets.dll+0x20486 {nearest export ?scrollRect@QWidgetPrivate@@QEAAXAEBVQRect@@HH@Z+0x796} [0x7ffdc4430486]
+36 sp=0x5e2c3cb9e0 Qt5Widgets.dll+0x1af02 {nearest export ?windowIcon@QApplication@@SA?AVQIcon@@XZ+0x15b2} [0x7ffdc442af02]
+37 sp=0x5e2c3cbaf0 Qt5Widgets.dll+0x40aa4 {nearest export ?repaint@QWidget@@QEAAXXZ+0x94} [0x7ffdc4450aa4]
+38 sp=0x5e2c3cbb40 CCBasics.dll+0x15bd9e {nearest export ?tr@CBasicPlugin@IC@@SA?AVQString@@PEBD0H@Z+0xe920e} [0x7ffdbf52bd9e]
+39 sp=0x5e2c3cbb70 Qt5Widgets.dll+0x37c91 {nearest export ?event@QWidget@@MEAA_NPEAVQEvent@@@Z+0x5b1} [0x7ffdc4447c91]
+40 sp=0x5e2c3cbc00 Qt5Widgets.dll+0x106176 {nearest export ?event@QDockWidget@@MEAA_NPEAVQEvent@@@Z+0x526} [0x7ffdc4516176]
+41 sp=0x5e2c3cbc70 Qt5Widgets.dll+0x14980 {nearest export ?notify_helper@QApplicationPrivate@@QEAA_NPEAVQObject@@PEAVQEvent@@@Z+0x110} [0x7ffdc4424980]
+42 sp=0x5e2c3cbca0 Qt5Widgets.dll+0x13a03 {nearest export ?notify@QApplication@@UEAA_NPEAVQObject@@PEAVQEvent@@@Z+0x18b3} [0x7ffdc4423a03]
+43 sp=0x5e2c3cc1e0 Qt5Core.dll+0x1d1e2a {nearest export ?notifyInternal2@QCoreApplication@@CA_NPEAVQObject@@PEAVQEvent@@@Z+0xba} [0x7ffdcddc1e2a]
+44 sp=0x5e2c3cc250 Qt5Widgets.dll+0x44993 {nearest export ?setGeometry_sys@QWidgetPrivate@@QEAAXHHHH_N@Z+0x613} [0x7ffdc4454993]
+45 sp=0x5e2c3cc330 Qt5Widgets.dll+0x44214 {nearest export ?setGeometry@QWidget@@QEAAXAEBVQRect@@@Z+0x94} [0x7ffdc4454214]
+46 sp=0x5e2c3cc3a0 Qt5Widgets.dll+0x3f18a {nearest export ?qt_static_metacall@QWidget@@CAXPEAVQObject@@W4Call@QMetaObject@@HPEAPEAX@Z+0xb5a} [0x7ffdc444f18a]
+47 sp=0x5e2c3cc430 Qt5Widgets.dll+0x3e046 {nearest export ?qt_metacall@QWidget@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z+0x96} [0x7ffdc444e046]
+48 sp=0x5e2c3cc460 Qt5Widgets.dll+0x107761 {nearest export ?qt_metacall@QDockWidget@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z+0x21} [0x7ffdc4517761]
+49 sp=0x5e2c3cc490 ICPluginQt.dll+0xdc42 {nearest export ?qt_metacall@CDockWidgetCommon@IC@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z+0x22} [0x7ffdd16bdc42]
+50 sp=0x5e2c3cc4c0 ICPluginQt.dll+0xdde1 {nearest export ?qt_metacall@CPluginDockWidget@IC@@UEAAHW4Call@QMetaObject@@HPEAPEAX@Z+0x21} [0x7ffdd16bdde1]
+51 sp=0x5e2c3cc4f0 Qt5Core.dll+0x13ef6 {nearest export ?updateCurrentValue@QPropertyAnimation@@MEAAXAEBVQVariant@@@Z+0xb6} [0x7ffdcdc03ef6]
+52 sp=0x5e2c3cc550 Qt5Core.dll+0x117d1 {nearest export ?qt_metacast@QVariantAnimation@@UEAAPEAXPEBD@Z+0x5e1} [0x7ffdcdc017d1]
+53 sp=0x5e2c3cc620 Qt5Core.dll+0x14655 {nearest export ?updateState@QPropertyAnimation@@MEAAXW4State@QAbstractAnimation@@0@Z+0x465} [0x7ffdcdc04655]
+54 sp=0x5e2c3cc730 Qt5Core.dll+0xbb81 {nearest export ?setSlowdownFactor@QUnifiedTimer@@QEAAXN@Z+0x231} [0x7ffdcdbfbb81]
+55 sp=0x5e2c3cc8c0 Qt5Widgets.dll+0xddc34 {nearest export ?tr@QFocusFrame@@SA?AVQString@@PEBD0H@Z+0xa14} [0x7ffdc44edc34]
+56 sp=0x5e2c3cc9a0 Qt5Widgets.dll+0x10a5b8 {nearest export ?wmSupportsNativeWindowDeco@QDockWidgetLayout@@SA_NXZ+0x1278} [0x7ffdc451a5b8]
+57 sp=0x5e2c3cca20 Qt5Widgets.dll+0x10a38c {nearest export ?wmSupportsNativeWindowDeco@QDockWidgetLayout@@SA_NXZ+0x104c} [0x7ffdc451a38c]
+58 sp=0x5e2c3cca50 Qt5Widgets.dll+0x1393df {nearest export ??1QTabBarPrivate@@UEAA@XZ+0x239f} [0x7ffdc45493df]
+59 sp=0x5e2c3ccb10 Qt5Widgets.dll+0x13f006 {nearest export ?isAnimated@QTabBarPrivate@@QEBA_NXZ+0x2586} [0x7ffdc454f006]
+60 sp=0x5e2c3ccb60 Qt5Widgets.dll+0x13551b {nearest export ?restoreState@QMainWindow@@QEAA_NAEBVQByteArray@@H@Z+0x9b} [0x7ffdc454551b]
+61 sp=0x5e2c3ccbc0 CharacterCreator.exe+0xea29d8 {nearest export PyInit_emb+0xec338} [0x7ff6757329d8]
+62 sp=0x5e2c3cccd0 CharacterCreator.exe+0x11b5454 {nearest export PyInit_emb+0x3fedb4} [0x7ff675a45454]
+63 sp=0x5e2c3ccd00 CharacterCreator.exe+0xf0c028 {nearest export PyInit_emb+0x155988} [0x7ff67579c028]
+64 sp=0x5e2c3ccd30 CharacterCreator.exe+0xf5dc6f {nearest export PyInit_emb+0x1a75cf} [0x7ff6757edc6f]
+65 sp=0x5e2c3ccd90 CCBasics.dll+0x33268 [0x7ffdbf403268]
+66 sp=0x5e2c3cce60 Qt5Core.dll+0x1f0f39 {nearest export ?qt_static_metacall@QObject@@CAXPEAV1@W4Call@QMetaObject@@HPEAPEAX@Z+0x1409} [0x7ffdcdde0f39]
+67 sp=0x5e2c3ccfb0 CharacterCreator.exe+0x5b4669 [0x7ff674e44669]
+68 sp=0x5e2c3cd010 CharacterCreator.exe+0x662378 [0x7ff674ef2378]
+69 sp=0x5e2c3cf780 CharacterCreator.exe+0x3ecbd07 {nearest export ??4CRLMp32Wave@@QEAAAEAV0@AEBV0@@Z+0x25b6987} [0x7ff67875bd07]
+70 sp=0x5e2c3cf810 CharacterCreator.exe+0x3664186 {nearest export ??4CRLMp32Wave@@QEAAAEAV0@AEBV0@@Z+0x1d4ee06} [0x7ff677ef4186]
+71 sp=0x5e2c3cf850 kernel32.dll+0x2e8d7 {nearest export BaseThreadInitThunk+0x17} [0x7ffee928e8d7]
+72 sp=0x5e2c3cf880 ntdll.dll+0x8c53c {nearest export RtlUserThreadStart+0x2c} [0x7ffee974c53c]
+
+
+SDK worker tests
+worker_threads.cpp
+  正在创建库 C:\Users\win10\Desktop\Chinese\CharacterCreator\build\tests\worker_threads.lib 和对象 C:\Users\win10\Desktop\Chinese\CharacterCreator\build\tests\worker_threads.exp
+Qt 5.12.5: native worker Qt-thread queries=0, pool worker queries=0, thread-pool expiry/paint=PASS
+Qt 5.15.2: native worker Qt-thread queries=0, pool worker queries=0, thread-pool expiry/paint=PASS
+Installed Character Creator Qt runtime:
+
+
+Installed host worker tests
+Qt 5.15.2: native worker Qt-thread queries=0, pool worker queries=0, thread-pool expiry/paint=PASS
+
+
+Menu regression
+menu_bar.cpp
+  正在创建库 C:\Users\win10\Desktop\Chinese\CharacterCreator\build\tests\menu_bar.lib 和对象 C:\Users\win10\Desktop\Chinese\CharacterCreator\build\tests\menu_bar.exp
+menu actions PASS
+translated width PASS
+explicit font length PASS
+background metrics PASS
+hotkey dialog layout PASS
+combo popup display PASS
+menu hover style PASS
+combo lazy initialization PASS
+native combo paint and values PASS
+button rendered alignment PASS
+native button icon and text alignment PASS
+Qt Quick model text PASS
+incremental Qt Quick lifecycle PASS
+visual-only Qt Quick attachment PASS
+batched imports and fallback PASS
+Qt Quick viewport geometry PASS
+content dynamic messages PASS
+wrapped panel label PASS
+shortcut priority PASS
+ambiguous elision PASS
+callback object lifetime PASS
+English mode menu lifecycle PASS
+menu actions PASS
+translated width PASS
+explicit font length PASS
+background metrics PASS
+hotkey dialog layout PASS
+combo popup display PASS
+menu hover style PASS
+combo lazy initialization PASS
+native combo paint and values PASS
+button rendered alignment PASS
+native button icon and text alignment PASS
+Qt Quick model text PASS
+incremental Qt Quick lifecycle PASS
+visual-only Qt Quick attachment PASS
+batched imports and fallback PASS
+Qt Quick viewport geometry PASS
+content dynamic messages PASS
+wrapped panel label PASS
+shortcut priority PASS
+ambiguous elision PASS
+callback object lifetime PASS
+English mode menu lifecycle PASS
+
+
+Matching regression
+matching.cpp
+  正在创建库 C:\Users\win10\Desktop\Chinese\CharacterCreator\build\tests\matching.lib 和对象 C:\Users\win10\Desktop\Chinese\CharacterCreator\build\tests\matching.exp
+case separators and full-width letters PASS
+guarded resource typo PASS
+strict threshold boundary PASS
+critical words numbers and signs PASS
+paths markup expressions and length PASS
+ambiguous alias blocks fallback PASS
+different translations need margin PASS
+same translation candidates cooperate PASS
+disabled fuzzy mode PASS
+merged real catalog lookup PASS
+English mode bypasses cached fuzzy result PASS
+dictionary reload clears stale cache PASS
+Quick display model and live binding restore PASS
+resource context overrides UI term and restores English PASS
+clipped label cannot bypass ambiguous prefix guard PASS
+Qt 5.12.5, entries 10912, load 51.7017 ms, cold lookup 6.1995 us, cached 20000 lookups 0.3578 ms
+case separators and full-width letters PASS
+guarded resource typo PASS
+strict threshold boundary PASS
+critical words numbers and signs PASS
+paths markup expressions and length PASS
+ambiguous alias blocks fallback PASS
+different translations need margin PASS
+same translation candidates cooperate PASS
+disabled fuzzy mode PASS
+merged real catalog lookup PASS
+English mode bypasses cached fuzzy result PASS
+dictionary reload clears stale cache PASS
+Quick display model and live binding restore PASS
+resource context overrides UI term and restores English PASS
+clipped label cannot bypass ambiguous prefix guard PASS
+Qt 5.15.2, entries 10912, load 40.034 ms, cold lookup 7.42555 us, cached 20000 lookups 0.3493 ms
+
+
+Release build
+hook.cpp
+  正在创建库 C:\Users\win10\Desktop\Chinese\CharacterCreator\build\obj\hook.lib 和对象 C:\Users\win10\Desktop\Chinese\CharacterCreator\build\obj\hook.exp
+launcher.cpp
+support.cpp
+  正在创建库 C:\Users\win10\Desktop\Chinese\CharacterCreator\source\..\build\inno\support.lib 和对象 C:\Users\win10\Desktop\Chinese\CharacterCreator\source\..\build\inno\support.exp
+Inno Setup 7 Command-Line Compiler
+Copyright (C) 1997-2026 Jordan Russell. All rights reserved.
+Portions Copyright (C) 2000-2026 Martijn Laan. All rights reserved.
+Portions Copyright (C) 2001-2004 Alex Yackimoff. All rights reserved.
+https://www.innosetup.com
+
+Compiler engine version: Inno Setup 7.1.0
+Non-commercial use only
+
+Preprocessing
+   Reading file: C:\Users\win10\Desktop\Chinese\_ThirdParty\InnoSetup\7.1.0\ISPPBuiltins.iss
+   Line 71: Including file: C:\Users\win10\Desktop\Chinese\CharacterCreator\build\inno\package-o_gtlfv_\payload.iss
+   Reading file: C:\Users\win10\Desktop\Chinese\CharacterCreator\build\inno\package-o_gtlfv_\payload.iss
+   Line 90: Including file: C:\Users\win10\Desktop\Chinese\CharacterCreator\build\inno\package-o_gtlfv_\payload-code.iss
+   Reading file: C:\Users\win10\Desktop\Chinese\CharacterCreator\build\inno\package-o_gtlfv_\payload-code.iss
+   Line 191: Including file: C:\Users\win10\Desktop\Chinese\CharacterCreator\source\inno\cleanup.iss
+   Reading file: C:\Users\win10\Desktop\Chinese\CharacterCreator\source\inno\cleanup.iss
+   Line 192: Including file: C:\Users\win10\Desktop\Chinese\CharacterCreator\source\inno\association.iss
+   Reading file: C:\Users\win10\Desktop\Chinese\CharacterCreator\source\inno\association.iss
+Parsing [Setup] section, line 13
+Parsing [Setup] section, line 14
+Parsing [Setup] section, line 15
+Parsing [Setup] section, line 16
+Parsing [Setup] section, line 17
+Parsing [Setup] section, line 18
+Parsing [Setup] section, line 19
+Parsing [Setup] section, line 20
+Parsing [Setup] section, line 21
+Parsing [Setup] section, line 22
+Parsing [Setup] section, line 23
+Parsing [Setup] section, line 24
+Parsing [Setup] section, line 25
+Parsing [Setup] section, line 26
+Parsing [Setup] section, line 27
+Parsing [Setup] section, line 28
+Parsing [Setup] section, line 29
+Parsing [Setup] section, line 30
+Parsing [Setup] section, line 31
+Parsing [Setup] section, line 32
+Parsing [Setup] section, line 33
+Parsing [Setup] section, line 34
+Parsing [Setup] section, line 35
+Parsing [Setup] section, line 36
+Parsing [Setup] section, line 37
+Parsing [Setup] section, line 38
+Parsing [Setup] section, line 39
+Parsing [Setup] section, line 40
+Parsing [Setup] section, line 41
+Parsing [Setup] section, line 42
+Parsing [Setup] section, line 43
+Parsing [Setup] section, line 44
+Parsing [Setup] section, line 48
+Reading file (WizardImageFile)
+Reading file (WizardSmallImageFile)
+Preparing Setup program executable
+   Verification successful
+   Updating icons and style (SetupCustomStyle.e64)
+   Updating version info (SetupCustomStyle.e64)
+Determining language code pages
+Parsing [Languages] section, line 52
+   Reading file: C:\Users\win10\Desktop\Chinese\_ThirdParty\InnoSetup\7.1.0\Languages\ChineseSimplified.isl
+   Messages in script file
+Reading default messages from Default.isl
+Parsing [Languages] section, line 52
+   Reading file: C:\Users\win10\Desktop\Chinese\_ThirdParty\InnoSetup\7.1.0\Languages\ChineseSimplified.isl
+Parsing [LangOptions], [Messages], and [CustomMessages] sections
+   Messages in script file
+Reading [Code] section
+Parsing [Tasks] section, line 63
+Parsing [Tasks] section, line 64
+Parsing [Tasks] section, line 65
+Parsing [Icons] section, line 75
+Parsing [Icons] section, line 76
+Parsing [Files] section, line 70
+Parsing [Files] section, line 1 of C:\Users\win10\Desktop\Chinese\CharacterCreator\build\inno\package-o_gtlfv_\payload.iss
+Parsing [Files] section, line 2 of C:\Users\win10\Desktop\Chinese\CharacterCreator\build\inno\package-o_gtlfv_\payload.iss
+Parsing [Files] section, line 3 of C:\Users\win10\Desktop\Chinese\CharacterCreator\build\inno\package-o_gtlfv_\payload.iss
+Parsing [Files] section, line 4 of C:\Users\win10\Desktop\Chinese\CharacterCreator\build\inno\package-o_gtlfv_\payload.iss
+Parsing [Files] section, line 5 of C:\Users\win10\Desktop\Chinese\CharacterCreator\build\inno\package-o_gtlfv_\payload.iss
+Parsing [Files] section, line 6 of C:\Users\win10\Desktop\Chinese\CharacterCreator\build\inno\package-o_gtlfv_\payload.iss
+Compiling [Code] section
+Creating setup files
+   Verification successful
+   Updating icons (Setup.exe)
+   Compressing: \\?\C:\Users\win10\Desktop\Chinese\CharacterCreator\build\inno\support.dll
+   Compressing: \\?\C:\Users\win10\Desktop\Chinese\CharacterCreator\icon\charactercreator.ico
+   Compressing: \\?\C:\Users\win10\Desktop\Chinese\CharacterCreator\build\out\CharacterCreatorChineseHook.dll
+   Compressing: \\?\C:\Users\win10\Desktop\Chinese\CharacterCreator\build\out\CharacterCreatorChineseLauncher.exe
+   Compressing: \\?\C:\Users\win10\Desktop\Chinese\CharacterCreator\source\translations\dictionary_ui_zh.json
+   Compressing: \\?\C:\Users\win10\Desktop\Chinese\CharacterCreator\source\translations\dictionary_qm_zh.json
+   Compressing: \\?\C:\Users\win10\Desktop\Chinese\CharacterCreator\source\translations\dictionary_qt_source_zh.json
+   Compressing Setup program executable
+   Updating version info (Setup.exe)
+   Updating manifest (Setup.exe)
+
+
+Successful compile (1.234 sec). Resulting Setup program filename is:
+C:\Users\win10\Desktop\Chinese\CharacterCreator\build\inno\package-o_gtlfv_\CharacterCreatorChineseInstaller.exe
+Traceback (most recent call last):
+  File "C:\Users\win10\Desktop\Chinese\CharacterCreator\source\inno\package.py", line 110, in <module>
+    main()
+  File "C:\Users\win10\Desktop\Chinese\CharacterCreator\source\inno\package.py", line 98, in main
+    os.replace(publish, destination)
+PermissionError: [WinError 5] �ܾ����ʡ�: 'C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\dist\\CharacterCreatorChineseInstaller.exe.new-c3d941283e464a799ba20af5e21ed8d5' -> 'C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\dist\\CharacterCreatorChineseInstaller.exe'
+
+
+Package retry
+Inno Setup 7 Command-Line Compiler
+Copyright (C) 1997-2026 Jordan Russell. All rights reserved.
+Portions Copyright (C) 2000-2026 Martijn Laan. All rights reserved.
+Portions Copyright (C) 2001-2004 Alex Yackimoff. All rights reserved.
+https://www.innosetup.com
+
+Compiler engine version: Inno Setup 7.1.0
+Non-commercial use only
+
+Preprocessing
+   Reading file: C:\Users\win10\Desktop\Chinese\_ThirdParty\InnoSetup\7.1.0\ISPPBuiltins.iss
+   Line 71: Including file: C:\Users\win10\Desktop\Chinese\CharacterCreator\build\inno\package-_1x2djop\payload.iss
+   Reading file: C:\Users\win10\Desktop\Chinese\CharacterCreator\build\inno\package-_1x2djop\payload.iss
+   Line 90: Including file: C:\Users\win10\Desktop\Chinese\CharacterCreator\build\inno\package-_1x2djop\payload-code.iss
+   Reading file: C:\Users\win10\Desktop\Chinese\CharacterCreator\build\inno\package-_1x2djop\payload-code.iss
+   Line 191: Including file: C:\Users\win10\Desktop\Chinese\CharacterCreator\source\inno\cleanup.iss
+   Reading file: C:\Users\win10\Desktop\Chinese\CharacterCreator\source\inno\cleanup.iss
+   Line 192: Including file: C:\Users\win10\Desktop\Chinese\CharacterCreator\source\inno\association.iss
+   Reading file: C:\Users\win10\Desktop\Chinese\CharacterCreator\source\inno\association.iss
+Parsing [Setup] section, line 13
+Parsing [Setup] section, line 14
+Parsing [Setup] section, line 15
+Parsing [Setup] section, line 16
+Parsing [Setup] section, line 17
+Parsing [Setup] section, line 18
+Parsing [Setup] section, line 19
+Parsing [Setup] section, line 20
+Parsing [Setup] section, line 21
+Parsing [Setup] section, line 22
+Parsing [Setup] section, line 23
+Parsing [Setup] section, line 24
+Parsing [Setup] section, line 25
+Parsing [Setup] section, line 26
+Parsing [Setup] section, line 27
+Parsing [Setup] section, line 28
+Parsing [Setup] section, line 29
+Parsing [Setup] section, line 30
+Parsing [Setup] section, line 31
+Parsing [Setup] section, line 32
+Parsing [Setup] section, line 33
+Parsing [Setup] section, line 34
+Parsing [Setup] section, line 35
+Parsing [Setup] section, line 36
+Parsing [Setup] section, line 37
+Parsing [Setup] section, line 38
+Parsing [Setup] section, line 39
+Parsing [Setup] section, line 40
+Parsing [Setup] section, line 41
+Parsing [Setup] section, line 42
+Parsing [Setup] section, line 43
+Parsing [Setup] section, line 44
+Parsing [Setup] section, line 48
+Reading file (WizardImageFile)
+Reading file (WizardSmallImageFile)
+Preparing Setup program executable
+   Verification successful
+   Updating icons and style (SetupCustomStyle.e64)
+   Updating version info (SetupCustomStyle.e64)
+Determining language code pages
+Parsing [Languages] section, line 52
+   Reading file: C:\Users\win10\Desktop\Chinese\_ThirdParty\InnoSetup\7.1.0\Languages\ChineseSimplified.isl
+   Messages in script file
+Reading default messages from Default.isl
+Parsing [Languages] section, line 52
+   Reading file: C:\Users\win10\Desktop\Chinese\_ThirdParty\InnoSetup\7.1.0\Languages\ChineseSimplified.isl
+Parsing [LangOptions], [Messages], and [CustomMessages] sections
+   Messages in script file
+Reading [Code] section
+Parsing [Tasks] section, line 63
+Parsing [Tasks] section, line 64
+Parsing [Tasks] section, line 65
+Parsing [Icons] section, line 75
+Parsing [Icons] section, line 76
+Parsing [Files] section, line 70
+Parsing [Files] section, line 1 of C:\Users\win10\Desktop\Chinese\CharacterCreator\build\inno\package-_1x2djop\payload.iss
+Parsing [Files] section, line 2 of C:\Users\win10\Desktop\Chinese\CharacterCreator\build\inno\package-_1x2djop\payload.iss
+Parsing [Files] section, line 3 of C:\Users\win10\Desktop\Chinese\CharacterCreator\build\inno\package-_1x2djop\payload.iss
+Parsing [Files] section, line 4 of C:\Users\win10\Desktop\Chinese\CharacterCreator\build\inno\package-_1x2djop\payload.iss
+Parsing [Files] section, line 5 of C:\Users\win10\Desktop\Chinese\CharacterCreator\build\inno\package-_1x2djop\payload.iss
+Parsing [Files] section, line 6 of C:\Users\win10\Desktop\Chinese\CharacterCreator\build\inno\package-_1x2djop\payload.iss
+Compiling [Code] section
+Creating setup files
+   Verification successful
+   Updating icons (Setup.exe)
+   Compressing: \\?\C:\Users\win10\Desktop\Chinese\CharacterCreator\build\inno\support.dll
+   Compressing: \\?\C:\Users\win10\Desktop\Chinese\CharacterCreator\icon\charactercreator.ico
+   Compressing: \\?\C:\Users\win10\Desktop\Chinese\CharacterCreator\build\out\CharacterCreatorChineseHook.dll
+   Compressing: \\?\C:\Users\win10\Desktop\Chinese\CharacterCreator\build\out\CharacterCreatorChineseLauncher.exe
+   Compressing: \\?\C:\Users\win10\Desktop\Chinese\CharacterCreator\source\translations\dictionary_ui_zh.json
+   Compressing: \\?\C:\Users\win10\Desktop\Chinese\CharacterCreator\source\translations\dictionary_qm_zh.json
+   Compressing: \\?\C:\Users\win10\Desktop\Chinese\CharacterCreator\source\translations\dictionary_qt_source_zh.json
+   Compressing Setup program executable
+   Updating version info (Setup.exe)
+   Updating manifest (Setup.exe)
+
+
+Successful compile (1.172 sec). Resulting Setup program filename is:
+C:\Users\win10\Desktop\Chinese\CharacterCreator\build\inno\package-_1x2djop\CharacterCreatorChineseInstaller.exe
+Built Inno Setup package: C:\Users\win10\Desktop\Chinese\CharacterCreator\dist\CharacterCreatorChineseInstaller.exe
+
+
+Release DLL smoke
+launcher_smoke.cpp
+late_metrics.cpp
+  正在创建库 C:\Users\win10\Desktop\Chinese\CharacterCreator\build\tests\late_metrics.lib 和对象 C:\Users\win10\Desktop\Chinese\CharacterCreator\build\tests\late_metrics.exp
+PASS: actual launcher/DLL, QML model/toggle and full-height content rendering on Qt 5.12.5
+PASS: actual launcher/DLL, QML model/toggle and full-height content rendering on Qt 5.15.2

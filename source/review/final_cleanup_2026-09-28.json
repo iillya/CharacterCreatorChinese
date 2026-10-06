@@ -1,0 +1,66 @@
+{
+  "Deleted": 15,
+  "Bytes": 5657560,
+  "Files": [
+    {
+      "Path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\obj\\hook.exp",
+      "Bytes": 937
+    },
+    {
+      "Path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\obj\\hook.lib",
+      "Bytes": 2360
+    },
+    {
+      "Path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\obj\\hook.obj",
+      "Bytes": 2278202
+    },
+    {
+      "Path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\obj\\launcher.obj",
+      "Bytes": 226545
+    },
+    {
+      "Path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\tests\\menu_bar.exp",
+      "Bytes": 925
+    },
+    {
+      "Path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\tests\\menu_bar.lib",
+      "Bytes": 2020
+    },
+    {
+      "Path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\tests\\menu_bar.obj",
+      "Bytes": 2623019
+    },
+    {
+      "Path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\inno\\support.exp",
+      "Bytes": 755
+    },
+    {
+      "Path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\inno\\support.lib",
+      "Bytes": 1716
+    },
+    {
+      "Path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\inno\\support.obj",
+      "Bytes": 258002
+    },
+    {
+      "Path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\release-acceptance\\release_paint_acceptance.obj",
+      "Bytes": 62109
+    },
+    {
+      "Path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\release-acceptance\\run.bat",
+      "Bytes": 693
+    },
+    {
+      "Path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\host-acceptance-20260928-200755\\build_bridge.bat",
+      "Bytes": 601
+    },
+    {
+      "Path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\host-acceptance-20260928-200755\\HostApiBridge.dll",
+      "Bytes": 33792
+    },
+    {
+      "Path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\host-acceptance-20260928-200755\\HostApiBridge.obj",
+      "Bytes": 165884
+    }
+  ]
+}

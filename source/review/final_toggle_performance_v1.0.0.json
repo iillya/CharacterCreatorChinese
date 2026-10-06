@@ -1,0 +1,444 @@
+{
+  "version": "1.0.0",
+  "fresh_process_groups": 7,
+  "workload": "1207 widgets (12 shown buttons), 3600 Text items in 12 engines (4 visible, 8 hidden); synchronous toggle plus four event-loop passes",
+  "baseline_sha256": "2be9a050fb11cbeb6ed2771c2770681a25a49296451c9b894c7686da3b247d71",
+  "hook_sha256": "4f7f5dbc5f3b17a45684b00136498b4f7dae71ef6fc41dbeeb47814c25bef5ba",
+  "qt_source_translator_sha256": "987c5333e28f5de97e6f052b3981d57869719027d38ecde245b1dae24aef93e8",
+  "results": [
+    {
+      "qt": "5.12.5",
+      "median": {
+        "before": {
+          "widgets": 1207,
+          "qml_texts": 3600,
+          "english_ms": 34.003,
+          "chinese_ms": 27.296,
+          "catalog_ms": 0.0,
+          "engines_ms": 90.794,
+          "quick_scan_ms": 7.259,
+          "font_events_ms": 0.386,
+          "layout_ms": 0.084,
+          "settle_ms": 18.223
+        },
+        "after": {
+          "widgets": 1207,
+          "qml_texts": 3600,
+          "english_ms": 33.647,
+          "chinese_ms": 26.968,
+          "catalog_ms": 0.0,
+          "engines_ms": 93.354,
+          "quick_scan_ms": 7.237,
+          "font_events_ms": 0.4,
+          "layout_ms": 0.079,
+          "settle_ms": 17.987
+        }
+      },
+      "samples": {
+        "before": [
+          {
+            "qt": "5.12.5",
+            "widgets": 1207,
+            "qml_texts": 3600,
+            "english_ms": 34.518,
+            "chinese_ms": 26.335,
+            "catalog_ms": 0.0,
+            "engines_ms": 88.678,
+            "quick_scan_ms": 7.579,
+            "font_events_ms": 0.312,
+            "layout_ms": 0.065,
+            "settle_ms": 18.169
+          },
+          {
+            "qt": "5.12.5",
+            "widgets": 1207,
+            "qml_texts": 3600,
+            "english_ms": 34.003,
+            "chinese_ms": 26.983,
+            "catalog_ms": 0.0,
+            "engines_ms": 90.794,
+            "quick_scan_ms": 6.952,
+            "font_events_ms": 0.361,
+            "layout_ms": 0.096,
+            "settle_ms": 18.223
+          },
+          {
+            "qt": "5.12.5",
+            "widgets": 1207,
+            "qml_texts": 3600,
+            "english_ms": 33.956,
+            "chinese_ms": 26.563,
+            "catalog_ms": 0.0,
+            "engines_ms": 88.722,
+            "quick_scan_ms": 7.128,
+            "font_events_ms": 0.413,
+            "layout_ms": 0.083,
+            "settle_ms": 18.424
+          },
+          {
+            "qt": "5.12.5",
+            "widgets": 1207,
+            "qml_texts": 3600,
+            "english_ms": 33.724,
+            "chinese_ms": 27.665,
+            "catalog_ms": 0.0,
+            "engines_ms": 92.154,
+            "quick_scan_ms": 7.3,
+            "font_events_ms": 0.414,
+            "layout_ms": 0.095,
+            "settle_ms": 18.588
+          },
+          {
+            "qt": "5.12.5",
+            "widgets": 1207,
+            "qml_texts": 3600,
+            "english_ms": 35.882,
+            "chinese_ms": 29.291,
+            "catalog_ms": 0.0,
+            "engines_ms": 92.008,
+            "quick_scan_ms": 7.259,
+            "font_events_ms": 0.386,
+            "layout_ms": 0.084,
+            "settle_ms": 18.224
+          },
+          {
+            "qt": "5.12.5",
+            "widgets": 1207,
+            "qml_texts": 3600,
+            "english_ms": 34.551,
+            "chinese_ms": 27.621,
+            "catalog_ms": 0.0,
+            "engines_ms": 90.635,
+            "quick_scan_ms": 7.958,
+            "font_events_ms": 0.397,
+            "layout_ms": 0.092,
+            "settle_ms": 17.856
+          },
+          {
+            "qt": "5.12.5",
+            "widgets": 1207,
+            "qml_texts": 3600,
+            "english_ms": 33.404,
+            "chinese_ms": 27.296,
+            "catalog_ms": 0.0,
+            "engines_ms": 92.837,
+            "quick_scan_ms": 7.123,
+            "font_events_ms": 0.374,
+            "layout_ms": 0.073,
+            "settle_ms": 17.935
+          }
+        ],
+        "after": [
+          {
+            "qt": "5.12.5",
+            "widgets": 1207,
+            "qml_texts": 3600,
+            "english_ms": 34.091,
+            "chinese_ms": 26.968,
+            "catalog_ms": 0.0,
+            "engines_ms": 89.141,
+            "quick_scan_ms": 7.12,
+            "font_events_ms": 0.352,
+            "layout_ms": 0.078,
+            "settle_ms": 17.719
+          },
+          {
+            "qt": "5.12.5",
+            "widgets": 1207,
+            "qml_texts": 3600,
+            "english_ms": 32.878,
+            "chinese_ms": 26.753,
+            "catalog_ms": 0.0,
+            "engines_ms": 105.312,
+            "quick_scan_ms": 8.338,
+            "font_events_ms": 0.434,
+            "layout_ms": 0.08,
+            "settle_ms": 20.329
+          },
+          {
+            "qt": "5.12.5",
+            "widgets": 1207,
+            "qml_texts": 3600,
+            "english_ms": 32.434,
+            "chinese_ms": 26.646,
+            "catalog_ms": 0.0,
+            "engines_ms": 93.354,
+            "quick_scan_ms": 7.107,
+            "font_events_ms": 0.363,
+            "layout_ms": 0.078,
+            "settle_ms": 17.799
+          },
+          {
+            "qt": "5.12.5",
+            "widgets": 1207,
+            "qml_texts": 3600,
+            "english_ms": 33.647,
+            "chinese_ms": 28.178,
+            "catalog_ms": 0.0,
+            "engines_ms": 92.349,
+            "quick_scan_ms": 7.309,
+            "font_events_ms": 0.372,
+            "layout_ms": 0.079,
+            "settle_ms": 17.987
+          },
+          {
+            "qt": "5.12.5",
+            "widgets": 1207,
+            "qml_texts": 3600,
+            "english_ms": 34.266,
+            "chinese_ms": 27.268,
+            "catalog_ms": 0.0,
+            "engines_ms": 120.955,
+            "quick_scan_ms": 7.42,
+            "font_events_ms": 0.484,
+            "layout_ms": 0.077,
+            "settle_ms": 17.795
+          },
+          {
+            "qt": "5.12.5",
+            "widgets": 1207,
+            "qml_texts": 3600,
+            "english_ms": 34.022,
+            "chinese_ms": 27.721,
+            "catalog_ms": 0.0,
+            "engines_ms": 127.299,
+            "quick_scan_ms": 7.016,
+            "font_events_ms": 0.4,
+            "layout_ms": 0.082,
+            "settle_ms": 18.204
+          },
+          {
+            "qt": "5.12.5",
+            "widgets": 1207,
+            "qml_texts": 3600,
+            "english_ms": 33.624,
+            "chinese_ms": 26.862,
+            "catalog_ms": 0.0,
+            "engines_ms": 92.793,
+            "quick_scan_ms": 7.237,
+            "font_events_ms": 0.54,
+            "layout_ms": 0.082,
+            "settle_ms": 18.477
+          }
+        ]
+      }
+    },
+    {
+      "qt": "5.15.2",
+      "median": {
+        "before": {
+          "widgets": 1207,
+          "qml_texts": 3600,
+          "english_ms": 25.073,
+          "chinese_ms": 22.758,
+          "catalog_ms": 0.0,
+          "engines_ms": 90.765,
+          "quick_scan_ms": 6.458,
+          "font_events_ms": 0.352,
+          "layout_ms": 0.082,
+          "settle_ms": 10.518
+        },
+        "after": {
+          "widgets": 1207,
+          "qml_texts": 3600,
+          "english_ms": 24.939,
+          "chinese_ms": 23.2,
+          "catalog_ms": 0.0,
+          "engines_ms": 89.634,
+          "quick_scan_ms": 6.651,
+          "font_events_ms": 0.361,
+          "layout_ms": 0.091,
+          "settle_ms": 10.689
+        }
+      },
+      "samples": {
+        "before": [
+          {
+            "qt": "5.15.2",
+            "widgets": 1207,
+            "qml_texts": 3600,
+            "english_ms": 25.743,
+            "chinese_ms": 22.294,
+            "catalog_ms": 0.0,
+            "engines_ms": 84.867,
+            "quick_scan_ms": 6.441,
+            "font_events_ms": 0.352,
+            "layout_ms": 0.218,
+            "settle_ms": 11.076
+          },
+          {
+            "qt": "5.15.2",
+            "widgets": 1207,
+            "qml_texts": 3600,
+            "english_ms": 25.073,
+            "chinese_ms": 22.552,
+            "catalog_ms": 0.0,
+            "engines_ms": 87.912,
+            "quick_scan_ms": 8.002,
+            "font_events_ms": 0.365,
+            "layout_ms": 0.082,
+            "settle_ms": 10.518
+          },
+          {
+            "qt": "5.15.2",
+            "widgets": 1207,
+            "qml_texts": 3600,
+            "english_ms": 24.837,
+            "chinese_ms": 22.533,
+            "catalog_ms": 0.0,
+            "engines_ms": 86.122,
+            "quick_scan_ms": 6.458,
+            "font_events_ms": 0.339,
+            "layout_ms": 0.115,
+            "settle_ms": 10.425
+          },
+          {
+            "qt": "5.15.2",
+            "widgets": 1207,
+            "qml_texts": 3600,
+            "english_ms": 24.936,
+            "chinese_ms": 22.758,
+            "catalog_ms": 0.0,
+            "engines_ms": 92.292,
+            "quick_scan_ms": 6.552,
+            "font_events_ms": 0.362,
+            "layout_ms": 0.069,
+            "settle_ms": 10.382
+          },
+          {
+            "qt": "5.15.2",
+            "widgets": 1207,
+            "qml_texts": 3600,
+            "english_ms": 24.935,
+            "chinese_ms": 23.402,
+            "catalog_ms": 0.0,
+            "engines_ms": 109.381,
+            "quick_scan_ms": 6.232,
+            "font_events_ms": 0.341,
+            "layout_ms": 0.075,
+            "settle_ms": 10.523
+          },
+          {
+            "qt": "5.15.2",
+            "widgets": 1207,
+            "qml_texts": 3600,
+            "english_ms": 26.465,
+            "chinese_ms": 23.727,
+            "catalog_ms": 0.0,
+            "engines_ms": 91.431,
+            "quick_scan_ms": 6.686,
+            "font_events_ms": 0.495,
+            "layout_ms": 0.302,
+            "settle_ms": 11.828
+          },
+          {
+            "qt": "5.15.2",
+            "widgets": 1207,
+            "qml_texts": 3600,
+            "english_ms": 27.501,
+            "chinese_ms": 24.236,
+            "catalog_ms": 0.0,
+            "engines_ms": 90.765,
+            "quick_scan_ms": 6.212,
+            "font_events_ms": 0.344,
+            "layout_ms": 0.062,
+            "settle_ms": 10.015
+          }
+        ],
+        "after": [
+          {
+            "qt": "5.15.2",
+            "widgets": 1207,
+            "qml_texts": 3600,
+            "english_ms": 24.939,
+            "chinese_ms": 23.2,
+            "catalog_ms": 0.0,
+            "engines_ms": 87.377,
+            "quick_scan_ms": 7.043,
+            "font_events_ms": 0.326,
+            "layout_ms": 0.091,
+            "settle_ms": 10.525
+          },
+          {
+            "qt": "5.15.2",
+            "widgets": 1207,
+            "qml_texts": 3600,
+            "english_ms": 24.449,
+            "chinese_ms": 23.522,
+            "catalog_ms": 0.0,
+            "engines_ms": 91.756,
+            "quick_scan_ms": 6.425,
+            "font_events_ms": 0.363,
+            "layout_ms": 0.085,
+            "settle_ms": 10.646
+          },
+          {
+            "qt": "5.15.2",
+            "widgets": 1207,
+            "qml_texts": 3600,
+            "english_ms": 24.652,
+            "chinese_ms": 22.732,
+            "catalog_ms": 0.0,
+            "engines_ms": 85.512,
+            "quick_scan_ms": 7.248,
+            "font_events_ms": 0.302,
+            "layout_ms": 0.091,
+            "settle_ms": 12.368
+          },
+          {
+            "qt": "5.15.2",
+            "widgets": 1207,
+            "qml_texts": 3600,
+            "english_ms": 24.235,
+            "chinese_ms": 22.588,
+            "catalog_ms": 0.0,
+            "engines_ms": 89.773,
+            "quick_scan_ms": 7.095,
+            "font_events_ms": 0.361,
+            "layout_ms": 0.098,
+            "settle_ms": 10.689
+          },
+          {
+            "qt": "5.15.2",
+            "widgets": 1207,
+            "qml_texts": 3600,
+            "english_ms": 26.626,
+            "chinese_ms": 24.332,
+            "catalog_ms": 0.0,
+            "engines_ms": 89.634,
+            "quick_scan_ms": 6.651,
+            "font_events_ms": 0.307,
+            "layout_ms": 0.124,
+            "settle_ms": 10.858
+          },
+          {
+            "qt": "5.15.2",
+            "widgets": 1207,
+            "qml_texts": 3600,
+            "english_ms": 24.964,
+            "chinese_ms": 22.859,
+            "catalog_ms": 0.0,
+            "engines_ms": 110.002,
+            "quick_scan_ms": 6.368,
+            "font_events_ms": 0.469,
+            "layout_ms": 0.078,
+            "settle_ms": 10.699
+          },
+          {
+            "qt": "5.15.2",
+            "widgets": 1207,
+            "qml_texts": 3600,
+            "english_ms": 25.992,
+            "chinese_ms": 23.514,
+            "catalog_ms": 0.0,
+            "engines_ms": 86.018,
+            "quick_scan_ms": 6.206,
+            "font_events_ms": 0.407,
+            "layout_ms": 0.086,
+            "settle_ms": 9.972
+          }
+        ]
+      }
+    }
+  ]
+}

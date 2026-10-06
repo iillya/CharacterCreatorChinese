@@ -1,0 +1,320 @@
+{
+  "version": "1.0.0",
+  "time": "2026-09-26T16:31:02.5373371+08:00",
+  "removed_files": 97,
+  "removed_bytes": 58084364,
+  "targets": [
+    {
+      "path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\tests",
+      "directory": true,
+      "files": 26,
+      "bytes": 11837080
+    },
+    {
+      "path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\launcher-smoke",
+      "directory": true,
+      "files": 19,
+      "bytes": 28247129
+    },
+    {
+      "path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\obj",
+      "directory": true,
+      "files": 5,
+      "bytes": 2843386
+    },
+    {
+      "path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\inno\\test-package",
+      "directory": true,
+      "files": 1,
+      "bytes": 3701603
+    },
+    {
+      "path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\source\\tools\\__pycache__",
+      "directory": true,
+      "files": 1,
+      "bytes": 17177
+    },
+    {
+      "path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\performance\\performance-after.exe",
+      "directory": false,
+      "files": 1,
+      "bytes": 244736
+    },
+    {
+      "path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\performance\\performance-after.exp",
+      "directory": false,
+      "files": 1,
+      "bytes": 965
+    },
+    {
+      "path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\performance\\performance-after.lib",
+      "directory": false,
+      "files": 1,
+      "bytes": 2220
+    },
+    {
+      "path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\performance\\performance-after.obj",
+      "directory": false,
+      "files": 1,
+      "bytes": 2410409
+    },
+    {
+      "path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\performance\\performance-before.exe",
+      "directory": false,
+      "files": 1,
+      "bytes": 215552
+    },
+    {
+      "path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\performance\\performance-before.exp",
+      "directory": false,
+      "files": 1,
+      "bytes": 968
+    },
+    {
+      "path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\performance\\performance-before.lib",
+      "directory": false,
+      "files": 1,
+      "bytes": 2234
+    },
+    {
+      "path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\performance\\performance-before.obj",
+      "directory": false,
+      "files": 1,
+      "bytes": 1962182
+    },
+    {
+      "path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\toggle-performance\\toggle-after.exe",
+      "directory": false,
+      "files": 1,
+      "bytes": 249856
+    },
+    {
+      "path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\toggle-performance\\toggle-after.exp",
+      "directory": false,
+      "files": 1,
+      "bytes": 963
+    },
+    {
+      "path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\toggle-performance\\toggle-after.lib",
+      "directory": false,
+      "files": 1,
+      "bytes": 2150
+    },
+    {
+      "path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\toggle-performance\\toggle-after.obj",
+      "directory": false,
+      "files": 1,
+      "bytes": 2430326
+    },
+    {
+      "path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\toggle-performance\\toggle-before.exe",
+      "directory": false,
+      "files": 1,
+      "bytes": 249344
+    },
+    {
+      "path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\toggle-performance\\toggle-before.exp",
+      "directory": false,
+      "files": 1,
+      "bytes": 964
+    },
+    {
+      "path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\toggle-performance\\toggle-before.lib",
+      "directory": false,
+      "files": 1,
+      "bytes": 2164
+    },
+    {
+      "path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\toggle-performance\\toggle-before.obj",
+      "directory": false,
+      "files": 1,
+      "bytes": 2389523
+    },
+    {
+      "path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\final-audit\\audit_content_resources.txt",
+      "directory": false,
+      "files": 1,
+      "bytes": 56
+    },
+    {
+      "path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\final-audit\\audit_qml_coverage.txt",
+      "directory": false,
+      "files": 1,
+      "bytes": 64
+    },
+    {
+      "path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\final-audit\\audit_ui_coverage.txt",
+      "directory": false,
+      "files": 1,
+      "bytes": 60
+    },
+    {
+      "path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\final-audit\\baseline_performance.txt",
+      "directory": false,
+      "files": 1,
+      "bytes": 222
+    },
+    {
+      "path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\final-audit\\baseline_toggle.txt",
+      "directory": false,
+      "files": 1,
+      "bytes": 233
+    },
+    {
+      "path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\final-audit\\build.txt",
+      "directory": false,
+      "files": 1,
+      "bytes": 5783
+    },
+    {
+      "path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\final-audit\\measure_toggle.txt",
+      "directory": false,
+      "files": 1,
+      "bytes": 946
+    },
+    {
+      "path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\final-audit\\performance-after.exe",
+      "directory": false,
+      "files": 1,
+      "bytes": 244736
+    },
+    {
+      "path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\final-audit\\performance-before.exe",
+      "directory": false,
+      "files": 1,
+      "bytes": 246272
+    },
+    {
+      "path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\final-audit\\run_compat.txt",
+      "directory": false,
+      "files": 1,
+      "bytes": 265
+    },
+    {
+      "path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\final-audit\\run_launcher_smoke.txt",
+      "directory": false,
+      "files": 1,
+      "bytes": 405
+    },
+    {
+      "path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\final-audit\\run_matching.txt",
+      "directory": false,
+      "files": 1,
+      "bytes": 1643
+    },
+    {
+      "path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\final-audit\\run_menu_bar.txt",
+      "directory": false,
+      "files": 1,
+      "bytes": 1571
+    },
+    {
+      "path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\final-audit\\run_performance_legacy_baseline.txt",
+      "directory": false,
+      "files": 1,
+      "bytes": 224
+    },
+    {
+      "path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\final-audit\\run_performance.txt",
+      "directory": false,
+      "files": 1,
+      "bytes": 222
+    },
+    {
+      "path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\final-audit\\run_qt_source.txt",
+      "directory": false,
+      "files": 1,
+      "bytes": 579
+    },
+    {
+      "path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\final-audit\\run_toggle_performance_legacy_baseline.txt",
+      "directory": false,
+      "files": 1,
+      "bytes": 235
+    },
+    {
+      "path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\final-audit\\run_toggle_performance.txt",
+      "directory": false,
+      "files": 1,
+      "bytes": 233
+    },
+    {
+      "path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\final-audit\\run_toggle_refresh.txt",
+      "directory": false,
+      "files": 1,
+      "bytes": 453
+    },
+    {
+      "path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\final-audit\\run_worker_threads.txt",
+      "directory": false,
+      "files": 1,
+      "bytes": 548
+    },
+    {
+      "path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\final-audit\\test_file_association_5.12.5.txt",
+      "directory": false,
+      "files": 1,
+      "bytes": 211
+    },
+    {
+      "path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\final-audit\\test_file_association.txt",
+      "directory": false,
+      "files": 1,
+      "bytes": 196
+    },
+    {
+      "path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\final-audit\\test_package.txt",
+      "directory": false,
+      "files": 1,
+      "bytes": 5343
+    },
+    {
+      "path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\final-audit\\toggle-after.exe",
+      "directory": false,
+      "files": 1,
+      "bytes": 249856
+    },
+    {
+      "path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\final-audit\\toggle-before.exe",
+      "directory": false,
+      "files": 1,
+      "bytes": 251392
+    },
+    {
+      "path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\inno\\support.exp",
+      "directory": false,
+      "files": 1,
+      "bytes": 772
+    },
+    {
+      "path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\inno\\support.lib",
+      "directory": false,
+      "files": 1,
+      "bytes": 1716
+    },
+    {
+      "path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\inno\\support.obj",
+      "directory": false,
+      "files": 1,
+      "bytes": 258002
+    },
+    {
+      "path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\inno\\test-manifest.json",
+      "directory": false,
+      "files": 1,
+      "bytes": 1195
+    }
+  ],
+  "retained": [
+    "dist\\CharacterCreatorChineseInstaller.exe",
+    "build\\out",
+    "build\\inno\\manifest.json",
+    "build\\inno\\support.dll",
+    "build\\inno\\deployment.log",
+    "build\\extraction",
+    "source",
+    "icon",
+    "performance source snapshots and records",
+    "build\\release-audit\\hook_at_reported_crash.dll"
+  ]
+}

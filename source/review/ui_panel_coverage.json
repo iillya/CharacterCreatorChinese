@@ -1,0 +1,4093 @@
+{
+  "ui_files_scanned": 430,
+  "covered_property_values": 6988,
+  "unresolved": {},
+  "retained": {
+    "": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "AccuRIGWarningDialog",
+        "CCAdjustBoneSection",
+        "CCAdjustSkinnedBoneBasisSection",
+        "CCAutoRigSection",
+        "CCSkeletonAndSkinSection",
+        "CCSkeletonAndSkinTransformSection",
+        "AvatarCreatorShaping",
+        "AvatarMixerAbout",
+        "AvatarMixerRandomDialog",
+        "AvatarMixerSettingDialog",
+        "CAvatarMixerBaseSelectionDialog",
+        "CAvatarMixerDialog",
+        "CAvatarMixerPresetPackerDialog",
+        "CAvatarMixerPresetViewerDialog",
+        "CCAvatarShapingPlugin",
+        "ChangeConstraintTypeDialog",
+        "CCSkinGenAbout",
+        "ConstraintSliderEditorDialog",
+        "CreateExpressionSliderDialog",
+        "CreateMixerSliderDlg",
+        "CreateSliderErrorMsgDlg",
+        "CCExpressionEditorSection",
+        "FlattenTextureSize",
+        "ImportExpressionViaFbxAnimationDialog",
+        "ImportExpressionViaFbxBlendshapeDialog",
+        "ImportExpressionViaObjDlg",
+        "IntegerValueSliderWidgetConstraint",
+        "IntegerValueSliderWidgetExpression",
+        "IntegerValueSliderWidgetViseme",
+        "LoadSbsar",
+        "MixSubstancePanel",
+        "MixSubstanceSingleItem",
+        "SetExpressionBaseDialog",
+        "SliderEditorDlg",
+        "UpdateSliderReportMessage",
+        "ACDeltaMushDlg",
+        "CExportResolution",
+        "ACFloorContact",
+        "AdjustFacialhairExpression",
+        "AttributePropSetting",
+        "BatchConvertBaseDialog",
+        "CCAccessorySection",
+        "CCAvatarSection",
+        "CCAvatarTagSection",
+        "BakeNormalDialog",
+        "BoneManager",
+        "CCClothSection",
+        "CCEditCharacterTag",
+        "CCEditMesh",
+        "CCEditSpring",
+        "CCGloveSection",
+        "CCHairSection",
+        "CCLoadCharacterSection",
+        "CCLoadProp",
+        "MergeAdjacentVertexDlg",
+        "CCMeshDataSection",
+        "CCModifySection",
+        "CCPartSection",
+        "CCPlayPanel",
+        "CCPlayPanelMini",
+        "CCShoeSection",
+        "LevelCharacterCustomDlg",
+        "LevelCharacterDlg",
+        "PreferencePlayPanel",
+        "SelectGameBaseUVDlg",
+        "SketchfabMotion",
+        "SmartGalleryAbout",
+        "CCOptimizeSection",
+        "OptimizeElementMesh",
+        "OptimizeMesh",
+        "SubItemPolygonReduction",
+        "CCAutoHideBodyMeshSection",
+        "CCMeshSetupSection",
+        "BodyMorphSlidersDlg",
+        "ExportHeadDialog",
+        "CCClothEditSection",
+        "qtCreateClothCheckerDlg",
+        "CCMakeTransformerData",
+        "CCTransformShapeToFile",
+        "FaceToolAbout",
+        "FaceToolAboutTrial",
+        "FaceToolsSection",
+        "ZBPathSettings",
+        "AboutDlg",
+        "qtSelectBaseWidget",
+        "TrialAboutDlg",
+        "WhatsNewDialog",
+        "AIStudioGuidedGenSection",
+        "AmbientLight",
+        "AmbientOcclusion",
+        "AccessoryMultiParentDlg",
+        "AccessorySelectParentDlg",
+        "ApplyFacialProfile",
+        "AttributeModify",
+        "AvatarGroupManager",
+        "ChangeExpressionSetDialog",
+        "CCImportFbxAsCharacterDlg",
+        "CharacterReplaceModeSelectionDlg",
+        "CCClothWeightSettingDialog",
+        "ExpressionGroupWidget",
+        "ExternalMotionImport",
+        "ExternalMotionSelect",
+        "ImageSourceSelector",
+        "ImportDlg",
+        "IndigoModify",
+        "IrayModify",
+        "MarketplaceModify",
+        "MotionAccessoryInfoDialog",
+        "MotionAccessoryInfoTreeItemWidget",
+        "SaveMotionPlusOptionsDlg",
+        "PerformMenuEditor",
+        "PhysicsModify",
+        "PreferenceModify",
+        "ProjectSettingModify",
+        "NameDialog",
+        "RenderModify",
+        "TagEditDialog",
+        "TextEditMsgDialog",
+        "CCTransferSkinWeightsDialog",
+        "VisualFXModify",
+        "Attach",
+        "AttachMainAcc",
+        "AttachtoSub_Node",
+        "ActorProprotion",
+        "AvatarPoseOffsetBoneListWidget",
+        "AvatarPoseOffsetEditorWidget",
+        "AvatarProportionUi",
+        "CCAvatarPoseOffsetSection",
+        "HikSettingSection",
+        "Camera",
+        "ExportCamera",
+        "Exposure",
+        "ImportCamera",
+        "DOF",
+        "CharacterPhysicsCollisionShape",
+        "CharacterPhysicsCollisionShapeAction",
+        "AllClothLevel",
+        "ClothFitting",
+        "Layer",
+        "SetCustomID",
+        "ColorManagement",
+        "Display",
+        "SmoothMesh",
+        "CCGlobalPhysicsSetting",
+        "GlobalPhysicsSetting",
+        "CCtoZBrushDlg",
+        "HDRSection",
+        "IBLSection",
+        "IBLTransformSection",
+        "AdjustImage",
+        "ImageLayer",
+        "ImageLayerTextureSetting",
+        "LensFlareAutoCreateDlg",
+        "LensFlareEffectSection",
+        "LensFlareGlobalSettingSection",
+        "LensFlareLayerListSection",
+        "DontShowAgainMessageBox",
+        "DeluminateLight",
+        "IesLight",
+        "Light",
+        "ListManager",
+        "ListManagerConditionSettingDlg",
+        "ExcludeEffect",
+        "GIMaterialSetting",
+        "MaterialListCore",
+        "MaterialListSection",
+        "PowerContent",
+        "MaterialSetting",
+        "MirrorShaderSetting",
+        "PopVideoList",
+        "ResourceMap",
+        "SaveMaterialPlusOption",
+        "ShaderSetting",
+        "SubstanceSection",
+        "Tessellation",
+        "TextureSetting",
+        "Uvsetting",
+        "AiPosingDialog",
+        "AiPosingSuggestDialog2",
+        "CCSetHIKTPoseSection",
+        "DirectPuppet",
+        "EditExtendMotionLayer",
+        "EditMotionLayer",
+        "EditReachTarget",
+        "FaceKey",
+        "FacePuppet",
+        "FacePuppetProfileEditDlg",
+        "FacePuppetProfileHotKeyEditDlg",
+        "MotionAction",
+        "MotionSection",
+        "MorphAnimation",
+        "MorphSliderWidget",
+        "MotionPuppet",
+        "PropPuppet",
+        "ReachSubNode",
+        "MotionBlur",
+        "MultiDuplicateDlg",
+        "SoftClothCollision",
+        "SoftClothMaterialDlg",
+        "SoftClothMaterialTable",
+        "SoftClothPreset",
+        "SoftClothProperty",
+        "SoftClothWindSetting",
+        "Pivot",
+        "qtDockWidgetTitlecustomwidget",
+        "qtQuickSelectionTitleCustomWidget",
+        "SectionTemplate",
+        "qtTitlecustomwidget",
+        "PostEffect",
+        "PostEffectImageWidget",
+        "PreferenceAdvanceDlg",
+        "PreferenceCache",
+        "PreferenceContent",
+        "PreferenceControl",
+        "PreferenceDefaultIMD",
+        "PreferenceDictionary",
+        "PreferenceDisplay",
+        "PreferenceExternalTexture",
+        "PreferenceFacialProfileEditor",
+        "PreferenceGrid",
+        "PreferenceHotKeyDlg",
+        "PreferenceInterface",
+        "PreferenceLOD",
+        "PreferencePerformance",
+        "PreferenceProject",
+        "PreferenceSound",
+        "PreferenceSpeedAdjustDlg",
+        "PreferenceSystem",
+        "PreferenceTag",
+        "PreferenceTextureEditorPerformance",
+        "PreferenceUnit",
+        "PreferenceViewPort",
+        "Background",
+        "ProjectDisplay",
+        "ProjectGlobalSoundSettingSection",
+        "ProjectHumanIkSection",
+        "ProjectInfo",
+        "ProjectMetadata",
+        "ProjectPopcornSoundSampler",
+        "ProjectTimeline",
+        "ProjectVisualSection",
+        "Stereo",
+        "Format",
+        "OutputRange",
+        "OutputSize",
+        "Panorama",
+        "RenderQuality",
+        "RenderSpeed",
+        "CDlgVideoCompr",
+        "Shadow",
+        "SkySetting",
+        "SkyTextureSetting",
+        "ToonShading",
+        "MultiTransformSection",
+        "TransformSection",
+        "GIAnchor",
+        "VXGISection",
+        "WrinkleDevToolSection",
+        "WrinkleGeneralSection",
+        "WrinkleInfluenceSection",
+        "WrinkleTemplateSection",
+        "WrinkleTextureSection",
+        "OmniverseAbout",
+        "OmniverseAboutIC",
+        "OmniverseClientDialog",
+        "OmniverseImportUsd"
+      ]
+    },
+    "Character Creator 4": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "CCAdjustBoneSection",
+        "CCAdjustSkinnedBoneBasisSection",
+        "LoadSbsar",
+        "MixSubstancePanel",
+        "SetupLinkState",
+        "ACFloorContact",
+        "AttributePropSetting",
+        "CCAccessorySection",
+        "CCClothSection",
+        "CCEditCharacterTag",
+        "CCEditMesh",
+        "CCEditSpring",
+        "CCGloveSection",
+        "CCHairSection",
+        "CCLoadCharacterSection",
+        "CCLoadProp",
+        "CCMeshDataSection",
+        "CCModifySection",
+        "CCPartSection",
+        "CCShoeSection",
+        "SketchfabMotion",
+        "CCOptimizeSection",
+        "CCAutoHideBodyMeshSection",
+        "CCMeshSetupSection",
+        "CCClothEditSection"
+      ]
+    },
+    "X": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "CCAdjustBoneSection",
+        "CCAdjustSkinnedBoneBasisSection",
+        "CCSkeletonAndSkinTransformSection",
+        "AccessoryMultiParentDlg",
+        "ApplyAlembic",
+        "AvatarPoseOffsetEditorWidget",
+        "CharacterPhysicsCollisionShape",
+        "CCGlobalPhysicsSetting",
+        "GlobalPhysicsSetting",
+        "IBLTransformSection",
+        "MirrorShaderSetting",
+        "Uvsetting",
+        "AiPosingTransformDialog",
+        "CCSetHIKTPoseSection",
+        "EditMotionLayer",
+        "PropPuppet",
+        "MultiDuplicateDlg",
+        "SoftClothWindSetting",
+        "Pivot",
+        "Background",
+        "ProjectInfo",
+        "OutputSize",
+        "SkySetting",
+        "MultiTransformSection",
+        "TransformSection",
+        "GIAnchor"
+      ]
+    },
+    "Y": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "CCAdjustBoneSection",
+        "CCAdjustSkinnedBoneBasisSection",
+        "CCSkeletonAndSkinTransformSection",
+        "AccessoryMultiParentDlg",
+        "ApplyAlembic",
+        "CharacterPhysicsCollisionShape",
+        "CCGlobalPhysicsSetting",
+        "GlobalPhysicsSetting",
+        "IBLTransformSection",
+        "MirrorShaderSetting",
+        "Uvsetting",
+        "AiPosingTransformDialog",
+        "CCSetHIKTPoseSection",
+        "EditMotionLayer",
+        "PropPuppet",
+        "MultiDuplicateDlg",
+        "SoftClothWindSetting",
+        "Pivot",
+        "ProjectInfo",
+        "SkySetting",
+        "MultiTransformSection",
+        "TransformSection",
+        "GIAnchor"
+      ]
+    },
+    "Z": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "CCAdjustBoneSection",
+        "CCAdjustSkinnedBoneBasisSection",
+        "CCSkeletonAndSkinTransformSection",
+        "AccessoryMultiParentDlg",
+        "ApplyAlembic",
+        "CharacterPhysicsCollisionShape",
+        "CCGlobalPhysicsSetting",
+        "GlobalPhysicsSetting",
+        "IBLTransformSection",
+        "MirrorShaderSetting",
+        "Uvsetting",
+        "AiPosingTransformDialog",
+        "CCSetHIKTPoseSection",
+        "EditMotionLayer",
+        "PropPuppet",
+        "MultiDuplicateDlg",
+        "SoftClothWindSetting",
+        "Pivot",
+        "ProjectInfo",
+        "SkySetting",
+        "MultiTransformSection",
+        "TransformSection",
+        "GIAnchor"
+      ]
+    },
+    "MainWindow": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "CCAutoRigPlugin",
+        "CCAvatarShapingPlugin",
+        "CCBasics",
+        "MeshSetup",
+        "CCTransformerPlugin",
+        "FaceToolsPlugin",
+        "ProportionWnd_Action",
+        "ImageLayer_Action",
+        "AttachAction",
+        "MenuMerge",
+        "CamereToolbars",
+        "CharacterPhysicsCollisionShapeAction",
+        "qtClothFittingToolBar",
+        "DisplayMenu",
+        "GlobalPhysicsSettingToolbars",
+        "GoZPlugin",
+        "LightMenu",
+        "ListManagerAction",
+        "MaterialUIAction",
+        "MotionAction",
+        "MultiDuplicateAction",
+        "ProjectSection_Action",
+        "SoundMenu",
+        "ICRenderExport_Action",
+        "TransformAction",
+        "GiToolbarAction",
+        "WrinkleAction"
+      ]
+    },
+    "i&Avatar": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "CCAutoRigPlugin",
+        "CCBasics",
+        "MainWindow"
+      ]
+    },
+    "CC1": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "CCAutoRigPlugin",
+        "CCBasics"
+      ]
+    },
+    "CC3": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "CCAutoRigPlugin",
+        "CCBasics",
+        "CCTransformerPlugin",
+        "MainWindow"
+      ]
+    },
+    "CC3+": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "CCAutoRigPlugin",
+        "CCBasics",
+        "ExportHeadDialog",
+        "CCTransformerPlugin",
+        "MainWindow"
+      ]
+    },
+    "AccuRIG": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "CCAutoRigPlugin",
+        "CCAutoRigSection",
+        "MainWindow"
+      ]
+    },
+    "Accu RIG": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "CCAutoRigPlugin"
+      ]
+    },
+    "Form": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "CCAutoRigSection",
+        "CCSkeletonAndSkinSection",
+        "CCSkeletonAndSkinTransformSection",
+        "IntegerValueSliderWidgetConstraint",
+        "IntegerValueSliderWidgetExpression",
+        "IntegerValueSliderWidgetViseme",
+        "SubstanceBaseWidget",
+        "CCAvatarSection",
+        "CCNodeSection",
+        "FaceToolsSection",
+        "AmbientLight",
+        "AmbientOcclusion",
+        "CCImportFbxAsCharacterDlg",
+        "CCImportFbxAsWhatDlg",
+        "MarketplaceModify",
+        "MotionAccessoryInfoTreeItemWidget",
+        "CCAvatarPoseOffsetSection",
+        "Camera",
+        "Exposure",
+        "DOF",
+        "CCConformSection",
+        "ColorManagement",
+        "CCSubdivision",
+        "GlobalPhysicsSetting",
+        "HDRSection",
+        "IBLSection",
+        "IBLTransformSection",
+        "ImageLayer",
+        "ImageLayerTextureSetting",
+        "DeluminateLight",
+        "IesLight",
+        "Light",
+        "ListManagerPresetWidget",
+        "GIMaterialSetting",
+        "PowerContent",
+        "MaterialSetting",
+        "MirrorShaderSetting",
+        "ResourceMap",
+        "ShaderSetting",
+        "SubstanceSection",
+        "Tessellation",
+        "TextureSetting",
+        "Uvsetting",
+        "MotionBlur",
+        "SoftClothCollision",
+        "SoftClothPreset",
+        "SoftClothProperty",
+        "SoftClothWindSetting",
+        "Pivot",
+        "EffectSlider",
+        "PostEffect",
+        "PostEffectImageWidget",
+        "PreferenceCache",
+        "PreferenceDefaultIMD",
+        "PreferenceFacialProfileEditor",
+        "PreferencePerformance",
+        "PreferenceTag",
+        "Background",
+        "ProjectDisplay",
+        "ProjectGlobalSoundSettingSection",
+        "ProjectHumanIkSection",
+        "ProjectInfo",
+        "ProjectPopcornSoundSampler",
+        "ProjectTimeline",
+        "ProjectVisualSection",
+        "Stereo",
+        "Format",
+        "OutputRange",
+        "OutputSize",
+        "Panorama",
+        "RenderQuality",
+        "RenderSpeed",
+        "Shadow",
+        "SkySetting",
+        "SkyTextureSetting",
+        "ToonShading",
+        "MultiTransformSection",
+        "TransformSection",
+        "GIAnchor",
+        "GIDiffuse",
+        "GISpecular",
+        "VXGISection",
+        "WrinkleDevToolSection",
+        "WrinkleGeneralSection",
+        "WrinkleInfluenceSection",
+        "WrinkleTemplateSection",
+        "WrinkleTextureSection"
+      ]
+    },
+    "AccuRIG                                                                              ": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "CCAutoRigSection"
+      ]
+    },
+    "C": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "AvatarCreatorShaping"
+      ]
+    },
+    "H": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "AvatarCreatorShaping",
+        "CCExpressionEditorSection",
+        "BoneManager"
+      ]
+    },
+    "S": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "AvatarCreatorShaping",
+        "Display"
+      ]
+    },
+    "ActorMIXER": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "AvatarMixerAbout",
+        "CAvatarMixerBaseSelectionDialog",
+        "CAvatarMixerDialog",
+        "CCAvatarShapingPlugin",
+        "CCBasics",
+        "MainWindow"
+      ]
+    },
+    "www.reallusion.com": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "AvatarMixerAbout",
+        "CCSkinGenAbout",
+        "SmartGalleryAbout",
+        "FaceToolAbout",
+        "FaceToolAboutTrial",
+        "AboutDlg",
+        "TrialAboutDlg",
+        "OmniverseAbout",
+        "OmniverseAboutIC"
+      ]
+    },
+    "Debug": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "AvatarMixerRandomDialog",
+        "CAvatarMixerDialog"
+      ]
+    },
+    "<html><head/><body><p>設定每個 Part 隨機幾個 MixerPreset<br/>注意: 不會儲存，關掉 AP 就會回到預設值</p></body></html>": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "AvatarMixerRandomDialog"
+      ]
+    },
+    "Default Male 說明文字": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "CAvatarMixerBaseSelectionDialog"
+      ]
+    },
+    "Default Female 說明文字": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "CAvatarMixerBaseSelectionDialog"
+      ]
+    },
+    "Current 說明文字": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "CAvatarMixerBaseSelectionDialog"
+      ]
+    },
+    "Latest  說明文字": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "CAvatarMixerBaseSelectionDialog"
+      ]
+    },
+    "<html><head/><body><p><br/></p></body></html>": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "CAvatarMixerDialog",
+        "FlattenTextureSize"
+      ]
+    },
+    "...": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "CAvatarMixerDialog",
+        "ImportExpressionViaObjDlg",
+        "IntegerValueSliderWidgetConstraint",
+        "IntegerValueSliderWidgetExpression",
+        "IntegerValueSliderWidgetViseme",
+        "SliderEditorDlg",
+        "CCBoneSetting",
+        "CCPlayPanel",
+        "CCPlayPanelMini",
+        "LevelCharacterCustomDlg",
+        "LevelStaticHandShapeDlg",
+        "SubItemPolygonReduction",
+        "ZBPathSettings",
+        "ImportCamera",
+        "IBLSection",
+        "ImageLayerTextureSetting",
+        "FacePuppet",
+        "MorphSliderWidget",
+        "SoftClothMaterialDlg",
+        "PreferenceDefaultIMD",
+        "PreferenceProject",
+        "PreferenceSystem",
+        "ProjectPopcornSoundSampler",
+        "SkyTextureSetting"
+      ]
+    },
+    "AvatarShaping": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "CCAvatarShapingPlugin"
+      ]
+    },
+    "SkinGen Premium": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "CCAvatarShapingPlugin",
+        "MainWindow"
+      ]
+    },
+    "Extend\nfaf\nfafa": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "ChangeConstraintTypeDialog",
+        "ChangeExpressionSetDialog"
+      ]
+    },
+    "CCSkinGen": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "CCSkinGenAbout"
+      ]
+    },
+    "_Parts": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "CreateMixerSliderDlg"
+      ]
+    },
+    "SkinGen": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "CustomMaterialSetting"
+      ]
+    },
+    "Character Creator": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "CreateSliderErrorMsgDlg",
+        "CCAvatarTagSection",
+        "TurntableSection",
+        "CCSilentIO",
+        "MainWindow",
+        "CCMotionAction"
+      ]
+    },
+    "U": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "CCExpressionEditorSection",
+        "Display",
+        "TextureSetting",
+        "Uvsetting",
+        "SkyTextureSetting"
+      ]
+    },
+    "D": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "CCExpressionEditorSection",
+        "AiPosingDialog"
+      ]
+    },
+    "*.Fbx": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "ImportExpressionViaFbxAnimationDialog",
+        "ImportExpressionViaFbxBlendshapeDialog",
+        "CCMakeTransformerData",
+        "qtSelectBaseWidget"
+      ]
+    },
+    "*.FbxKey": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "ImportExpressionViaFbxAnimationDialog",
+        "qtSelectBaseWidget"
+      ]
+    },
+    "*.iAvatar": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "ImportExpressionViaObjDlg",
+        "SetExpressionBaseDialog",
+        "SliderEditorDlg"
+      ]
+    },
+    "Eyelash_Upper": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "SliderEditorDlg"
+      ]
+    },
+    "Eyelash_Lower": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "SliderEditorDlg"
+      ]
+    },
+    "Headshot": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "SliderEditorDlg",
+        "MainWindow"
+      ]
+    },
+    "1024": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "CExportResolution",
+        "BakeNormalDialog",
+        "LevelCharacterCustomDlg",
+        "SelectGameBaseUVDlg",
+        "CCRemeshInScene",
+        "OptimizeElementMesh",
+        "OptimizeMesh",
+        "ExportHeadDialog",
+        "MergeMaterialOptionDialog",
+        "OmniverseClientDialog"
+      ]
+    },
+    "2048": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "CExportResolution",
+        "BakeNormalDialog",
+        "LevelCharacterCustomDlg",
+        "SelectGameBaseUVDlg",
+        "CCRemeshInScene",
+        "OptimizeElementMesh",
+        "OptimizeMesh",
+        "ExportHeadDialog",
+        "MergeMaterialOptionDialog",
+        "OmniverseClientDialog"
+      ]
+    },
+    "4096": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "CExportResolution",
+        "BakeNormalDialog",
+        "LevelCharacterCustomDlg",
+        "SelectGameBaseUVDlg",
+        "CCRemeshInScene",
+        "OptimizeElementMesh",
+        "OptimizeMesh",
+        "ExportHeadDialog",
+        "MergeMaterialOptionDialog",
+        "OmniverseClientDialog"
+      ]
+    },
+    "SubD 1": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "BakeNormalDialog",
+        "CCBasics",
+        "LinkSubdivTextureDialog"
+      ]
+    },
+    "SubD 0": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "BakeNormalDialog",
+        "CCBasics",
+        "MainWindow",
+        "LinkSubdivTextureDialog"
+      ]
+    },
+    "8192": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "BakeNormalDialog"
+      ]
+    },
+    "ShowCurrrentObjectBonePoseLine": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "CCBasics"
+      ]
+    },
+    "(Internal) Initial Layout": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "CCBasics",
+        "MainWindow"
+      ]
+    },
+    "SubD 2": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "CCBasics",
+        "LinkSubdivTextureDialog"
+      ]
+    },
+    "CC5 HD": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "CCBasics",
+        "CCTransformerPlugin",
+        "MainWindow",
+        "ChangeExpressionSetDialog"
+      ]
+    },
+    "AI Studio": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "CCBasics",
+        "MainWindow",
+        "AIStudioToolbar"
+      ]
+    },
+    "N": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "BoneManager"
+      ]
+    },
+    "HI": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "BoneManager"
+      ]
+    },
+    "FB": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "BoneManager"
+      ]
+    },
+    "Us": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "BoneManager"
+      ]
+    },
+    "Sp": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "BoneManager"
+      ]
+    },
+    "Un": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "BoneManager"
+      ]
+    },
+    "B + RMB": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "CCEditMesh"
+      ]
+    },
+    "B + LMB": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "CCEditMesh"
+      ]
+    },
+    "B + MMB": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "CCEditMesh"
+      ]
+    },
+    "00:00:00": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "CCPlayPanel"
+      ]
+    },
+    "0.25x": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "CCPlayPanel",
+        "CCPlayPanelMini"
+      ]
+    },
+    "0.5x": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "CCPlayPanel",
+        "CCPlayPanelMini"
+      ]
+    },
+    "0.75x": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "CCPlayPanel",
+        "CCPlayPanelMini"
+      ]
+    },
+    "1x": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "CCPlayPanel",
+        "CCPlayPanelMini"
+      ]
+    },
+    "1.25x": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "CCPlayPanel",
+        "CCPlayPanelMini"
+      ]
+    },
+    "1.5x": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "CCPlayPanel",
+        "CCPlayPanelMini"
+      ]
+    },
+    "+": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "LevelCharacterCustomDlg"
+      ]
+    },
+    "-": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "LevelCharacterCustomDlg",
+        "ApplyFacialProfile",
+        "ProjectInfo"
+      ]
+    },
+    "R": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "LevelCharacterCustomDlg",
+        "ApplyExpressionContent",
+        "AiPosingDialog",
+        "AiPosingSuggestDialog2"
+      ]
+    },
+    "LOD 1 (54)": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "LevelCharacterCustomDlg"
+      ]
+    },
+    "LOD 2 (22)": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "LevelCharacterCustomDlg"
+      ]
+    },
+    "1": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "LevelCharacterCustomDlg",
+        "CCClothEditSection",
+        "ClothFitting",
+        "CCtoZBrushDlg"
+      ]
+    },
+    "2": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "LevelCharacterCustomDlg",
+        "CCtoZBrushDlg"
+      ]
+    },
+    "3": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "LevelCharacterCustomDlg",
+        "CCtoZBrushDlg"
+      ]
+    },
+    "512": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "LevelCharacterCustomDlg",
+        "SelectGameBaseUVDlg",
+        "OptimizeElementMesh",
+        "OptimizeMesh",
+        "ExportHeadDialog",
+        "MergeMaterialOptionDialog",
+        "OmniverseClientDialog"
+      ]
+    },
+    "AO": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "LevelCharacterCustomDlg",
+        "ExcludeEffectGlobalSetting",
+        "ResourceMap",
+        "TextureSetting"
+      ]
+    },
+    "actorBUILD": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "LevelCharacterDlg"
+      ]
+    },
+    "LOD 1": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "LevelCharacterDlg"
+      ]
+    },
+    "LOD 2": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "LevelCharacterDlg"
+      ]
+    },
+    " ": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "LevelCharacterDlg",
+        "AvatarGroupPresetDialog",
+        "AvatarGroupRandomDialog",
+        "TextEditMsgDialog"
+      ]
+    },
+    "此處字串AP會設定": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "SelectBakeTextureSizeDlg"
+      ]
+    },
+    "4096x4096": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "ExportSketchfabDialog",
+        "PreferenceViewPort"
+      ]
+    },
+    "2048x2048": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "ExportSketchfabDialog",
+        "PreferenceViewPort"
+      ]
+    },
+    "1024x1024": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "ExportSketchfabDialog",
+        "PreferenceViewPort"
+      ]
+    },
+    "512x512": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "ExportSketchfabDialog",
+        "PreferenceViewPort"
+      ]
+    },
+    "256x256": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "ExportSketchfabDialog",
+        "PreferenceViewPort"
+      ]
+    },
+    "01": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "SketchfabMotion",
+        "ProjectInfo"
+      ]
+    },
+    "InstaLOD": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "CCLod"
+      ]
+    },
+    "LOD": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "CCLod",
+        "PreferenceLOD"
+      ]
+    },
+    "*.Json": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "OptimizeElementMesh",
+        "OptimizeMesh",
+        "SubItemPolygonReduction",
+        "CCMakeTransformerData"
+      ]
+    },
+    "L_UpperArm": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "CCAutoHideBodyMeshSection"
+      ]
+    },
+    "L_Forearm": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "CCAutoHideBodyMeshSection"
+      ]
+    },
+    "R_UpperArm": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "CCAutoHideBodyMeshSection"
+      ]
+    },
+    "R_Forearm": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "CCAutoHideBodyMeshSection"
+      ]
+    },
+    "R_Calf": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "CCAutoHideBodyMeshSection"
+      ]
+    },
+    "R_Foot": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "CCAutoHideBodyMeshSection"
+      ]
+    },
+    "L_Calf": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "CCAutoHideBodyMeshSection"
+      ]
+    },
+    "L_Foot": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "CCAutoHideBodyMeshSection"
+      ]
+    },
+    "R_Clavicle": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "CCAutoHideBodyMeshSection"
+      ]
+    },
+    "L_Clavicle": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "CCAutoHideBodyMeshSection"
+      ]
+    },
+    "R_Hand": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "CCAutoHideBodyMeshSection",
+        "EditMotionLayer"
+      ]
+    },
+    "L_Hand": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "CCAutoHideBodyMeshSection",
+        "EditMotionLayer"
+      ]
+    },
+    "R_Toe": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "CCAutoHideBodyMeshSection"
+      ]
+    },
+    "L_Toe": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "CCAutoHideBodyMeshSection"
+      ]
+    },
+    "qtDeleteHotKeyAction": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "CCAutoHideBodyMeshSection"
+      ]
+    },
+    " _Category": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "BodyMorphSlidersDlg"
+      ]
+    },
+    "&FBX": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "CCSilentIO",
+        "MainWindow"
+      ]
+    },
+    "Substance Painter": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "CCSilentIO",
+        "MainWindow"
+      ]
+    },
+    "&BVH": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "CCSilentIO",
+        "MainWindow"
+      ]
+    },
+    "256": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "ExportHeadDialog",
+        "MergeMaterialOptionDialog",
+        "OmniverseClientDialog"
+      ]
+    },
+    "0": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "CCClothEditSection",
+        "ClothFitting",
+        "ProjectInfo"
+      ]
+    },
+    ".1": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "CCClothEditSection"
+      ]
+    },
+    ".25": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "CCClothEditSection",
+        "ClothFitting"
+      ]
+    },
+    ".5": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "CCClothEditSection"
+      ]
+    },
+    ".75": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "CCClothEditSection",
+        "ClothFitting"
+      ]
+    },
+    ".9": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "CCClothEditSection"
+      ]
+    },
+    "*.Fbx *.Json": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "CCMakeTransformerData"
+      ]
+    },
+    "&CC3": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "CCTransformerPlugin",
+        "MainWindow"
+      ]
+    },
+    "&GoZ": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "FaceToolsPlugin",
+        "MainWindow"
+      ]
+    },
+    "ZBrush": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "FaceToolsSection"
+      ]
+    },
+    "GoZ": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "WrinkleAdvancedGoZDlg",
+        "ZBrushGoZFaceToolsDlg",
+        "CCtoZBrushDlg"
+      ]
+    },
+    "Headshot v2": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "MainWindow"
+      ]
+    },
+    "Headshot 3": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "MainWindow"
+      ]
+    },
+    "Omniverse": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "MainWindow",
+        "OmniversePlugin"
+      ]
+    },
+    "toolBar_2": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MainWindow"
+      ]
+    },
+    "iAvatar": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "MainWindow"
+      ]
+    },
+    "00": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "MainWindow"
+      ]
+    },
+    "CC&1": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "MainWindow"
+      ]
+    },
+    "CC&3": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "MainWindow"
+      ]
+    },
+    "CC3&+": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "MainWindow"
+      ]
+    },
+    "US&D (Omniverse)": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "MainWindow",
+        "OmniversePlugin"
+      ]
+    },
+    "USD (Omniverse)": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "MainWindow"
+      ]
+    },
+    "Accu Rig": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "MainWindow"
+      ]
+    },
+    "PRO": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "MainWindow"
+      ]
+    },
+    "(空)": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "ProportionWnd_Action"
+      ]
+    },
+    "*.iAvatar *.Fbx": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "qtSelectBaseWidget"
+      ]
+    },
+    "DirectX 11": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "SelectGraphicsMode"
+      ]
+    },
+    "DirectX 9": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "SelectGraphicsMode"
+      ]
+    },
+    "Dialog": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "SingleInputDialog"
+      ]
+    },
+    "HBAO+": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "AmbientOcclusion"
+      ]
+    },
+    "HBAO": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "AmbientOcclusion"
+      ]
+    },
+    "COCO": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "AmbientOcclusion"
+      ]
+    },
+    "BODY25": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "AmbientOcclusion"
+      ]
+    },
+    "A-A": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "ApplyExpressionContent"
+      ]
+    },
+    "PopcornFX": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "AttributeModify"
+      ]
+    },
+    "IBL": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "ImageLayer_Action",
+        "ExcludeEffectGlobalSetting"
+      ]
+    },
+    "DRM": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "InternalFunctionModify"
+      ]
+    },
+    "MotionDirector": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "InternalFunctionModify"
+      ]
+    },
+    "Ai": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "InternalFunctionModify"
+      ]
+    },
+    "L_Thumb": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "ActorProprotion"
+      ]
+    },
+    "L_Forefinger": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "ActorProprotion"
+      ]
+    },
+    "L_Middle": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "ActorProprotion"
+      ]
+    },
+    "L_Ring": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "ActorProprotion"
+      ]
+    },
+    "L_Little": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "ActorProprotion"
+      ]
+    },
+    "R_Thumb": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "ActorProprotion"
+      ]
+    },
+    "R_Forefinger": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "ActorProprotion"
+      ]
+    },
+    "R_Middle": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "ActorProprotion"
+      ]
+    },
+    "R_Ring": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "ActorProprotion"
+      ]
+    },
+    "R_Little": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "ActorProprotion"
+      ]
+    },
+    "   Y": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "AvatarPoseOffsetEditorWidget"
+      ]
+    },
+    "   Z": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "AvatarPoseOffsetEditorWidget"
+      ]
+    },
+    "AvatarProprotionUi": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "AvatarProportionUi"
+      ]
+    },
+    "iClone": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "ICActorProportion_Action",
+        "CCGlobalPhysicsSetting",
+        "LensFlareEffectSection",
+        "LensFlareGlobalSettingSection",
+        "LensFlareLayerListSection",
+        "CCMotionSection",
+        "CCMotionSettingSection",
+        "CCSetHIKTPoseSection",
+        "MotionSection",
+        "MorphSliderWidget",
+        "MorphSliderMeshNameWidget",
+        "MotionPuppet_PresetSlider",
+        "Preference_Action",
+        "PreferenceContent",
+        "PreferenceControl",
+        "PreferenceDisplay",
+        "PreferenceExternalTexture",
+        "PreferenceGrid",
+        "PreferenceInterface",
+        "PreferenceLOD",
+        "PreferenceProject",
+        "PreferenceSound",
+        "PreferenceSystem",
+        "PreferenceTextureEditorPerformance",
+        "PreferenceUnit",
+        "PreferenceViewPort"
+      ]
+    },
+    "200mm": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "Camera"
+      ]
+    },
+    "35mm": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "Camera"
+      ]
+    },
+    "80mm": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "Camera"
+      ]
+    },
+    "50mm": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "Camera"
+      ]
+    },
+    "105mm": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "Camera"
+      ]
+    },
+    "20mm": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "Camera"
+      ]
+    },
+    "EV100": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "Exposure"
+      ]
+    },
+    "EV100 :": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "Exposure"
+      ]
+    },
+    "CamRotate": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "CamereToolbars"
+      ]
+    },
+    "新增欄位": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "CharacterPhysicsCollisionShape"
+      ]
+    },
+    "5": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "ClothFitting",
+        "CCtoZBrushDlg",
+        "PreferencePerformance"
+      ]
+    },
+    "PBR": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "ColorManagement"
+      ]
+    },
+    "4": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "CCtoZBrushDlg"
+      ]
+    },
+    "6": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "CCtoZBrushDlg"
+      ]
+    },
+    "7": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "CCtoZBrushDlg"
+      ]
+    },
+    "CC GoZ Plus": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "GoZVersionDlg",
+        "GoZPlugin"
+      ]
+    },
+    "qtGoZAction": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "GoZPlugin"
+      ]
+    },
+    "HDR": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "HDRSection",
+        "ExcludeEffectGlobalSetting",
+        "PreferenceViewPort"
+      ]
+    },
+    "2048x1024": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "IBLSection"
+      ]
+    },
+    "4096x2048": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "IBLSection",
+        "OutputSize"
+      ]
+    },
+    "8192x4096": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "IBLSection"
+      ]
+    },
+    "16384x8192": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "IBLSection"
+      ]
+    },
+    "U :": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "ImageLayerTextureSetting"
+      ]
+    },
+    "V :": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "ImageLayerTextureSetting"
+      ]
+    },
+    "U : ": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "ImageLayerTextureSetting"
+      ]
+    },
+    "V : ": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "ImageLayerTextureSetting"
+      ]
+    },
+    "128  X  128": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "DeluminateLight",
+        "Light",
+        "Shadow"
+      ]
+    },
+    "256  X  256": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "DeluminateLight",
+        "Light",
+        "Shadow"
+      ]
+    },
+    "512  X  512": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "DeluminateLight",
+        "Light",
+        "Shadow"
+      ]
+    },
+    "1024  X  1024": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "DeluminateLight",
+        "Light",
+        "Shadow"
+      ]
+    },
+    "2048  X  2048": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "DeluminateLight",
+        "Light",
+        "Shadow"
+      ]
+    },
+    "4096  X  4096": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "DeluminateLight",
+        "Light",
+        "Shadow"
+      ]
+    },
+    "IES :": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "IesLight"
+      ]
+    },
+    "Esc": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "MaterialUIAction",
+        "EditReachTarget",
+        "FacePuppet",
+        "MotionPuppet",
+        "SoftClothMaterialDlg"
+      ]
+    },
+    "Bmp": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "MergeMaterialOptionDialog",
+        "Format"
+      ]
+    },
+    "Jpeg": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "MergeMaterialOptionDialog"
+      ]
+    },
+    "Tga": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "MergeMaterialOptionDialog",
+        "Format"
+      ]
+    },
+    "Png": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "MergeMaterialOptionDialog",
+        "Format"
+      ]
+    },
+    "Tiff": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "MergeMaterialOptionDialog"
+      ]
+    },
+    "exportCurrentValue": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "ShaderSetting"
+      ]
+    },
+    " Substance": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "SubstanceSection"
+      ]
+    },
+    "V": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "TextureSetting",
+        "Uvsetting",
+        "SkyTextureSetting"
+      ]
+    },
+    "AccuPOSE": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "AiPosingDialog",
+        "MotionAction",
+        "MotionSection"
+      ]
+    },
+    "SelectUpCP": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "AiPosingDialog"
+      ]
+    },
+    "SelectDownUp": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "AiPosingDialog"
+      ]
+    },
+    "SelectDown": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "AiPosingDialog",
+        "AiPosingSuggestDialog2"
+      ]
+    },
+    "左手": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "AiPosingSuggestDialog2"
+      ]
+    },
+    "上半": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "AiPosingSuggestDialog2"
+      ]
+    },
+    "右腳": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "AiPosingSuggestDialog2"
+      ]
+    },
+    "左腳": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "AiPosingSuggestDialog2"
+      ]
+    },
+    "軀幹": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "AiPosingSuggestDialog2"
+      ]
+    },
+    "雙手": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "AiPosingSuggestDialog2"
+      ]
+    },
+    "下半": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "AiPosingSuggestDialog2"
+      ]
+    },
+    "右手": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "AiPosingSuggestDialog2"
+      ]
+    },
+    "四肢": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "AiPosingSuggestDialog2"
+      ]
+    },
+    "全身": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "AiPosingSuggestDialog2"
+      ]
+    },
+    "T": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "AiPosingSuggestDialog2"
+      ]
+    },
+    "<": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "AiPosingSuggestDialog2"
+      ]
+    },
+    ">": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "AiPosingSuggestDialog2"
+      ]
+    },
+    "SelectUpStyle": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "AiPosingSuggestDialog2"
+      ]
+    },
+    "SelectUp": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "AiPosingSuggestDialog2"
+      ]
+    },
+    "L_Arm": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "EditMotionLayer"
+      ]
+    },
+    "R_Arm": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "EditMotionLayer"
+      ]
+    },
+    "L_Leg": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "EditMotionLayer"
+      ]
+    },
+    "R_Fingers": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "EditMotionLayer"
+      ]
+    },
+    "L_Finger": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "EditMotionLayer"
+      ]
+    },
+    "R_Leg": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "EditMotionLayer"
+      ]
+    },
+    "TX": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "EditReachTarget"
+      ]
+    },
+    "TY": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "EditReachTarget"
+      ]
+    },
+    "TZ": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "EditReachTarget"
+      ]
+    },
+    "RZ": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "EditReachTarget"
+      ]
+    },
+    "RX": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "EditReachTarget"
+      ]
+    },
+    "RY": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "EditReachTarget"
+      ]
+    },
+    "Motion LIVE": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "MotionAction",
+        "MotionSection"
+      ]
+    },
+    "Perform1": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Perform2": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Perform3": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Perform4": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Perform5": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Perform6": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Perform7": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Perform8": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Perform9": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Perform10": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Perform11": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Perform12": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Perform13": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Perform14": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Perform15": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Perform16": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Perform17": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Perform18": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Perform19": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Perform20": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Perform21": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Perform22": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Perform23": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Perform24": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Perform25": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Perform26": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Perform27": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Perform28": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Perform29": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Perform30": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Perform31": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Perform32": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Perform33": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Perform34": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Perform35": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Perform36": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Perform37": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Perform38": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Perform39": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Perform40": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Perform41": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Perform42": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Perform43": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Perform44": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Perform45": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Perform46": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Perform47": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Perform48": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Perform49": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Perform50": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Move1": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Move2": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Move3": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Move4": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Move5": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Move6": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Move7": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Move8": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Move9": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Move10": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Move11": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Move12": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Move13": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Move14": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Move15": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Move16": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Move17": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Move18": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Move19": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Move20": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Move21": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Move22": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Move23": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Move24": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Move25": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Move26": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Move27": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Move28": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Move29": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Move30": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Move31": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Move32": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Move33": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Move34": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Move35": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Move36": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Move37": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Move38": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Move39": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Move40": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Move41": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Move42": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Move43": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Move44": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Move45": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Move46": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Move47": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Move48": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Move49": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Move50": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Operate1": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Operate2": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Operate3": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Operate4": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Operate5": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Operate6": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Operate7": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Operate8": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Operate9": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Operate10": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Script1": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Script2": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Script3": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Script4": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Script5": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Script6": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Script7": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Script8": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Script9": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Script10": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Operate11": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Operate12": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Operate13": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Operate14": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Operate15": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Operate16": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Operate17": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Operate18": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Operate19": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Operate20": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Operate21": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Operate22": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Operate23": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Operate24": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Operate25": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Operate26": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Operate27": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Operate28": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Operate29": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Operate30": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Operate31": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Operate32": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Operate33": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Operate34": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Operate35": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Operate36": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Operate37": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Operate38": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Operate39": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Operate40": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Operate41": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Operate42": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Operate43": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Operate44": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Operate45": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Operate46": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Operate47": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Operate48": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Operate49": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Operate50": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Script11": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Script12": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Script13": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Script14": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Script15": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Script16": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Script17": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Script18": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Script19": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Script20": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Script21": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Script22": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Script23": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Script24": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Script25": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Script26": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Script27": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Script28": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Script29": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Script30": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Script31": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Script32": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Script33": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Script34": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Script35": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Script36": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Script37": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Script38": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Script39": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Script40": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Script41": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Script42": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Script43": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Script44": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Script45": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Script46": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Script47": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Script48": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Script49": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Script50": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "MotionAction"
+      ]
+    },
+    "Section Name TODO": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "SectionTemplate"
+      ]
+    },
+    "qtQualityAction": {
+      "reason": "internal/debug placeholder",
+      "contexts": [
+        "Preference_Action"
+      ]
+    },
+    "Blender-2.8": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "PreferenceControl"
+      ]
+    },
+    "Maya": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "PreferenceControl"
+      ]
+    },
+    "3dsMax": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "PreferenceControl"
+      ]
+    },
+    "Motion Builder": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "PreferenceControl"
+      ]
+    },
+    "Ctrl+Alt": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "PreferenceControl"
+      ]
+    },
+    "Alt": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "PreferenceControl"
+      ]
+    },
+    "Alt+Shift": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "PreferenceControl"
+      ]
+    },
+    "Ctrl+Shift": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "PreferenceControl"
+      ]
+    },
+    "Ctrl+Alt+Shift": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "PreferenceControl"
+      ]
+    },
+    "LMB": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "PreferenceControl"
+      ]
+    },
+    "RMB": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "PreferenceControl"
+      ]
+    },
+    "MMB": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "PreferenceControl"
+      ]
+    },
+    "LMB+RMB": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "PreferenceControl"
+      ]
+    },
+    "LMB/RMB": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "PreferenceControl"
+      ]
+    },
+    "Motion Director": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "PreferenceDefaultIMD"
+      ]
+    },
+    "[ICPreference] 進入 Edit Expression 時，角色的 Motion 狀態設定": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "PreferenceFacialProfileEditor"
+      ]
+    },
+    "[ICPreference] Keep Origin Pose ( 除了 Visime)": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "PreferenceFacialProfileEditor"
+      ]
+    },
+    "[ICPreference] 下次進mode才會生效": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "PreferenceFacialProfileEditor"
+      ]
+    },
+    "30": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "PreferencePerformance",
+        "ProjectTimeline",
+        "Format",
+        "OmniverseClientDialog"
+      ]
+    },
+    "60": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "PreferencePerformance",
+        "ProjectTimeline",
+        "Format",
+        "OmniverseClientDialog"
+      ]
+    },
+    "80": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "PreferencePerformance"
+      ]
+    },
+    "90": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "PreferencePerformance"
+      ]
+    },
+    "100": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "PreferencePerformance",
+        "CDlgVideoCompr"
+      ]
+    },
+    "Substance": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "PreferenceViewPort"
+      ]
+    },
+    "8192x8192": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "PreferenceViewPort"
+      ]
+    },
+    "HumanIK": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "ProjectHumanIkSection"
+      ]
+    },
+    "2013": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "ProjectHumanIkSection"
+      ]
+    },
+    "2014": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "ProjectHumanIkSection"
+      ]
+    },
+    "2016": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "ProjectHumanIkSection"
+      ]
+    },
+    "hh:mm:ss": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "ProjectInfo"
+      ]
+    },
+    "02": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "ProjectInfo"
+      ]
+    },
+    "03": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "ProjectInfo"
+      ]
+    },
+    "04": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "ProjectInfo"
+      ]
+    },
+    "05": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "ProjectInfo"
+      ]
+    },
+    "06": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "ProjectInfo"
+      ]
+    },
+    "07": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "ProjectInfo"
+      ]
+    },
+    "08": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "ProjectInfo"
+      ]
+    },
+    "09": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "ProjectInfo"
+      ]
+    },
+    "10": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "ProjectInfo"
+      ]
+    },
+    "11": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "ProjectInfo"
+      ]
+    },
+    "12": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "ProjectInfo",
+        "ProjectTimeline",
+        "Format"
+      ]
+    },
+    "13": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "ProjectInfo"
+      ]
+    },
+    "14": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "ProjectInfo"
+      ]
+    },
+    "15": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "ProjectInfo"
+      ]
+    },
+    "24": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "ProjectTimeline",
+        "Format",
+        "OmniverseClientDialog"
+      ]
+    },
+    "25": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "ProjectTimeline",
+        "Format"
+      ]
+    },
+    "120": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "ProjectTimeline",
+        "Format",
+        "OmniverseClientDialog"
+      ]
+    },
+    "00:00:00:00": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "ProjectTimeline"
+      ]
+    },
+    "Jpg": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "Format"
+      ]
+    },
+    "Exr": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "Format"
+      ]
+    },
+    "MP4": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "Format"
+      ]
+    },
+    "AVI": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "Format"
+      ]
+    },
+    "WMV": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "Format"
+      ]
+    },
+    "WAV": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "Format"
+      ]
+    },
+    "PopVideo": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "Format"
+      ]
+    },
+    "MOV": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "Format"
+      ]
+    },
+    "HD 1080p (1920x1080)": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "OutputSize"
+      ]
+    },
+    "HD 720p (1280x720)": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "OutputSize"
+      ]
+    },
+    "DVD NTSC (720x480)": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "OutputSize"
+      ]
+    },
+    "DVD PAL (720x576)": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "OutputSize"
+      ]
+    },
+    "4:3 (1024x768)": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "OutputSize"
+      ]
+    },
+    "3:4 (768x1024)": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "OutputSize"
+      ]
+    },
+    "3:2 (960x640)": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "OutputSize"
+      ]
+    },
+    "2:3 (640x960)": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "OutputSize"
+      ]
+    },
+    "2048x1152": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "OutputSize"
+      ]
+    },
+    "帧": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "CDlgVideoCompr"
+      ]
+    },
+    "窗口": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "CDlgVideoCompr"
+      ]
+    },
+    "关于": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "CDlgVideoCompr"
+      ]
+    },
+    "确定": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "CDlgVideoCompr"
+      ]
+    },
+    "取消": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "CDlgVideoCompr"
+      ]
+    },
+    "16384 x 16384": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "SkyTextureSetting"
+      ]
+    },
+    "8192 x 8192": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "SkyTextureSetting"
+      ]
+    },
+    "4096 x 4096": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "SkyTextureSetting"
+      ]
+    },
+    "2048 x 2048": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "SkyTextureSetting"
+      ]
+    },
+    "1024 x 1024": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "SkyTextureSetting"
+      ]
+    },
+    "512 x 512": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "SkyTextureSetting"
+      ]
+    },
+    "GI": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "VXGISection"
+      ]
+    },
+    "VXAO": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "VXGISection"
+      ]
+    },
+    "head_wm1_normal_head_wm1_blink_L": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "WrinkleDevToolSection"
+      ]
+    },
+    "head_wm1_normal_head_wm1_blink_R": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "WrinkleDevToolSection"
+      ]
+    },
+    "head_wm1_normal_head_wm1_browRaiseInner_L": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "WrinkleDevToolSection"
+      ]
+    },
+    "head_wm1_normal_head_wm1_browRaiseInner_R": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "WrinkleDevToolSection"
+      ]
+    },
+    "head_wm1_normal_head_wm1_browRaiseOuter_L": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "WrinkleDevToolSection"
+      ]
+    },
+    "head_wm1_normal_head_wm1_browRaiseOuter_R": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "WrinkleDevToolSection"
+      ]
+    },
+    "head_wm1_normal_head_wm1_chinRaise_L": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "WrinkleDevToolSection"
+      ]
+    },
+    "head_wm1_normal_head_wm1_chinRaise_R": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "WrinkleDevToolSection"
+      ]
+    },
+    "head_wm1_normal_head_wm1_jawOpen": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "WrinkleDevToolSection"
+      ]
+    },
+    "head_wm1_normal_head_wm1_purse_DL": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "WrinkleDevToolSection"
+      ]
+    },
+    "head_wm1_normal_head_wm1_purse_DR": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "WrinkleDevToolSection"
+      ]
+    },
+    "head_wm1_normal_head_wm1_purse_UL": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "WrinkleDevToolSection"
+      ]
+    },
+    "head_wm1_normal_head_wm1_purse_UR": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "WrinkleDevToolSection"
+      ]
+    },
+    "head_wm1_normal_head_wm1_squintInner_L": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "WrinkleDevToolSection"
+      ]
+    },
+    "head_wm1_normal_head_wm1_squintInner_R": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "WrinkleDevToolSection"
+      ]
+    },
+    "head_wm1_normal_head_wm13_lips_DL": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "WrinkleDevToolSection"
+      ]
+    },
+    "head_wm1_normal_head_wm13_lips_DR": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "WrinkleDevToolSection"
+      ]
+    },
+    "head_wm1_normal_head_wm13_lips_UL": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "WrinkleDevToolSection"
+      ]
+    },
+    "head_wm1_normal_head_wm13_lips_UR": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "WrinkleDevToolSection"
+      ]
+    },
+    "head_wm2_normal_head_wm2_browsDown_L": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "WrinkleDevToolSection"
+      ]
+    },
+    "head_wm2_normal_head_wm2_browsDown_R": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "WrinkleDevToolSection"
+      ]
+    },
+    "head_wm2_normal_head_wm2_browsLateral_L": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "WrinkleDevToolSection"
+      ]
+    },
+    "head_wm2_normal_head_wm2_browsLateral_R": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "WrinkleDevToolSection"
+      ]
+    },
+    "head_wm2_normal_head_wm2_mouthStretch_L": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "WrinkleDevToolSection"
+      ]
+    },
+    "head_wm2_normal_head_wm2_mouthStretch_R": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "WrinkleDevToolSection"
+      ]
+    },
+    "head_wm2_normal_head_wm2_neckStretch_L": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "WrinkleDevToolSection"
+      ]
+    },
+    "head_wm2_normal_head_wm2_neckStretch_R": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "WrinkleDevToolSection"
+      ]
+    },
+    "head_wm2_normal_head_wm2_noseWrinkler_L": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "WrinkleDevToolSection"
+      ]
+    },
+    "head_wm2_normal_head_wm2_noseWrinkler_R": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "WrinkleDevToolSection"
+      ]
+    },
+    "head_wm3_normal_head_wm3_cheekRaiseInner_L": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "WrinkleDevToolSection"
+      ]
+    },
+    "head_wm3_normal_head_wm3_cheekRaiseInner_R": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "WrinkleDevToolSection"
+      ]
+    },
+    "head_wm3_normal_head_wm3_cheekRaiseOuter_L": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "WrinkleDevToolSection"
+      ]
+    },
+    "head_wm3_normal_head_wm3_cheekRaiseOuter_R": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "WrinkleDevToolSection"
+      ]
+    },
+    "head_wm3_normal_head_wm3_cheekRaiseUpper_L": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "WrinkleDevToolSection"
+      ]
+    },
+    "head_wm3_normal_head_wm3_cheekRaiseUpper_R": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "WrinkleDevToolSection"
+      ]
+    },
+    "head_wm3_normal_head_wm3_smile_L": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "WrinkleDevToolSection"
+      ]
+    },
+    "head_wm3_normal_head_wm3_smile_R": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "WrinkleDevToolSection"
+      ]
+    },
+    "head_wm3_normal_head_wm13_lips_DL": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "WrinkleDevToolSection"
+      ]
+    },
+    "head_wm3_normal_head_wm13_lips_DR": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "WrinkleDevToolSection"
+      ]
+    },
+    "head_wm3_normal_head_wm13_lips_UL": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "WrinkleDevToolSection"
+      ]
+    },
+    "head_wm3_normal_head_wm13_lips_UR": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "WrinkleDevToolSection"
+      ]
+    },
+    "128": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "OmniverseClientDialog"
+      ]
+    },
+    "omniverse://": {
+      "reason": "brand, format, identifier or non-English text",
+      "contexts": [
+        "OmniverseImportUsd",
+        "OmniverseServerDialog"
+      ]
+    }
+  }
+}

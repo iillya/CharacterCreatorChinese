@@ -1,0 +1,1261 @@
+{
+  "Accessory": [
+    "."
+  ],
+  "Actor": [
+    "."
+  ],
+  "ActorMIXER": [
+    "."
+  ],
+  "Animation": [
+    "."
+  ],
+  "Avatar Preset": [
+    "."
+  ],
+  "Cloth": [
+    "."
+  ],
+  "Hair": [
+    ".",
+    "Others\\Folder Icon",
+    "Others\\Folder Icon\\Hair\\Element",
+    "Others\\Folder Icon\\Hair\\Group",
+    "Others\\Skin Textures\\SkinGen\\3_Pattern",
+    "Others\\Skin Textures\\SkinGen\\4_Range"
+  ],
+  "Media": [
+    "."
+  ],
+  "Others": [
+    ".",
+    "Cloth"
+  ],
+  "Project": [
+    "."
+  ],
+  "Set": [
+    "."
+  ],
+  "Skin": [
+    "."
+  ],
+  "Stage": [
+    "."
+  ],
+  "Avatar Control": [
+    "Actor"
+  ],
+  "Character": [
+    "Actor"
+  ],
+  "Facial Profile": [
+    "Actor"
+  ],
+  "CC Embed Morphs": [
+    "Actor\\Avatar Control"
+  ],
+  "CC3_Character": [
+    "Actor\\Avatar Control\\CC Embed Morphs"
+  ],
+  "CC4 Characters": [
+    "Actor\\Avatar Control\\CC Embed Morphs"
+  ],
+  "CC5 Characters": [
+    "Actor\\Avatar Control\\CC Embed Morphs"
+  ],
+  "Expressions": [
+    "Actor\\Avatar Control\\CC Embed Morphs"
+  ],
+  "Eyelash": [
+    "Actor\\Avatar Control\\CC Embed Morphs",
+    "Others\\Skin Textures\\MakeUp\\4_Range"
+  ],
+  "Nail": [
+    "Actor\\Avatar Control\\CC Embed Morphs"
+  ],
+  "Pose Corrective": [
+    "Actor\\Avatar Control\\CC Embed Morphs"
+  ],
+  "Tongue": [
+    "Actor\\Avatar Control\\CC Embed Morphs"
+  ],
+  "_Mixer Ready": [
+    "Actor\\Character"
+  ],
+  "Base": [
+    "Actor\\Character\\_Mixer Ready",
+    "Others\\Profile\\Substance Preset\\3Dblock source map"
+  ],
+  "Clothed": [
+    "Actor\\Character\\_Mixer Ready"
+  ],
+  "Stylized": [
+    "Actor\\Character\\_Mixer Ready",
+    "Avatar Preset\\Head Morph"
+  ],
+  "Custom Profile": [
+    "Actor\\Facial Profile"
+  ],
+  "CC5 HD": [
+    "Actor\\Facial Profile\\Custom Profile"
+  ],
+  "Chin": [
+    "ActorMIXER"
+  ],
+  "Ears": [
+    "ActorMIXER"
+  ],
+  "Eyes": [
+    "ActorMIXER"
+  ],
+  "Forehead": [
+    "ActorMIXER"
+  ],
+  "Head": [
+    "ActorMIXER",
+    "Others\\Skin Textures\\SkinGen\\1_Source\\SkinDecal",
+    "Others\\Skin Textures\\SkinGen\\2_LayerMask",
+    "Others\\Skin Textures\\SkinGen\\3_Pattern\\DetailSkin",
+    "Skin"
+  ],
+  "Head Shape": [
+    "ActorMIXER"
+  ],
+  "Mouth": [
+    "ActorMIXER"
+  ],
+  "Nose": [
+    "ActorMIXER"
+  ],
+  "MIXER Samples": [
+    "ActorMIXER\\Chin",
+    "ActorMIXER\\Ears",
+    "ActorMIXER\\Eyes",
+    "ActorMIXER\\Forehead",
+    "ActorMIXER\\Head",
+    "ActorMIXER\\Head Shape",
+    "ActorMIXER\\Mouth",
+    "ActorMIXER\\Nose"
+  ],
+  "Head Morph": [
+    "Avatar Preset"
+  ],
+  "Gibro Work Set": [
+    "Cloth\\Others"
+  ],
+  "Mila Outfit Set": [
+    "Cloth\\Others"
+  ],
+  "Folder Icon": [
+    "Others"
+  ],
+  "Profile": [
+    "Others"
+  ],
+  "Skin Textures": [
+    "Others"
+  ],
+  "Element": [
+    "Others\\Folder Icon\\Hair"
+  ],
+  "Group": [
+    "Others\\Folder Icon\\Hair"
+  ],
+  "Beard": [
+    "Others\\Folder Icon\\Hair\\Element",
+    "Others\\Folder Icon\\Hair\\Group",
+    "Others\\Skin Textures\\SkinGen\\3_Pattern\\Hair",
+    "Others\\Skin Textures\\SkinGen\\4_Range\\Hair"
+  ],
+  "Eyebrows": [
+    "Others\\Folder Icon\\Hair\\Element",
+    "Others\\Folder Icon\\Hair\\Group"
+  ],
+  "_Legacy": [
+    "Others\\Folder Icon\\Hair\\Group\\Hair"
+  ],
+  "Face Puppet": [
+    "Others\\Profile"
+  ],
+  "Substance Preset": [
+    "Others\\Profile"
+  ],
+  "CC4 Extended": [
+    "Others\\Profile\\Face Puppet"
+  ],
+  "CC4 Standard": [
+    "Others\\Profile\\Face Puppet"
+  ],
+  "IC7 Standard": [
+    "Others\\Profile\\Face Puppet"
+  ],
+  "01 Eyes Head Look": [
+    "Others\\Profile\\Face Puppet\\CC4 Extended",
+    "Others\\Profile\\Face Puppet\\CC4 Standard"
+  ],
+  "02 Face Head Front": [
+    "Others\\Profile\\Face Puppet\\CC4 Extended",
+    "Others\\Profile\\Face Puppet\\CC4 Standard"
+  ],
+  "03 Face Head Turn": [
+    "Others\\Profile\\Face Puppet\\CC4 Extended",
+    "Others\\Profile\\Face Puppet\\CC4 Standard"
+  ],
+  "04 Face - Jaw Closed": [
+    "Others\\Profile\\Face Puppet\\CC4 Extended",
+    "Others\\Profile\\Face Puppet\\CC4 Standard"
+  ],
+  "05 Face - Jaw Open": [
+    "Others\\Profile\\Face Puppet\\CC4 Extended",
+    "Others\\Profile\\Face Puppet\\CC4 Standard"
+  ],
+  "06 Brows": [
+    "Others\\Profile\\Face Puppet\\CC4 Extended",
+    "Others\\Profile\\Face Puppet\\CC4 Standard"
+  ],
+  "07 Eyes": [
+    "Others\\Profile\\Face Puppet\\CC4 Extended",
+    "Others\\Profile\\Face Puppet\\CC4 Standard"
+  ],
+  "08 Nose Cheeks Ears": [
+    "Others\\Profile\\Face Puppet\\CC4 Extended"
+  ],
+  "09 Mouth Lips": [
+    "Others\\Profile\\Face Puppet\\CC4 Extended",
+    "Others\\Profile\\Face Puppet\\CC4 Standard"
+  ],
+  "10 Mouth Mumble": [
+    "Others\\Profile\\Face Puppet\\CC4 Extended",
+    "Others\\Profile\\Face Puppet\\CC4 Standard"
+  ],
+  "11 Mouth Tongue": [
+    "Others\\Profile\\Face Puppet\\CC4 Extended",
+    "Others\\Profile\\Face Puppet\\CC4 Standard"
+  ],
+  "12 Jaw Neck": [
+    "Others\\Profile\\Face Puppet\\CC4 Extended"
+  ],
+  "13 Head": [
+    "Others\\Profile\\Face Puppet\\CC4 Extended",
+    "Others\\Profile\\Face Puppet\\CC4 Standard"
+  ],
+  "CC4_Camila": [
+    "Others\\Profile\\Face Puppet\\CC4 Extended"
+  ],
+  "CC4_Kevin": [
+    "Others\\Profile\\Face Puppet\\CC4 Extended"
+  ],
+  "08 Nose Cheeks": [
+    "Others\\Profile\\Face Puppet\\CC4 Standard"
+  ],
+  "12 Jaw": [
+    "Others\\Profile\\Face Puppet\\CC4 Standard"
+  ],
+  "CC4_Coyote": [
+    "Others\\Profile\\Face Puppet\\CC4 Standard"
+  ],
+  "CC4_TRex": [
+    "Others\\Profile\\Face Puppet\\CC4 Standard"
+  ],
+  "00_Jade": [
+    "Others\\Profile\\Face Puppet\\IC7 Standard"
+  ],
+  "00_Zane": [
+    "Others\\Profile\\Face Puppet\\IC7 Standard"
+  ],
+  "01A_ExPlus Closed": [
+    "Others\\Profile\\Face Puppet\\IC7 Standard"
+  ],
+  "01B_ExPlus Open": [
+    "Others\\Profile\\Face Puppet\\IC7 Standard"
+  ],
+  "01C_ExPlus Brows": [
+    "Others\\Profile\\Face Puppet\\IC7 Standard"
+  ],
+  "01D_ExPlus Eyes": [
+    "Others\\Profile\\Face Puppet\\IC7 Standard"
+  ],
+  "01E_ExPlus Mouth": [
+    "Others\\Profile\\Face Puppet\\IC7 Standard"
+  ],
+  "01F_ExPlus Lips Tongue": [
+    "Others\\Profile\\Face Puppet\\IC7 Standard"
+  ],
+  "01G_ExPlus Mumble": [
+    "Others\\Profile\\Face Puppet\\IC7 Standard"
+  ],
+  "01_Stylized": [
+    "Others\\Profile\\Face Puppet\\IC7 Standard"
+  ],
+  "01_Universal Closed": [
+    "Others\\Profile\\Face Puppet\\IC7 Standard"
+  ],
+  "01_Universal Open": [
+    "Others\\Profile\\Face Puppet\\IC7 Standard"
+  ],
+  "02_Christian": [
+    "Others\\Profile\\Face Puppet\\IC7 Standard"
+  ],
+  "03_Natalie": [
+    "Others\\Profile\\Face Puppet\\IC7 Standard"
+  ],
+  "04_Cartoon Female": [
+    "Others\\Profile\\Face Puppet\\IC7 Standard"
+  ],
+  "04_Cartoon Male": [
+    "Others\\Profile\\Face Puppet\\IC7 Standard"
+  ],
+  "04_Heidi": [
+    "Others\\Profile\\Face Puppet\\IC7 Standard"
+  ],
+  "04_Mason": [
+    "Others\\Profile\\Face Puppet\\IC7 Standard"
+  ],
+  "05_Chuck": [
+    "Others\\Profile\\Face Puppet\\IC7 Standard"
+  ],
+  "05_Gwynn": [
+    "Others\\Profile\\Face Puppet\\IC7 Standard"
+  ],
+  "06_Dylan": [
+    "Others\\Profile\\Face Puppet\\IC7 Standard"
+  ],
+  "06_Jana": [
+    "Others\\Profile\\Face Puppet\\IC7 Standard"
+  ],
+  "07_Jimmy": [
+    "Others\\Profile\\Face Puppet\\IC7 Standard"
+  ],
+  "3DX_Custom": [
+    "Others\\Profile\\Face Puppet\\IC7 Standard"
+  ],
+  "Solo Feature": [
+    "Others\\Profile\\Face Puppet\\IC7 Standard"
+  ],
+  "3Dblock source map": [
+    "Others\\Profile\\Substance Preset"
+  ],
+  "Arc": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map"
+  ],
+  "Beveled": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map"
+  ],
+  "Capsule": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map"
+  ],
+  "Column": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map"
+  ],
+  "Container": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map"
+  ],
+  "Pipe": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map"
+  ],
+  "Podium": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map",
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Beveled"
+  ],
+  "Quad Mesh": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map"
+  ],
+  "Wall and Floor": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map"
+  ],
+  "Arc_001": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Arc"
+  ],
+  "Arc_002": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Arc"
+  ],
+  "Arc_003": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Arc"
+  ],
+  "Arc_004": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Arc"
+  ],
+  "Arc_005": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Arc"
+  ],
+  "Arc_006": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Arc"
+  ],
+  "Arc_007": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Arc"
+  ],
+  "Arc_008": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Arc"
+  ],
+  "Arc_009": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Arc"
+  ],
+  "Support_001": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Arc"
+  ],
+  "Support_002": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Arc"
+  ],
+  "Support_003": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Arc"
+  ],
+  "Support_004": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Arc"
+  ],
+  "Support_005": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Arc"
+  ],
+  "Support_006": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Arc"
+  ],
+  "Support_007": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Arc"
+  ],
+  "Support_008": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Arc"
+  ],
+  "Support_009": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Arc"
+  ],
+  "Support_010": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Arc"
+  ],
+  "Ball_000": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Base"
+  ],
+  "Ball_001": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Base"
+  ],
+  "Ball_002": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Base"
+  ],
+  "Ball_003": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Base"
+  ],
+  "Ball_004": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Base"
+  ],
+  "Box_001": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Base",
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Container"
+  ],
+  "Box_002": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Base",
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Container"
+  ],
+  "Box_003": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Base",
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Container"
+  ],
+  "Box_004": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Base"
+  ],
+  "Box_005": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Base"
+  ],
+  "Cone_001": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Base"
+  ],
+  "Cone_002": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Base"
+  ],
+  "Cone_003": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Base"
+  ],
+  "Cone_004": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Base"
+  ],
+  "Cone_005": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Base"
+  ],
+  "Cone_006": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Base"
+  ],
+  "Cone_007": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Base"
+  ],
+  "Cone_008": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Base"
+  ],
+  "Cross_001": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Base"
+  ],
+  "Cross_002": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Base"
+  ],
+  "Cross_003": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Base"
+  ],
+  "Cross_004": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Base"
+  ],
+  "Cylinder_001": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Base"
+  ],
+  "Cylinder_002": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Base"
+  ],
+  "Cylinder_003": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Base"
+  ],
+  "Cylinder_004": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Base"
+  ],
+  "Cylinder_005": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Base"
+  ],
+  "Pyramid_001": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Base"
+  ],
+  "Pyramid_002": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Base"
+  ],
+  "Pyramid_003": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Base"
+  ],
+  "Pyramid_004": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Base"
+  ],
+  "Pyramid_005": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Base"
+  ],
+  "Torus_001": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Base"
+  ],
+  "Torus_002": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Base"
+  ],
+  "Torus_003": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Base"
+  ],
+  "Torus_004": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Base"
+  ],
+  "Torus_005": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Base"
+  ],
+  "Torus_006": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Base"
+  ],
+  "Torus_007": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Base"
+  ],
+  "Torus_008": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Base"
+  ],
+  "Box": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Beveled",
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Quad Mesh"
+  ],
+  "Caltrop": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Beveled"
+  ],
+  "Cylindania": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Beveled"
+  ],
+  "Cylinder": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Beveled"
+  ],
+  "Dodecahedron": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Beveled"
+  ],
+  "Hexagonal_Prism": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Beveled"
+  ],
+  "Hexagonal_Pyramid": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Beveled"
+  ],
+  "Rounded_Box": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Beveled"
+  ],
+  "Sphere": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Beveled",
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Quad Mesh"
+  ],
+  "Twisted_Box": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Beveled"
+  ],
+  "Capsule_001": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Capsule"
+  ],
+  "Capsule_002": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Capsule"
+  ],
+  "Capsule_003": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Capsule"
+  ],
+  "Capsule_004": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Capsule"
+  ],
+  "Capsule_005": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Capsule"
+  ],
+  "Capsule_006": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Capsule"
+  ],
+  "Capsule_007": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Capsule"
+  ],
+  "Capsule_008": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Capsule"
+  ],
+  "Capsule_009": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Capsule"
+  ],
+  "Capsule_010": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Capsule"
+  ],
+  "Capsule_011": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Capsule"
+  ],
+  "Capsule_012": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Capsule"
+  ],
+  "Capsule_013": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Capsule"
+  ],
+  "Capsule_014": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Capsule"
+  ],
+  "Capsule_015": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Capsule"
+  ],
+  "Capsule_016": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Capsule"
+  ],
+  "Capsule_017": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Capsule"
+  ],
+  "Capsule_018": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Capsule"
+  ],
+  "Capsule_019": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Capsule"
+  ],
+  "Capsule_020": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Capsule"
+  ],
+  "Capsule_021": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Capsule"
+  ],
+  "Capsule_022": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Capsule"
+  ],
+  "Capsule_023": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Capsule"
+  ],
+  "Capsule_024": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Capsule"
+  ],
+  "Capsule_025": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Capsule"
+  ],
+  "Capsule_026": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Capsule"
+  ],
+  "Capsule_027": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Capsule"
+  ],
+  "Capsule_028": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Capsule"
+  ],
+  "Capsule_029": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Capsule"
+  ],
+  "Capsule_030": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Capsule"
+  ],
+  "Capsule_031": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Capsule"
+  ],
+  "Column_001": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Column"
+  ],
+  "Column_002": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Column"
+  ],
+  "Column_003": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Column"
+  ],
+  "Column_004": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Column"
+  ],
+  "Column_005": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Column"
+  ],
+  "Column_006": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Column"
+  ],
+  "Column_007": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Column"
+  ],
+  "Column_008": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Column"
+  ],
+  "Column_009": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Column"
+  ],
+  "Column_010": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Column"
+  ],
+  "Column_011": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Column"
+  ],
+  "Column_012": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Column"
+  ],
+  "Column_013": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Column"
+  ],
+  "Column_014": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Column"
+  ],
+  "Bowl_001": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Container"
+  ],
+  "Bowl_002": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Container"
+  ],
+  "Bowl_003": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Container"
+  ],
+  "Can_001": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Container"
+  ],
+  "Pipe_001": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Pipe"
+  ],
+  "Pipe_002": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Pipe"
+  ],
+  "Pipe_003": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Pipe"
+  ],
+  "Pipe_004": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Pipe"
+  ],
+  "Pipe_005": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Pipe"
+  ],
+  "Pipe_006": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Pipe"
+  ],
+  "Pipe_007": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Pipe"
+  ],
+  "Pipe_008": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Pipe"
+  ],
+  "Pipe_009": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Pipe"
+  ],
+  "Pipe_010": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Pipe"
+  ],
+  "Pipe_011": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Pipe"
+  ],
+  "Pipe_012": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Pipe"
+  ],
+  "Pipe_013": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Pipe"
+  ],
+  "Pipe_014": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Pipe"
+  ],
+  "Pipe_015": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Pipe"
+  ],
+  "Pipe_016": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Pipe"
+  ],
+  "Pipe_017": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Pipe"
+  ],
+  "Podium_001": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Podium"
+  ],
+  "Podium_002": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Podium"
+  ],
+  "Podium_003": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Podium"
+  ],
+  "Podium_004": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Podium"
+  ],
+  "Podium_005": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Podium"
+  ],
+  "Podium_006": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Podium"
+  ],
+  "Podium_007": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Podium"
+  ],
+  "Podium_008": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Podium"
+  ],
+  "Podium_009": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Podium"
+  ],
+  "Podium_010": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Podium"
+  ],
+  "Podium_011": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Podium"
+  ],
+  "Podium_012": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Podium"
+  ],
+  "Plane_001": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Quad Mesh"
+  ],
+  "Plane_002": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Quad Mesh"
+  ],
+  "Plane_003": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Quad Mesh"
+  ],
+  "Plane_004": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Quad Mesh"
+  ],
+  "Door_001": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Wall and Floor"
+  ],
+  "Floor_001": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Wall and Floor"
+  ],
+  "Wall_001": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Wall and Floor"
+  ],
+  "Wall_002": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Wall and Floor"
+  ],
+  "Wall_003": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Wall and Floor"
+  ],
+  "Wall_004": [
+    "Others\\Profile\\Substance Preset\\3Dblock source map\\Wall and Floor"
+  ],
+  "MakeUp": [
+    "Others\\Skin Textures"
+  ],
+  "SkinBase": [
+    "Others\\Skin Textures"
+  ],
+  "SkinGen": [
+    "Others\\Skin Textures"
+  ],
+  "Wrinkle References": [
+    "Others\\Skin Textures"
+  ],
+  "1_Source": [
+    "Others\\Skin Textures\\MakeUp",
+    "Others\\Skin Textures\\SkinGen"
+  ],
+  "4_Range": [
+    "Others\\Skin Textures\\MakeUp",
+    "Others\\Skin Textures\\SkinGen"
+  ],
+  "Decal": [
+    "Others\\Skin Textures\\MakeUp\\1_Source"
+  ],
+  "Eyebrow": [
+    "Others\\Skin Textures\\MakeUp\\1_Source",
+    "Others\\Skin Textures\\MakeUp\\1_Source\\Decal"
+  ],
+  "CC3_DH_0Female": [
+    "Others\\Skin Textures\\MakeUp\\1_Source\\Decal\\Eyebrow",
+    "Others\\Skin Textures\\SkinGen\\1_Source\\BaseSkin"
+  ],
+  "CC3_DH_0Male": [
+    "Others\\Skin Textures\\MakeUp\\1_Source\\Decal\\Eyebrow",
+    "Others\\Skin Textures\\SkinGen\\1_Source\\BaseSkin"
+  ],
+  "Female": [
+    "Others\\Skin Textures\\MakeUp\\1_Source\\Eyebrow"
+  ],
+  "Male": [
+    "Others\\Skin Textures\\MakeUp\\1_Source\\Eyebrow",
+    "Others\\Skin Textures\\SkinGen\\1_Source\\Nails"
+  ],
+  "Blush": [
+    "Others\\Skin Textures\\MakeUp\\4_Range"
+  ],
+  "Contour": [
+    "Others\\Skin Textures\\MakeUp\\4_Range"
+  ],
+  "Eyeliner": [
+    "Others\\Skin Textures\\MakeUp\\4_Range"
+  ],
+  "Eyeshadow": [
+    "Others\\Skin Textures\\MakeUp\\4_Range"
+  ],
+  "Foundation": [
+    "Others\\Skin Textures\\MakeUp\\4_Range"
+  ],
+  "Highlight": [
+    "Others\\Skin Textures\\MakeUp\\4_Range"
+  ],
+  "Lip": [
+    "Others\\Skin Textures\\MakeUp\\4_Range",
+    "Others\\Skin Textures\\SkinGen\\1_Source\\SkinDecal"
+  ],
+  "Miscellaneous": [
+    "Others\\Skin Textures\\MakeUp\\4_Range"
+  ],
+  "Lower Lash": [
+    "Others\\Skin Textures\\MakeUp\\4_Range\\Eyelash"
+  ],
+  "RGB": [
+    "Others\\Skin Textures\\MakeUp\\4_Range\\Eyelash"
+  ],
+  "Upper Lash": [
+    "Others\\Skin Textures\\MakeUp\\4_Range\\Eyelash"
+  ],
+  "1_Base": [
+    "Others\\Skin Textures\\MakeUp\\4_Range\\Eyeshadow",
+    "Others\\Skin Textures\\MakeUp\\4_Range\\Lip"
+  ],
+  "2_Crease": [
+    "Others\\Skin Textures\\MakeUp\\4_Range\\Eyeshadow"
+  ],
+  "3_Outer V": [
+    "Others\\Skin Textures\\MakeUp\\4_Range\\Eyeshadow"
+  ],
+  "4_Lid": [
+    "Others\\Skin Textures\\MakeUp\\4_Range\\Eyeshadow"
+  ],
+  "5_Bottom": [
+    "Others\\Skin Textures\\MakeUp\\4_Range\\Eyeshadow"
+  ],
+  "6_Inner V": [
+    "Others\\Skin Textures\\MakeUp\\4_Range\\Eyeshadow"
+  ],
+  "7_Hightlight": [
+    "Others\\Skin Textures\\MakeUp\\4_Range\\Eyeshadow"
+  ],
+  "2_Heart": [
+    "Others\\Skin Textures\\MakeUp\\4_Range\\Lip"
+  ],
+  "3_Contour": [
+    "Others\\Skin Textures\\MakeUp\\4_Range\\Lip"
+  ],
+  "4_Highlight": [
+    "Others\\Skin Textures\\MakeUp\\4_Range\\Lip"
+  ],
+  "RL_CC3_Plus": [
+    "Others\\Skin Textures\\SkinBase"
+  ],
+  "Std_Eyelash": [
+    "Others\\Skin Textures\\SkinBase\\RL_CC3_Plus"
+  ],
+  "Std_Nails": [
+    "Others\\Skin Textures\\SkinBase\\RL_CC3_Plus"
+  ],
+  "Std_Skin_Arm": [
+    "Others\\Skin Textures\\SkinBase\\RL_CC3_Plus"
+  ],
+  "Std_Skin_Body": [
+    "Others\\Skin Textures\\SkinBase\\RL_CC3_Plus"
+  ],
+  "Std_Skin_Head": [
+    "Others\\Skin Textures\\SkinBase\\RL_CC3_Plus"
+  ],
+  "Std_Skin_Leg": [
+    "Others\\Skin Textures\\SkinBase\\RL_CC3_Plus"
+  ],
+  "Baby": [
+    "Others\\Skin Textures\\SkinBase\\RL_CC3_Plus\\Std_Eyelash",
+    "Others\\Skin Textures\\SkinBase\\RL_CC3_Plus\\Std_Nails",
+    "Others\\Skin Textures\\SkinBase\\RL_CC3_Plus\\Std_Skin_Arm",
+    "Others\\Skin Textures\\SkinBase\\RL_CC3_Plus\\Std_Skin_Body",
+    "Others\\Skin Textures\\SkinBase\\RL_CC3_Plus\\Std_Skin_Head",
+    "Others\\Skin Textures\\SkinBase\\RL_CC3_Plus\\Std_Skin_Leg"
+  ],
+  "Default_female": [
+    "Others\\Skin Textures\\SkinBase\\RL_CC3_Plus\\Std_Eyelash",
+    "Others\\Skin Textures\\SkinBase\\RL_CC3_Plus\\Std_Nails"
+  ],
+  "Default_male": [
+    "Others\\Skin Textures\\SkinBase\\RL_CC3_Plus\\Std_Eyelash",
+    "Others\\Skin Textures\\SkinBase\\RL_CC3_Plus\\Std_Nails"
+  ],
+  "Heavy": [
+    "Others\\Skin Textures\\SkinBase\\RL_CC3_Plus\\Std_Eyelash",
+    "Others\\Skin Textures\\SkinBase\\RL_CC3_Plus\\Std_Nails",
+    "Others\\Skin Textures\\SkinBase\\RL_CC3_Plus\\Std_Skin_Arm",
+    "Others\\Skin Textures\\SkinBase\\RL_CC3_Plus\\Std_Skin_Body",
+    "Others\\Skin Textures\\SkinBase\\RL_CC3_Plus\\Std_Skin_Head",
+    "Others\\Skin Textures\\SkinBase\\RL_CC3_Plus\\Std_Skin_Leg"
+  ],
+  "Muscle": [
+    "Others\\Skin Textures\\SkinBase\\RL_CC3_Plus\\Std_Eyelash",
+    "Others\\Skin Textures\\SkinBase\\RL_CC3_Plus\\Std_Nails",
+    "Others\\Skin Textures\\SkinBase\\RL_CC3_Plus\\Std_Skin_Arm",
+    "Others\\Skin Textures\\SkinBase\\RL_CC3_Plus\\Std_Skin_Body",
+    "Others\\Skin Textures\\SkinBase\\RL_CC3_Plus\\Std_Skin_Head",
+    "Others\\Skin Textures\\SkinBase\\RL_CC3_Plus\\Std_Skin_Leg",
+    "Others\\Skin Textures\\SkinGen\\1_Source"
+  ],
+  "Neutral": [
+    "Others\\Skin Textures\\SkinBase\\RL_CC3_Plus\\Std_Eyelash",
+    "Others\\Skin Textures\\SkinBase\\RL_CC3_Plus\\Std_Nails",
+    "Others\\Skin Textures\\SkinBase\\RL_CC3_Plus\\Std_Skin_Arm",
+    "Others\\Skin Textures\\SkinBase\\RL_CC3_Plus\\Std_Skin_Body",
+    "Others\\Skin Textures\\SkinBase\\RL_CC3_Plus\\Std_Skin_Leg"
+  ],
+  "Old": [
+    "Others\\Skin Textures\\SkinBase\\RL_CC3_Plus\\Std_Eyelash",
+    "Others\\Skin Textures\\SkinBase\\RL_CC3_Plus\\Std_Nails",
+    "Others\\Skin Textures\\SkinBase\\RL_CC3_Plus\\Std_Skin_Arm",
+    "Others\\Skin Textures\\SkinBase\\RL_CC3_Plus\\Std_Skin_Body",
+    "Others\\Skin Textures\\SkinBase\\RL_CC3_Plus\\Std_Skin_Head",
+    "Others\\Skin Textures\\SkinBase\\RL_CC3_Plus\\Std_Skin_Leg"
+  ],
+  "Thin": [
+    "Others\\Skin Textures\\SkinBase\\RL_CC3_Plus\\Std_Eyelash",
+    "Others\\Skin Textures\\SkinBase\\RL_CC3_Plus\\Std_Nails",
+    "Others\\Skin Textures\\SkinBase\\RL_CC3_Plus\\Std_Skin_Arm",
+    "Others\\Skin Textures\\SkinBase\\RL_CC3_Plus\\Std_Skin_Body",
+    "Others\\Skin Textures\\SkinBase\\RL_CC3_Plus\\Std_Skin_Head",
+    "Others\\Skin Textures\\SkinBase\\RL_CC3_Plus\\Std_Skin_Leg"
+  ],
+  "default_female": [
+    "Others\\Skin Textures\\SkinBase\\RL_CC3_Plus\\Std_Skin_Arm",
+    "Others\\Skin Textures\\SkinBase\\RL_CC3_Plus\\Std_Skin_Body",
+    "Others\\Skin Textures\\SkinBase\\RL_CC3_Plus\\Std_Skin_Head",
+    "Others\\Skin Textures\\SkinBase\\RL_CC3_Plus\\Std_Skin_Leg"
+  ],
+  "default_male": [
+    "Others\\Skin Textures\\SkinBase\\RL_CC3_Plus\\Std_Skin_Arm",
+    "Others\\Skin Textures\\SkinBase\\RL_CC3_Plus\\Std_Skin_Body",
+    "Others\\Skin Textures\\SkinBase\\RL_CC3_Plus\\Std_Skin_Head",
+    "Others\\Skin Textures\\SkinBase\\RL_CC3_Plus\\Std_Skin_Leg"
+  ],
+  "neutral": [
+    "Others\\Skin Textures\\SkinBase\\RL_CC3_Plus\\Std_Skin_Head"
+  ],
+  "2_LayerMask": [
+    "Others\\Skin Textures\\SkinGen"
+  ],
+  "3_Pattern": [
+    "Others\\Skin Textures\\SkinGen"
+  ],
+  "BaseSkin": [
+    "Others\\Skin Textures\\SkinGen\\1_Source"
+  ],
+  "DullSkin": [
+    "Others\\Skin Textures\\SkinGen\\1_Source"
+  ],
+  "Misc": [
+    "Others\\Skin Textures\\SkinGen\\1_Source",
+    "Others\\Skin Textures\\SkinGen\\3_Pattern"
+  ],
+  "MultiTexture": [
+    "Others\\Skin Textures\\SkinGen\\1_Source"
+  ],
+  "Nails": [
+    "Others\\Skin Textures\\SkinGen\\1_Source",
+    "Others\\Skin Textures\\SkinGen\\3_Pattern",
+    "Others\\Skin Textures\\SkinGen\\4_Range"
+  ],
+  "SkinDecal": [
+    "Others\\Skin Textures\\SkinGen\\1_Source"
+  ],
+  "Vascular": [
+    "Others\\Skin Textures\\SkinGen\\1_Source"
+  ],
+  "Wrinkle_Decal": [
+    "Others\\Skin Textures\\SkinGen\\1_Source"
+  ],
+  "Wrinkle_Head": [
+    "Others\\Skin Textures\\SkinGen\\1_Source",
+    "Others\\Skin Textures\\SkinGen\\4_Range"
+  ],
+  "CC3_BaseFemale": [
+    "Others\\Skin Textures\\SkinGen\\1_Source\\BaseSkin"
+  ],
+  "CC3_BaseMale": [
+    "Others\\Skin Textures\\SkinGen\\1_Source\\BaseSkin"
+  ],
+  "CC3_DH_Jody": [
+    "Others\\Skin Textures\\SkinGen\\1_Source\\BaseSkin"
+  ],
+  "CC3_DH_Kevin": [
+    "Others\\Skin Textures\\SkinGen\\1_Source\\BaseSkin"
+  ],
+  "WhiteFemale01": [
+    "Others\\Skin Textures\\SkinGen\\1_Source\\BaseSkin"
+  ],
+  "WhiteFemale04": [
+    "Others\\Skin Textures\\SkinGen\\1_Source\\BaseSkin"
+  ],
+  "WhiteFemale06": [
+    "Others\\Skin Textures\\SkinGen\\1_Source\\BaseSkin"
+  ],
+  "WhiteMale02": [
+    "Others\\Skin Textures\\SkinGen\\1_Source\\BaseSkin"
+  ],
+  "WhiteMale04": [
+    "Others\\Skin Textures\\SkinGen\\1_Source\\BaseSkin"
+  ],
+  "WhiteMale06": [
+    "Others\\Skin Textures\\SkinGen\\1_Source\\BaseSkin"
+  ],
+  "Freckle": [
+    "Others\\Skin Textures\\SkinGen\\1_Source\\Misc"
+  ],
+  "Female01": [
+    "Others\\Skin Textures\\SkinGen\\1_Source\\MultiTexture"
+  ],
+  "Male01": [
+    "Others\\Skin Textures\\SkinGen\\1_Source\\MultiTexture"
+  ],
+  "Aged": [
+    "Others\\Skin Textures\\SkinGen\\1_Source\\Nails"
+  ],
+  "Healthy": [
+    "Others\\Skin Textures\\SkinGen\\1_Source\\Nails"
+  ],
+  "Healthy-Dark": [
+    "Others\\Skin Textures\\SkinGen\\1_Source\\Nails"
+  ],
+  "Achilles": [
+    "Others\\Skin Textures\\SkinGen\\1_Source\\SkinDecal"
+  ],
+  "Areola": [
+    "Others\\Skin Textures\\SkinGen\\1_Source\\SkinDecal"
+  ],
+  "Elbow": [
+    "Others\\Skin Textures\\SkinGen\\1_Source\\SkinDecal"
+  ],
+  "Eye": [
+    "Others\\Skin Textures\\SkinGen\\1_Source\\SkinDecal"
+  ],
+  "Foot": [
+    "Others\\Skin Textures\\SkinGen\\1_Source\\SkinDecal"
+  ],
+  "Hand": [
+    "Others\\Skin Textures\\SkinGen\\1_Source\\SkinDecal"
+  ],
+  "Navel": [
+    "Others\\Skin Textures\\SkinGen\\1_Source\\SkinDecal"
+  ],
+  "DoubleEyelid": [
+    "Others\\Skin Textures\\SkinGen\\1_Source\\Wrinkle_Decal"
+  ],
+  "Neck": [
+    "Others\\Skin Textures\\SkinGen\\1_Source\\Wrinkle_Decal"
+  ],
+  "Body": [
+    "Others\\Skin Textures\\SkinGen\\2_LayerMask",
+    "Others\\Skin Textures\\SkinGen\\3_Pattern\\DetailSkin",
+    "Others\\Skin Textures\\SkinGen\\3_Pattern\\Hair",
+    "Others\\Skin Textures\\SkinGen\\3_Pattern\\Hair\\Body",
+    "Others\\Skin Textures\\SkinGen\\4_Range\\Hair",
+    "Others\\Skin Textures\\SkinGen\\4_Range\\Hair\\Body"
+  ],
+  "Leg": [
+    "Others\\Skin Textures\\SkinGen\\2_LayerMask",
+    "Others\\Skin Textures\\SkinGen\\3_Pattern\\DetailSkin",
+    "Others\\Skin Textures\\SkinGen\\3_Pattern\\Hair\\Body",
+    "Others\\Skin Textures\\SkinGen\\4_Range\\Hair\\Body"
+  ],
+  "DetailSkin": [
+    "Others\\Skin Textures\\SkinGen\\3_Pattern"
+  ],
+  "Dirt": [
+    "Others\\Skin Textures\\SkinGen\\3_Pattern"
+  ],
+  "Scales": [
+    "Others\\Skin Textures\\SkinGen\\3_Pattern",
+    "Others\\Skin Textures\\SkinGen\\4_Range"
+  ],
+  "Scar": [
+    "Others\\Skin Textures\\SkinGen\\3_Pattern"
+  ],
+  "Tattoo": [
+    "Others\\Skin Textures\\SkinGen\\3_Pattern"
+  ],
+  "Arm": [
+    "Others\\Skin Textures\\SkinGen\\3_Pattern\\DetailSkin",
+    "Others\\Skin Textures\\SkinGen\\3_Pattern\\Hair\\Body",
+    "Others\\Skin Textures\\SkinGen\\4_Range\\Hair\\Body"
+  ],
+  "Scalp": [
+    "Others\\Skin Textures\\SkinGen\\3_Pattern\\Hair",
+    "Others\\Skin Textures\\SkinGen\\4_Range\\Hair"
+  ],
+  "DetailSkin_Arm": [
+    "Others\\Skin Textures\\SkinGen\\4_Range"
+  ],
+  "DetailSkin_Body": [
+    "Others\\Skin Textures\\SkinGen\\4_Range"
+  ],
+  "DetailSkin_Head": [
+    "Others\\Skin Textures\\SkinGen\\4_Range"
+  ],
+  "DetailSkin_Leg": [
+    "Others\\Skin Textures\\SkinGen\\4_Range"
+  ],
+  "Liquid": [
+    "Others\\Skin Textures\\SkinGen\\4_Range"
+  ],
+  "Muscle_Arm": [
+    "Others\\Skin Textures\\SkinGen\\4_Range"
+  ],
+  "Muscle_Body": [
+    "Others\\Skin Textures\\SkinGen\\4_Range"
+  ],
+  "Muscle_Head": [
+    "Others\\Skin Textures\\SkinGen\\4_Range"
+  ],
+  "Muscle_Leg": [
+    "Others\\Skin Textures\\SkinGen\\4_Range"
+  ],
+  "Oily_Head": [
+    "Others\\Skin Textures\\SkinGen\\4_Range"
+  ],
+  "Pore": [
+    "Others\\Skin Textures\\SkinGen\\4_Range"
+  ],
+  "Suntan": [
+    "Others\\Skin Textures\\SkinGen\\4_Range"
+  ],
+  "Vascular_Arm": [
+    "Others\\Skin Textures\\SkinGen\\4_Range"
+  ],
+  "Vascular_Body": [
+    "Others\\Skin Textures\\SkinGen\\4_Range"
+  ],
+  "Vascular_Head": [
+    "Others\\Skin Textures\\SkinGen\\4_Range"
+  ],
+  "Vascular_Leg": [
+    "Others\\Skin Textures\\SkinGen\\4_Range"
+  ],
+  "Wrinkle": [
+    "Others\\Skin Textures\\SkinGen\\4_Range"
+  ],
+  "Moustache": [
+    "Others\\Skin Textures\\SkinGen\\4_Range\\Hair"
+  ],
+  "Wrinkle Mask": [
+    "Others\\Skin Textures\\Wrinkle References"
+  ],
+  "Overall": [
+    "Skin"
+  ],
+  "CC5 Human 2K": [
+    "Skin\\Head",
+    "Skin\\Overall"
+  ],
+  "Camera": [
+    "Stage"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "product": "CharacterCreator",
+  "exe": "CharacterCreator.exe",
+  "default": "Character Creator 5",
+  "icon": "charactercreator.ico",
+  "payload": {
+    "charactercreator.ico": "icon/charactercreator.ico",
+    "CharacterCreatorChineseHook.dll": "build/out/CharacterCreatorChineseHook.dll",
+    "CharacterCreatorChineseLauncher.exe": "build/out/CharacterCreatorChineseLauncher.exe",
+    "translations/dictionary_ui_zh.json": "source/translations/dictionary_ui_zh.json",
+    "translations/dictionary_qm_zh.json": "source/translations/dictionary_qm_zh.json",
+    "translations/dictionary_qt_source_zh.json": "source/translations/dictionary_qt_source_zh.json"
+  },
+  "id": "CharacterCreatorChinese"
+}

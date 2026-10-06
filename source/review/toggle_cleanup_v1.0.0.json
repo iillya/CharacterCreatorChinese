@@ -1,0 +1,79 @@
+{
+  "version": "1.0.0",
+  "time": "2026-09-26T14:16:31.5454991+08:00",
+  "removed_files": 49,
+  "removed_bytes": 42546945.0,
+  "targets": [
+    {
+      "path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\launcher-smoke",
+      "files": 19,
+      "bytes": 28248665.0
+    },
+    {
+      "path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\tests",
+      "files": 14,
+      "bytes": 5870504.0
+    },
+    {
+      "path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\obj",
+      "files": 5,
+      "bytes": 2843334.0
+    },
+    {
+      "path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\toggle-performance\\toggle-after.exe",
+      "files": 1,
+      "bytes": 252416.0
+    },
+    {
+      "path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\toggle-performance\\toggle-after.exp",
+      "files": 1,
+      "bytes": 963.0
+    },
+    {
+      "path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\toggle-performance\\toggle-after.lib",
+      "files": 1,
+      "bytes": 2150.0
+    },
+    {
+      "path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\toggle-performance\\toggle-after.obj",
+      "files": 1,
+      "bytes": 2426420.0
+    },
+    {
+      "path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\toggle-performance\\toggle-before.exe",
+      "files": 1,
+      "bytes": 249344.0
+    },
+    {
+      "path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\toggle-performance\\toggle-before.exp",
+      "files": 1,
+      "bytes": 964.0
+    },
+    {
+      "path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\toggle-performance\\toggle-before.lib",
+      "files": 1,
+      "bytes": 2164.0
+    },
+    {
+      "path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\toggle-performance\\toggle-before.obj",
+      "files": 1,
+      "bytes": 2389531.0
+    },
+    {
+      "path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\inno\\support.exp",
+      "files": 1,
+      "bytes": 772.0
+    },
+    {
+      "path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\inno\\support.lib",
+      "files": 1,
+      "bytes": 1716.0
+    },
+    {
+      "path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\inno\\support.obj",
+      "files": 1,
+      "bytes": 258002.0
+    }
+  ],
+  "retained": "Release package, runtime payload, audit evidence and benchmark snapshots"
+}

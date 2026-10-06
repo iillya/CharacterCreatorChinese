@@ -1,0 +1,363 @@
+{
+  "version": "1.0.0",
+  "date": "2026-09-26",
+  "compiler": "/O2 /MD /W4 /WX",
+  "groups": 7,
+  "statistic": "median",
+  "workload": "12 Qt Quick views with 300 Text items each; incremental child lifecycle, module refresh, 20000 cached lookups",
+  "source_sha256": {
+    "hook.cpp": "c025f80aee5a2bafb30c2d4ee32ce06ce50e672390ff7488c04c5d5cb58db2b6",
+    "translation_matching.h": "05b53608602f15cd00e51057f13476ea731153075cac7c62903058fe91a2af9d",
+    "qt_compatibility.h": "0b49a1c591712efb6f17659bc508c18cb29c3d68962a734594fca8ef12c45523",
+    "qt_source_translator.h": "262d154a2944af0c6016c79dfd962676c3cd20a2f39a4d81444dad5244cb30b5",
+    "launcher.cpp": "7c15e9752a4366e493845c8d747aa0778a2763d70a66e72ad80bc09db339d2ad",
+    "hotkey_config.h": "d4dcf8e26186cb9fe4512766c0328a29347371ca49fea40969da68f529e888dd",
+    "hotkey_settings.h": "10dabac616e6137b4bb5bfed746da253bf7b657906971782619128888c841db2"
+  },
+  "baseline_hook_sha256": "e5d073bf6cb7b4dcc7e4aaa380f0a21879c8c3ec46eb871c979dd035ff981691",
+  "baseline_matching_sha256": "66c21964e788f2f82c8ac9dc14a9a51e51524fb674c4bbaae525d869158178b7",
+  "results": [
+    {
+      "qt": "5.12.5",
+      "before": {
+        "qt": "5.12.5",
+        "quick_increment_ms": 0.006797,
+        "module_refresh_ms": 0.57606,
+        "lookup_20000_ms": 0.34019,
+        "dictionary_load_ms": 36.028,
+        "dictionary_private_bytes": 8658944,
+        "views_private_bytes": 108285952
+      },
+      "after": {
+        "qt": "5.12.5",
+        "quick_increment_ms": 0.007917,
+        "module_refresh_ms": 0.75997,
+        "lookup_20000_ms": 0.34657,
+        "dictionary_load_ms": 36.5234,
+        "dictionary_private_bytes": 8675328,
+        "views_private_bytes": 109547520
+      }
+    },
+    {
+      "qt": "5.15.2",
+      "before": {
+        "qt": "5.15.2",
+        "quick_increment_ms": 0.006807,
+        "module_refresh_ms": 0.6341,
+        "lookup_20000_ms": 0.33101,
+        "dictionary_load_ms": 38.4403,
+        "dictionary_private_bytes": 8421376,
+        "views_private_bytes": 205479936
+      },
+      "after": {
+        "qt": "5.15.2",
+        "quick_increment_ms": 0.00862,
+        "module_refresh_ms": 0.65273,
+        "lookup_20000_ms": 0.42015,
+        "dictionary_load_ms": 38.5967,
+        "dictionary_private_bytes": 8667136,
+        "views_private_bytes": 206135296
+      }
+    }
+  ],
+  "release": {
+    "version": "1.0.0",
+    "test_mode": false,
+    "installer": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\dist\\CharacterCreatorChineseInstaller.exe",
+    "sha256": "b89375e8667fa18c4f401df10ff6aa36b545cef55f84e8ce2326ad30e365a5a0",
+    "payload": [
+      {
+        "name": "charactercreator.ico",
+        "sha256": "961ce8e409f0a5b649fbdb61ce4997fed9f94cd9454f9445fcb93033e0e3623a"
+      },
+      {
+        "name": "CharacterCreatorChineseHook.dll",
+        "sha256": "13913caadc7a44294b8d4eaed48d3978280376fd40d7e7199a13929b35517bd9"
+      },
+      {
+        "name": "CharacterCreatorChineseLauncher.exe",
+        "sha256": "ae5fa32d3417fd5ecf3540a9e859b48c3979a123e007a7f88911683ada590b16"
+      },
+      {
+        "name": "translations\\dictionary_ui_zh.json",
+        "sha256": "65664ba8ecd8b6a4d3ced125188c9600214d461ae7266d95c8fc3bb28dce6365"
+      },
+      {
+        "name": "translations\\dictionary_qm_zh.json",
+        "sha256": "434f36fe7fdc9e67913f7cf37f583d6621d9f9343353b070bd941c51b7b52dec"
+      },
+      {
+        "name": "translations\\dictionary_qt_source_zh.json",
+        "sha256": "783d37c91c6b2741be2bc01f9e5e4fd46afadbd45fc5eb3736af2ddba15c793a"
+      }
+    ]
+  },
+  "deployment": {
+    "version": "1.0.0",
+    "time": "2026-09-26T16:27:47.4719334+08:00",
+    "fix": "Full release audit: preserve host custom delegates, share guarded widget snapshots, remove redundant metric string copies",
+    "installer_sha256": "b89375e8667fa18c4f401df10ff6aa36b545cef55f84e8ce2326ad30e365a5a0",
+    "exit_code": 0,
+    "install_root": "C:\\Program Files\\Reallusion\\Character Creator 5\\Bin64\\ChineseLauncher",
+    "payload": [
+      {
+        "name": "charactercreator.ico",
+        "sha256": "961ce8e409f0a5b649fbdb61ce4997fed9f94cd9454f9445fcb93033e0e3623a"
+      },
+      {
+        "name": "CharacterCreatorChineseHook.dll",
+        "sha256": "13913caadc7a44294b8d4eaed48d3978280376fd40d7e7199a13929b35517bd9"
+      },
+      {
+        "name": "CharacterCreatorChineseLauncher.exe",
+        "sha256": "ae5fa32d3417fd5ecf3540a9e859b48c3979a123e007a7f88911683ada590b16"
+      },
+      {
+        "name": "translations\\dictionary_ui_zh.json",
+        "sha256": "65664ba8ecd8b6a4d3ced125188c9600214d461ae7266d95c8fc3bb28dce6365"
+      },
+      {
+        "name": "translations\\dictionary_qm_zh.json",
+        "sha256": "434f36fe7fdc9e67913f7cf37f583d6621d9f9343353b070bd941c51b7b52dec"
+      },
+      {
+        "name": "translations\\dictionary_qt_source_zh.json",
+        "sha256": "783d37c91c6b2741be2bc01f9e5e4fd46afadbd45fc5eb3736af2ddba15c793a"
+      }
+    ],
+    "support_sha256": "1d6e5ac4ed18386bcf6bc684de87dc4590dd1376fb1d34f673399b642fd1de2f",
+    "versions": [
+      {
+        "name": "CharacterCreatorChineseHook.dll",
+        "product_version": "1.0.0",
+        "file_version": "1.0.0"
+      },
+      {
+        "name": "CharacterCreatorChineseLauncher.exe",
+        "product_version": "1.0.0",
+        "file_version": "1.0.0"
+      }
+    ],
+    "original_files_unchanged": {
+      "Qt5Gui.dll": "FDA68E099C43D5A45327A768F8544735CCB11E9B9ACCBFD3CE71E5B7FD549911",
+      "Qt5Widgets.dll": "70ED3F63F13E6977C255FF73BA1072BA6944A86E2353DD892903568EFF2F4BB5",
+      "Qt5QuickWidgets.dll": "5F70412FF95AFF7F5AE8BCD4751F96AE2FC79D6538AD7C8A95FF2C2F80FDA5FF",
+      "Qt5Qml.dll": "A55C45B3048C2470F1A1E502D4029DD940128000C7844A313EA29B361BF6BC3D",
+      "Qt5Quick.dll": "B1A633149F1289BD3A84F8D3A246833570B34A9B0EF957022C07CAE0D8BFE6D4",
+      "CharacterCreator.exe": "DDF27EAE7F32F4FDD242AB7495F73AE9CFD19C303A6BF3621D463C824DFB2202",
+      "Qt5Core.dll": "7A7AFB46CA2BE0D73E3CCB181D0ECEB5AA0A78C655A4A20E5DFC610745427446"
+    }
+  },
+  "cleanup": {
+    "removed_files": 76,
+    "removed_bytes": 51938868.0,
+    "record": "cleanup_v1.0.0.json"
+  },
+  "installed_association": {
+    "extension": ".ccProject",
+    "prog_id": "CharacterCreatorChinese.Project",
+    "command": "\"C:\\Program Files\\Reallusion\\Character Creator 5\\Bin64\\ChineseLauncher\\CharacterCreatorChineseLauncher.exe\" \"%1\"",
+    "protected_user_choice": null,
+    "desktop_shortcut_verified": true,
+    "start_menu_shortcut_verified": true
+  },
+  "previous_release": {
+    "version": "1.0.0",
+    "test_mode": false,
+    "installer": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\dist\\CharacterCreatorChineseInstaller.exe",
+    "sha256": "65052520630d8610821c35879bbac06375ee61379612a873c61efccd6a6a836f",
+    "payload": [
+      {
+        "name": "charactercreator.ico",
+        "sha256": "961ce8e409f0a5b649fbdb61ce4997fed9f94cd9454f9445fcb93033e0e3623a"
+      },
+      {
+        "name": "CharacterCreatorChineseHook.dll",
+        "sha256": "9636362969ff6aaf0705824c038dcaaea8eeb7b618e88050f04a103bac0b22a2"
+      },
+      {
+        "name": "CharacterCreatorChineseLauncher.exe",
+        "sha256": "22eaa3277ce22bcc774ce520dcb1ec67690c043272d0518eb603e03b6e3def23"
+      },
+      {
+        "name": "translations\\dictionary_ui_zh.json",
+        "sha256": "65664ba8ecd8b6a4d3ced125188c9600214d461ae7266d95c8fc3bb28dce6365"
+      },
+      {
+        "name": "translations\\dictionary_qm_zh.json",
+        "sha256": "434f36fe7fdc9e67913f7cf37f583d6621d9f9343353b070bd941c51b7b52dec"
+      },
+      {
+        "name": "translations\\dictionary_qt_source_zh.json",
+        "sha256": "783d37c91c6b2741be2bc01f9e5e4fd46afadbd45fc5eb3736af2ddba15c793a"
+      }
+    ]
+  },
+  "language_switch_fix": {
+    "source_sha256": {
+      "hook.cpp": "d5a57cb7debf5cf177bfa0acf683fd4ad5b800463eb63d1187d240cce9fbd55c",
+      "qt_source_translator.h": "987c5333e28f5de97e6f052b3981d57869719027d38ecde245b1dae24aef93e8"
+    },
+    "performance_record": "toggle_performance_v1.0.0.json",
+    "validation_record": "toggle_validation_v1.0.0.txt"
+  },
+  "small_corners": {
+    "panel_radius": 6,
+    "title_radius": 5,
+    "button_radius": 4,
+    "source_sha256": "e43af37051e620c19e85d49b093e0d6bf2ebf64f5298e0a45e76cf1cbf68b7c0",
+    "preview": "hotkey_small_corners_v1.0.0.png"
+  },
+  "button_alignment_fix": {
+    "date": "2026-09-26",
+    "rule": "Padded QPushButton with effective Qt::RightToLeft; >=16 trailing spaces; left-aligned shared text column at 2/5 content width",
+    "source_sha256": {
+      "hook.cpp": "51c95ffccd42a418c72fc53d8819b28284334a5f7ee6414e822e2bc389702e2f",
+      "tests\\menu_bar.cpp": "0be3837cffec40023b92ef1c91705e1ff7f670854f7e3c375292247e7316424c"
+    },
+    "inventory_record": "button_alignment_inventory_v1.0.0.json",
+    "validation_record": "button_alignment_validation_v1.0.0.txt",
+    "tested_qt_versions": [
+      "5.12.5",
+      "5.15.2"
+    ],
+    "native_button_widths": [
+      600,
+      870
+    ],
+    "icon_bounds_unchanged": true,
+    "source_button_text_unchanged": true,
+    "regression_groups_per_runtime": 22,
+    "cleanup": {
+      "record": "workspace_cleanup_v1.0.0.json",
+      "removed_files": 38,
+      "removed_bytes": 34534825.0
+    }
+  },
+  "panel_crash_investigation": {
+    "record": "panel_crash_investigation_v1.0.0.json",
+    "validation": "panel_crash_validation_v1.0.0.txt",
+    "root_cause_confirmed": false,
+    "deployment_pending": false,
+    "user_retest": "no recurrence observed"
+  },
+  "final_audit": {
+    "time": "2026-09-26T16:29:57.332623+08:00",
+    "source_sha256": {
+      "build.bat": "f955b71967b4ba73b158ded931e2bdce69beed49bab37fcd8a75eedd1d1c24c4",
+      "build_inno.bat": "7fa32cf542b595a964a13ea1db717589c9ff0859228d512ab06bd07615f82886",
+      "hook.cpp": "4f7f5dbc5f3b17a45684b00136498b4f7dae71ef6fc41dbeeb47814c25bef5ba",
+      "hook_lifecycle.h": "b29762185df37a63b4e19928ab3c2ec4816d5fd63bcead64e39e10497cc51dd8",
+      "hotkey_config.h": "d4dcf8e26186cb9fe4512766c0328a29347371ca49fea40969da68f529e888dd",
+      "hotkey_settings.h": "e43af37051e620c19e85d49b093e0d6bf2ebf64f5298e0a45e76cf1cbf68b7c0",
+      "inno\\association.iss": "39ed7db639bcbed433c85c4536b4a947d9f4ddd8e55a255bae5f1a5be4e4bee9",
+      "inno\\CharacterCreatorChinese.iss": "d11c954167b32387afc5f76bc1f99eadb563cb112431448e6ad6d53e9dc17902",
+      "inno\\cleanup.iss": "5c4b122bcbbaada9faa5191e5cc553c84896d07dd226789a9cedc8452c1d0acb",
+      "inno\\package.py": "e4fcefd58340697936767d45ee88e854d3f8fdba6a5cae69a83eccc217411c86",
+      "inno\\product.json": "724a8a3140e8dcfc22044a25e0418e3ae9a92820bcbfa153adb06b3081f7689f",
+      "inno\\product_adapter.h": "0bec2bc2d6972dd646470d0ceb018a85ef58736a338673003595669bf098f6a8",
+      "inno\\product_config.h": "e38d7111f0db641a4176e804874b2b9835e89dab55a56930f62e34f30d754f59",
+      "inno\\support.cpp": "8fdb91ae4b43a161b4557c29f42e531ba158659d1996212fcbbd9b4e304822d6",
+      "launcher.cpp": "7c15e9752a4366e493845c8d747aa0778a2763d70a66e72ad80bc09db339d2ad",
+      "qt_compatibility.h": "0b49a1c591712efb6f17659bc508c18cb29c3d68962a734594fca8ef12c45523",
+      "qt_source_translator.h": "987c5333e28f5de97e6f052b3981d57869719027d38ecde245b1dae24aef93e8",
+      "tests\\compatibility.cpp": "4e5446a96b23834f63df69c8fbdf64f3cb632d2b9142d052b1a984531eb14b00",
+      "tests\\late_metrics.cpp": "c19494c583b76f3e45f4cb89d8018a1ba729dd2d7da350e8332dd04f72e67874",
+      "tests\\launcher_smoke.cpp": "03917e340ab23f43c993227d27fa48b608cd4ed6c8007d17862299d370f0f55b",
+      "tests\\matching.cpp": "bc9a23ce6b2764996af1bc4399c0dcdfb85393ee2fb590886092bceaeb857ebc",
+      "tests\\measure_toggle_performance.py": "26bd043bfbe3c92f5b9d207a494bb3192359af11116da6ff821c1b12df74a1d7",
+      "tests\\menu_bar.cpp": "9b53c22442cd48bbc98c58c4b24f4d53763afb363392e9eece865b622a1ba90e",
+      "tests\\performance.cpp": "31253174822df311fa32e92b6aaaad449030ec2d5831b4ad1dfb8b7a0bd192af",
+      "tests\\qt_source.cpp": "af70fa4ab7bd60fd521fc19a310c47988d72470d25b110641012b36ae75ffbe4",
+      "tests\\run_compat.bat": "1ec65a3abd95a3050e33b9f3c43456885736d2da4389c3713767bb55ea767fbc",
+      "tests\\run_launcher_smoke.bat": "7a03a5856df79b8462d69031c26f0c20aa6ab0ddb6522641460223e095f04faa",
+      "tests\\run_matching.bat": "30dd48c4f0aa438bc71a77a97c41de65bae8cbe57d9ff9d73b45e0ca4811843e",
+      "tests\\run_menu_bar.bat": "6689e8f92b85e78e654db428a041148107a16d808f123daa10d640435f0fb2aa",
+      "tests\\run_performance.bat": "8a6ee8dc0f566141c75a0fff9a3a01b4c56d29b9cc0d1cf2ae3106df9c48dada",
+      "tests\\run_qt_source.bat": "708e737e5b93d9e3a02d295616c3be5e1b0f901b84bea755ba6640f85a0907d3",
+      "tests\\run_toggle_performance.bat": "c63e24fd4ab16aae4f75c2fb2e07d01947df095c04b2bfa6806e6e9325e42579",
+      "tests\\run_toggle_refresh.bat": "1d83c3eb502043c7592fbda1c91479d5dc95d6ace6882c78d4379499bd3d8159",
+      "tests\\run_worker_threads.bat": "88ca14328e359bde22ff139aeea1002b015420d703fd1fd7860e038940536a40",
+      "tests\\test_file_association.py": "ff56e100f0605d78c65c02bf72d5ad9f8d787e8a0c09b91844ccb8a58321f0e7",
+      "tests\\test_launcher_smoke.py": "a20af94c9181e9acfbd48297167983cdb02fa2e930f627331b09661400be5afc",
+      "tests\\test_qt_family.py": "264b1ee6175140fbab959e27d68a357e96054520589da71e5cbeb215dc29c918",
+      "tests\\toggle_performance.cpp": "cd376c0e33d3fc320628714869a5c2a19e629a7c25d3b684e63bf4a8b9e08dc0",
+      "tests\\toggle_refresh.cpp": "cb119744fa638360f4d0018175f9677c63bac51bc0ed9e7488410f8467afe9e9",
+      "tests\\worker_threads.cpp": "19da1df66d7077d6a6b7401d71dac5e9af8b2e61f751eae3cecebb735667bfc4",
+      "tools\\accept_reviewed_fuzzy_matches.py": "cce5b34122a699663ec16a86db3cd3203d75073cde5b47ce9b1d1bb773ae9485",
+      "tools\\audit_content_resources.py": "fbce0f7b6f23647614424df7eb3ab9c21279f85741fd84cec85f6253636f5527",
+      "tools\\audit_qml_coverage.py": "31ef199c2400e645efca1d6a0b2b46ad2819493f340b039504000def461a610d",
+      "tools\\audit_ui_coverage.py": "6b5456d0155f610a1d55d4c6b2e09e7a3be77b7701fc5a48a4244b9baa553cb1",
+      "tools\\build_content_resource_dictionary.py": "09fbed331f86058b65d556f3c42cb711f16fe12f8ef4d6a585d35bbe5c18bd97",
+      "tools\\build_qm_dictionary.py": "37c9f51a27afe2b9d071587bd7848b56fd1dbfb9ccf992f901fef9d27053dc6a",
+      "tools\\build_qt_source_dictionary.py": "a7413fbac7dc00c002facd2a156cc8b9086cd63a080634394d6449b6085637eb",
+      "tools\\extract_resources.bat": "0c718f873d7d857b530632cecfe27144add6ed9de0a52b47627513c3d7002ba3",
+      "tools\\extract_resources.cpp": "2cb86fb7db353c24bc88b306cef42a92191b2157e85a34fca31e898c1ecb23d0",
+      "tools\\find_official_fuzzy_matches.py": "4a197629b114c46340eceaa30b3333bf65c26a95174845982ec4398bb094cf4a",
+      "tools\\import_iclone_official_zh.py": "e8d264b4cf6099a0475a765cb11973de2a0eafd2db453e7a554bfd7347a0b484",
+      "translation_matching.h": "05b53608602f15cd00e51057f13476ea731153075cac7c62903058fe91a2af9d",
+      "translations\\dictionary_qm_zh.json": "434f36fe7fdc9e67913f7cf37f583d6621d9f9343353b070bd941c51b7b52dec",
+      "translations\\dictionary_qt_source_zh.json": "783d37c91c6b2741be2bc01f9e5e4fd46afadbd45fc5eb3736af2ddba15c793a",
+      "translations\\dictionary_ui_zh.json": "65664ba8ecd8b6a4d3ced125188c9600214d461ae7266d95c8fc3bb28dce6365",
+      "version.h": "c5339d607861bf8ddd11acd65eac984004fc93e8d85cefb8d1de1d8696439fa7"
+    },
+    "fixes": [
+      "preserve host delegate subclasses without Q_OBJECT",
+      "reuse weak widget snapshot during switch",
+      "remove 17 redundant metric source string copies",
+      "correct uninstall preservation message",
+      "repair historical performance fixture compatibility"
+    ],
+    "tested_qt": [
+      "5.12.5",
+      "5.15.2"
+    ],
+    "host_worker_runtime": "5.15.2",
+    "ui_regression_groups_per_runtime": 23,
+    "build": "PASS /W4 /WX",
+    "tests": {
+      "menu_bar": "PASS",
+      "worker_threads_sdk_and_host": "PASS",
+      "matching": "PASS",
+      "qt_source": "PASS",
+      "toggle_refresh": "PASS",
+      "compatibility_and_family_negatives": "PASS",
+      "launcher_smoke": "PASS",
+      "association_host": "PASS",
+      "association_5.12.5": "PASS",
+      "historical_baseline_fixtures": "PASS"
+    },
+    "ui_coverage": {
+      "ui_files_scanned": 430,
+      "covered_property_values": 6988,
+      "unresolved": {}
+    },
+    "qml_coverage": {
+      "qml_files_scanned": 263,
+      "source_messages": 741,
+      "translated_messages": 681,
+      "retained_format_brand_or_link_messages": 60,
+      "unresolved_messages": []
+    },
+    "content_resource_labels": 9057,
+    "resource_names_pending_exact_review": 6758,
+    "performance_record": "final_performance_v1.0.0.json",
+    "switch_performance_record": "final_toggle_performance_v1.0.0.json",
+    "validation_record": "final_validation_v1.0.0.txt",
+    "report": "final_audit_v1.0.0.md",
+    "limitations": [
+      "other Qt5.12+ versions require interface checks and are not individually runtime-tested",
+      "resource names are not all manually translated",
+      "reported panel crash root cause remains unconfirmed; prior user retest did not recur",
+      "fixture timing and memory do not measure all-day host CPU"
+    ],
+    "cleanup": {
+      "record": "final_workspace_cleanup_v1.0.0.json",
+      "removed_files": 97,
+      "removed_bytes": 58084364
+    },
+    "file_association_verified": true,
+    "desktop_shortcut_verified": true,
+    "start_menu_shortcut_verified": true
+  }
+}

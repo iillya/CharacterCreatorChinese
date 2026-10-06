@@ -1,0 +1,30 @@
+{
+  "schema": "sp-translation-v1",
+  "id": "charactercreator-qm-reviewed-026",
+  "translations": {
+    "There are multiple expression or viseme clips need to bake before applying ccFacialProfile. Would you like to bake it?": "应用 ccFacialProfile 前需要烘焙多个表情或口型片段。是否进行烘焙？",
+    "Failed to back up content!\nThere is not enough space available on the disk(s).\nPlease free up disk space and try again.": "备份内容失败！\n磁盘可用空间不足。\n请释放磁盘空间后重试。",
+    "Load Btn disabled under OpenPose KeyPoint Visualize mode, please leave (switch to any other mode) before changing data.": "OpenPose 关键点可视化模式下加载按钮已禁用。更改数据前请退出该模式（切换到任意其他模式）。",
+    "Mixer sliders do not support custom eye and teeth components. Please apply the standard eyes and teeth, then try again.": "混合器滑块不支持自定义眼睛和牙齿组件。请应用标准眼睛和牙齿后重试。",
+    "The UVs for this model extend beyond the recommended 0-1 range. This might cause unexpected issues for baked polypaint.": "此模型的 UV 超出建议的 0-1 范围，可能导致烘焙 Polypaint 出现意外问题。",
+    "The output resolution of mov files are limited to 1920x1088 / 2048x1152 pixels on Windows 7 / 8 / 10 operating systems.": "在 Windows 7 / 8 / 10 上，MOV 文件输出分辨率限制为 1920x1088 / 2048x1152 像素。",
+    "Certain installed items have received updates.\nWould you like to retrieve these updates and refresh the Content Manager?": "部分已安装项目已有更新。\n是否获取这些更新并刷新内容管理器？",
+    "Click 'Make Dynamic' to begin dynamic texture.\nWhen the editing is finished, you can unload it to conserve memory usage.": "单击“设为动态”开始动态纹理编辑。\n编辑完成后，可卸载它以节省内存。",
+    "Corrective checkbox must be checked. Update Corrective Expressions in Corrective Regions to achieve the expected result.": "必须勾选“修正”。请在修正区域中更新修正表情，以获得预期结果。",
+    "[CCSilentIO] Expression data on facial hair is incomplete, we'll generate some default data to fill them up. Object : %1": "[CCSilentIO] 面部毛发的表情数据不完整，将生成默认数据进行补全。对象：%1",
+    "Failed to verify your licensing status for Character Creator 5. Please ensure a stable internet connection and try again.": "验证 Character Creator 5 许可证状态失败。请确保网络连接稳定后重试。",
+    "The item(s) are not available for sale at this moment.\n\nPlease contact the content author or Reallusion Customer Service.": "这些项目目前不可购买。\n\n请联系内容作者或 Reallusion 客户服务。",
+    "ZBrush is currently running. To proceed with the installation of Face Tools, please close all active instances of ZBrush.": "ZBrush 当前正在运行。要继续安装面部工具，请关闭所有正在运行的 ZBrush 实例。",
+    "IC Omniverse Connector is not compatible with the current version of iClone.\nPlease check Reallusion Launcher for updates.": "IC Omniverse Connector 与当前 iClone 版本不兼容。\n请在 Reallusion Launcher 中检查更新。",
+    "Only G1 to G5 standard characters can swap body parts.  CC characters, Humanoid, and Creature do not support this feature.": "只有 G1 至 G5 标准角色可以交换身体部件。CC 角色、人形角色和生物不支持此功能。",
+    "Pipeline Edition is required for adjust facial hair expression features, please click More to upgrade to Pipeline Edition.": "调整面部毛发表情功能需要管线版，请单击“更多”升级到管线版。",
+    "The data can not be used. Please make sure Edit Expression mode is enabled before activating GoZ in 3rd party application.": "数据无法使用。在第三方应用程序中启用 GoZ 前，请确保已启用“编辑表情”模式。",
+    "The selected pack(s) includes limited files (Ex. Mixmoves, rlHead, rlHair, Video). Only some of the files have been moved:": "所选包包含受限文件（例如 MixMoves、rlHead、rlHair、视频）。仅移动了部分文件：",
+    "To access Headshot morphs, please ensure Headshot 3 and the Headshot Morph 1400+ Content Pack is installed and up to date.": "要访问 Headshot 变形，请确保 Headshot 3 和 Headshot Morph 1400+ 内容包已安装并为最新版本。",
+    "Failed to load configuration or required files. ActorMIXER cannot be opened. Please reinstall or contact Technical Support.": "加载配置或必要文件失败。无法打开 ActorMIXER。请重新安装或联系技术支持。",
+    "By exporting for Character Creator 1.5 and iClone 6.5, the following data will be lost:\n\nWeight Map\nCustom Facial Expression": "导出到 Character Creator 1.5 和 iClone 6.5 时，将丢失以下数据：\n\n权重贴图\n自定义面部表情",
+    "Character Creator is initializing.  Please wait until the initialization process is complete before closing the application.": "Character Creator 正在初始化。请等待初始化完成后再关闭应用程序。",
+    "Failed to verify your subscription for AccuFACE. Please sign in to the owner account on Reallusion Hub to access the plugin.": "验证 AccuFACE 订阅失败。请在 Reallusion Hub 中登录所有者账户以访问插件。",
+    "Product edition is incompatible with your serial number. Please update to latest Reallusion Hub and re-install this product.": "产品版本与序列号不兼容。请更新到最新版 Reallusion Hub 并重新安装此产品。"
+  }
+}

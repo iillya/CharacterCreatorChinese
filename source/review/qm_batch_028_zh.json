@@ -1,0 +1,20 @@
+{
+  "schema": "sp-translation-v1",
+  "id": "charactercreator-qm-reviewed-028",
+  "translations": {
+    "<html><head/><body><p>Since this operation can not be undone, you should save a backup <br/>before proceeding.</p></body></html>": "<html><head/><body><p>此操作无法撤销，建议继续前先保存备份。<br/></p></body></html>",
+    "Enabling this option for facial profiles that lack custom expression data will erase all custom morphs on the current character.": "对缺少自定义表情数据的面部配置文件启用此选项，会清除当前角色的所有自定义变形。",
+    "Failed to replace mesh. Please make sure that the mesh you wish to replace has the same number of vertices as the selected mesh.": "替换网格失败。请确保要替换的网格与所选网格具有相同的顶点数量。",
+    "Material-related content (.iMtl, .iMtlplus, Image…) are not applicable while textures are still loading. Please try again later.": "纹理仍在加载时无法应用材质相关内容（.iMtl、.iMtlplus、图像等）。请稍后重试。",
+    "You've reached the usage limit for Face Tools (30 session). \nTo unlock unlimited access, consider upgrading to the full version.": "面部工具已达到 30 次会话使用上限。\n要获得无限制访问，请考虑升级到完整版。",
+    "The output path exceeds the maximum allowed length.\nPlease try reducing the folder structure depth and shortening the file names.": "输出路径超过允许的最大长度。\n请减少文件夹层级并缩短文件名。",
+    "<html><a href=\"https://www.reallusion.com/linkcount/linkcount.aspx?lid=RLS01\"><font color=\"#2d88d6\">Know More >></font></a></html>": "<html><a href=\"https://www.reallusion.com/linkcount/linkcount.aspx?lid=RLS01\"><font color=\"#2d88d6\">了解更多 >></font></a></html>",
+    "Failed to verify your subscription for ActorMIXER PRO. Please sign in to the owner account on Reallusion Hub to access the plugin.": "验证 ActorMIXER PRO 订阅失败。请在 Reallusion Hub 中登录所有者账户以访问插件。",
+    "Internet connection is required for subscription licensing. Please check your internet connection. The application will now close.": "订阅许可需要互联网连接。请检查网络连接。应用程序现在将关闭。",
+    "Note: Individualized wrinkles applied to another face may not match the base skin color when activated.\n\nClick “More” for details.": "注意：个性化皱纹应用到其他面部后，启用时可能与基础肤色不匹配。\n\n单击“更多”查看详情。",
+    "The registry information is incomplete, and the program cannot function properly. It needs to be uninstalled and then reinstalled.": "注册表信息不完整，程序无法正常运行。需要卸载后重新安装。",
+    "There is a lack of corresponding charcter motions for specific\naccessories that utilize iMotionPlus. These accessories include:\n%1": "以下使用 iMotionPlus 的配饰缺少对应角色动作：\n%1",
+    "%1 textures are not compatible with %2s (UV layout mismatch), please use a CC standard character if you want to apply this content.": "%1 纹理与 %2 不兼容（UV 布局不匹配）。若要应用此内容，请使用 CC 标准角色。",
+    "%1 textures are not compatible with %2s (UV layout mismatch), please wait a few minutes for the texture baking process to complete.": "%1 纹理与 %2 不兼容（UV 布局不匹配）。请等待几分钟，让纹理烘焙完成。"
+  }
+}

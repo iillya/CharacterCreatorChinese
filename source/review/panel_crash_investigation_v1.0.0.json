@@ -1,0 +1,181 @@
+{
+  "version": "1.0.0",
+  "date": "2026-09-26",
+  "reported_trigger": "操作面板时闪退；具体操作步骤待用户提供",
+  "exception": "0xc0000409",
+  "fault_module": "Qt5Core.dll 5.15.2",
+  "fault_offset": "0x20578",
+  "crash_dump": "C:/Users/win10/AppData/Local/CrashDumps/CharacterCreator.exe.40228.dmp",
+  "fault_thread": 41568,
+  "stack_finding": "QMessageLogger::fatal -> QThread destructor during QEventDispatcher/thread-data cleanup; no localization hook frame in the recorded stack",
+  "root_cause_confirmed": false,
+  "mitigation": "Use a GUI-thread Win32 ID rather than QThread::currentThread() at paint/measurement boundaries; reject background calls before Qt access; skip button-device access for empty translations; fail closed during shutdown",
+  "source_sha256": {
+    "hook.cpp": "2be9a050fb11cbeb6ed2771c2770681a25a49296451c9b894c7686da3b247d71",
+    "tests/worker_threads.cpp": "19da1df66d7077d6a6b7401d71dac5e9af8b2e61f751eae3cecebb735667bfc4"
+  },
+  "crashing_hook_sha256": "9636362969ff6aaf0705824c038dcaaea8eeb7b618e88050f04a103bac0b22a2",
+  "release": {
+    "version": "1.0.0",
+    "test_mode": false,
+    "installer": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\dist\\CharacterCreatorChineseInstaller.exe",
+    "sha256": "8883884bc3e1bb431de1e134c662ffbdb0d4931a5136bf5690b051ec47783bc9",
+    "payload": [
+      {
+        "name": "charactercreator.ico",
+        "sha256": "961ce8e409f0a5b649fbdb61ce4997fed9f94cd9454f9445fcb93033e0e3623a"
+      },
+      {
+        "name": "CharacterCreatorChineseHook.dll",
+        "sha256": "8d6b6f6ae50574f29a92f052df0cc8213a6ec0987419bf0ef7db49833ae68b36"
+      },
+      {
+        "name": "CharacterCreatorChineseLauncher.exe",
+        "sha256": "00c4bfea87539517dae378e5e266a33c376d5c4b1df95a58dc7b26ac8f44e524"
+      },
+      {
+        "name": "translations\\dictionary_ui_zh.json",
+        "sha256": "65664ba8ecd8b6a4d3ced125188c9600214d461ae7266d95c8fc3bb28dce6365"
+      },
+      {
+        "name": "translations\\dictionary_qm_zh.json",
+        "sha256": "434f36fe7fdc9e67913f7cf37f583d6621d9f9343353b070bd941c51b7b52dec"
+      },
+      {
+        "name": "translations\\dictionary_qt_source_zh.json",
+        "sha256": "783d37c91c6b2741be2bc01f9e5e4fd46afadbd45fc5eb3736af2ddba15c793a"
+      }
+    ]
+  },
+  "validation": {
+    "Qt5.12.5": true,
+    "Qt5.15.2": true,
+    "installed_host_Qt5.15.2": true,
+    "native_worker_threads": 32,
+    "native_calls_per_thread": 128,
+    "pool_tasks": 768,
+    "pool_expiry_rounds": 12,
+    "localizer_QThread_currentThread_calls": 0,
+    "menu_regression_groups_per_runtime": 22,
+    "matching_regression": true,
+    "actual_launcher_DLL_smoke": true
+  },
+  "host_platform_test_note": "SDK offscreen plugin was rejected during host QApplication initialization, not a worker failure. Rerun with the host qwindows plugin passed without showing a main window.",
+  "deployment": {
+    "version": "1.0.0",
+    "time": "2026-09-26T15:50:39.3780599+08:00",
+    "fix": "Reject background text hook calls without adopting Qt thread state; reported panel crash still requires reproduction",
+    "installer_sha256": "8883884bc3e1bb431de1e134c662ffbdb0d4931a5136bf5690b051ec47783bc9",
+    "exit_code": 0,
+    "install_root": "C:\\Program Files\\Reallusion\\Character Creator 5\\Bin64\\ChineseLauncher",
+    "payload": [
+      {
+        "name": "charactercreator.ico",
+        "sha256": "961ce8e409f0a5b649fbdb61ce4997fed9f94cd9454f9445fcb93033e0e3623a"
+      },
+      {
+        "name": "CharacterCreatorChineseHook.dll",
+        "sha256": "8d6b6f6ae50574f29a92f052df0cc8213a6ec0987419bf0ef7db49833ae68b36"
+      },
+      {
+        "name": "CharacterCreatorChineseLauncher.exe",
+        "sha256": "00c4bfea87539517dae378e5e266a33c376d5c4b1df95a58dc7b26ac8f44e524"
+      },
+      {
+        "name": "translations\\dictionary_ui_zh.json",
+        "sha256": "65664ba8ecd8b6a4d3ced125188c9600214d461ae7266d95c8fc3bb28dce6365"
+      },
+      {
+        "name": "translations\\dictionary_qm_zh.json",
+        "sha256": "434f36fe7fdc9e67913f7cf37f583d6621d9f9343353b070bd941c51b7b52dec"
+      },
+      {
+        "name": "translations\\dictionary_qt_source_zh.json",
+        "sha256": "783d37c91c6b2741be2bc01f9e5e4fd46afadbd45fc5eb3736af2ddba15c793a"
+      }
+    ],
+    "support_sha256": "3030f6aca9e1685a9f7412f16a81c1c29b5161206b16cb11aff9ab0f3a781d04",
+    "versions": [
+      {
+        "name": "CharacterCreatorChineseHook.dll",
+        "product_version": "1.0.0",
+        "file_version": "1.0.0"
+      },
+      {
+        "name": "CharacterCreatorChineseLauncher.exe",
+        "product_version": "1.0.0",
+        "file_version": "1.0.0"
+      }
+    ],
+    "original_files_unchanged": {
+      "Qt5Gui.dll": "FDA68E099C43D5A45327A768F8544735CCB11E9B9ACCBFD3CE71E5B7FD549911",
+      "Qt5Widgets.dll": "70ED3F63F13E6977C255FF73BA1072BA6944A86E2353DD892903568EFF2F4BB5",
+      "Qt5QuickWidgets.dll": "5F70412FF95AFF7F5AE8BCD4751F96AE2FC79D6538AD7C8A95FF2C2F80FDA5FF",
+      "Qt5Qml.dll": "A55C45B3048C2470F1A1E502D4029DD940128000C7844A313EA29B361BF6BC3D",
+      "Qt5Quick.dll": "B1A633149F1289BD3A84F8D3A246833570B34A9B0EF957022C07CAE0D8BFE6D4",
+      "CharacterCreator.exe": "DDF27EAE7F32F4FDD242AB7495F73AE9CFD19C303A6BF3621D463C824DFB2202",
+      "Qt5Core.dll": "7A7AFB46CA2BE0D73E3CCB181D0ECEB5AA0A78C655A4A20E5DFC610745427446"
+    }
+  },
+  "real_host_reproduction": {
+    "user_result": "目前没有再闪退",
+    "scope": "User reopened the same project with the updated launcher/patch and repeated the panel operation; recurrence has not been observed in this retest",
+    "root_cause_confirmed": false
+  },
+  "crashing_hook_artifact": "build/release-audit/hook_at_reported_crash.dll",
+  "stack_reader_source": "source/review/dump_stack_v1.0.0.cpp",
+  "cleanup": {
+    "time": "2026-09-26T15:55:10.6233066+08:00",
+    "root": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator",
+    "removed_files": 61,
+    "removed_bytes": 42571770.0,
+    "targets": [
+      {
+        "path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\obj",
+        "files": 5,
+        "bytes": 2847278.0
+      },
+      {
+        "path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\tests",
+        "files": 18,
+        "bytes": 8462445.0
+      },
+      {
+        "path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\launcher-smoke",
+        "files": 19,
+        "bytes": 28248153.0
+      },
+      {
+        "path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\crash",
+        "files": 16,
+        "bytes": 2753404.0
+      },
+      {
+        "path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\inno\\support.obj",
+        "files": 1,
+        "bytes": 258002.0
+      },
+      {
+        "path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\inno\\support.lib",
+        "files": 1,
+        "bytes": 1716.0
+      },
+      {
+        "path": "C:\\Users\\win10\\Desktop\\Chinese\\CharacterCreator\\build\\inno\\support.exp",
+        "files": 1,
+        "bytes": 772.0
+      }
+    ],
+    "retained": [
+      "dist\\CharacterCreatorChineseInstaller.exe",
+      "build\\out",
+      "build\\inno\\manifest.json",
+      "build\\inno\\support.dll",
+      "build\\extraction",
+      "source",
+      "icon",
+      "performance reproduction inputs",
+      "build\\release-audit\\hook_at_reported_crash.dll"
+    ]
+  }
+}

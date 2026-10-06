@@ -1,0 +1,25 @@
+{
+  "schema": "sp-translation-v1",
+  "id": "charactercreator-qm-reviewed-027",
+  "translations": {
+    "Warning: All normals will adopt the first strength setting. This can cause the converted character to deviate in appearance.": "警告：所有法线都将采用第一个强度设置，这可能导致转换后的角色外观发生偏差。",
+    "You have successfully subscribed to %2 and the %1 workgroup.\n\nPlease refresh the Content Manager to access your new content.": "已成功订阅 %2 和 %1 工作组。\n\n请刷新内容管理器以访问新内容。",
+    "iClone personal version can only export up to 30 seconds. More seconds will be skipped.\n\nPlease upgrade to the full version.": "iClone 个人版最多只能导出 30 秒，超出部分将被跳过。\n\n请升级到完整版。",
+    "Character contains edits which have not yet been applied to expressions - these changes will be lost, do you wish to proceed?": "角色包含尚未应用到表情的编辑，这些更改将丢失。是否继续？",
+    "Click 'Make Dynamic' to revert back to a dynamic layer.  After editing, you can flatten to a static layer to conserve memory.": "单击“设为动态”恢复为动态图层。编辑后可展平为静态图层以节省内存。",
+    "Failed to load the content containing CC5 enhanced data. Please try again with Character Creator 5. Click \"More\" for details.": "加载包含 CC5 增强数据的内容失败。请使用 Character Creator 5 重试。单击“更多”查看详情。",
+    "Failed to replace mesh.\nThis mesh has multi-materials. iClone only supports single material mesh for PopcornFX mesh particle.": "替换网格失败。\n此网格包含多个材质。iClone 的 PopcornFX 网格粒子仅支持单一材质网格。",
+    "Pipeline Edition provides GoZ round-trip editing with ZBrush.  Please upgrade to the Pipeline Edition to access this feature.": "管线版提供与 ZBrush 的 GoZ 往返编辑。请升级到管线版以使用此功能。",
+    "iClone Omniverse Connector needs to be installed to export USD. Click [More] to visit the dedicated website for more details.": "导出 USD 需要安装 iClone Omniverse Connector。单击 [更多] 访问专用网站了解详情。",
+    "Character preset is not compatible. Source preset is saved from %1. Target character is %2. But Source saved without material.": "角色预设不兼容。源预设保存自 %1，目标角色为 %2，但源预设未保存材质。",
+    "Some hair content can not be applied to older character generations (G1, G3, etc.)  because the required hair bone is missing.": "部分头发内容无法应用到旧版角色世代（G1、G3 等），因为缺少所需的头发骨骼。",
+    "Your Face Tools trial period has reached the 30-day limit. \nTo continue using it, please consider purchasing the full version.": "面部工具试用期已达到 30 天上限。\n要继续使用，请考虑购买完整版。",
+    "ccMixerPreset file(s) failed to load from the layout:\n%1\nNumber of failed file(s): %2.\nPlease check whether the file(s) exist.": "无法从布局加载 ccMixerPreset 文件：\n%1\n失败文件数：%2。\n请检查文件是否存在。",
+    "<a href=\"https://www.reallusion.com/linkcount/linkcount.aspx?lid=IC_099\" style=\"color: #82be0f\";>[Unavailable for Purchase]</a>": "<a href=\"https://www.reallusion.com/linkcount/linkcount.aspx?lid=IC_099\" style=\"color: #82be0f\";>[暂不可购买]</a>",
+    "Applying this content will modify the SkinGen settings and deactivate the current SkinGen session.  Would you like to continue?": "应用此内容会修改 SkinGen 设置并停用当前 SkinGen 会话。是否继续？",
+    "Failed to load facial profile. \nPlease make sure the target character is from the same generation or has the same facial bones.": "加载面部配置文件失败。\n请确保目标角色属于同一世代或具有相同面部骨骼。",
+    "Source preset is saved from %1. Target character is %2. A compensation morph will be applied to make the morph bases identical.": "源预设保存自 %1，目标角色为 %2。将应用补偿变形，使变形基础保持一致。",
+    "The path(s)/particle(s)/light(s)/physics constraint(s)/camera(s)/lensflare(s)/md prop(s) attached to the prop has been removed.": "已移除附着到道具的路径、粒子、灯光、物理约束、相机、镜头光晕和 MD 道具。",
+    "<a href=\"https://www.reallusion.com/linkcount/linkcount.aspx?lid=IC8_101\" style=\"color: #82be0f\";>Reallusion Privacy Policy.</a>": "<a href=\"https://www.reallusion.com/linkcount/linkcount.aspx?lid=IC8_101\" style=\"color: #82be0f\";>Reallusion 隐私政策。</a>"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "version": "1.0.0",
+  "time": "2026-09-26T16:27:47.4719334+08:00",
+  "fix": "Full release audit: preserve host custom delegates, share guarded widget snapshots, remove redundant metric string copies",
+  "installer_sha256": "b89375e8667fa18c4f401df10ff6aa36b545cef55f84e8ce2326ad30e365a5a0",
+  "exit_code": 0,
+  "install_root": "C:\\Program Files\\Reallusion\\Character Creator 5\\Bin64\\ChineseLauncher",
+  "payload": [
+    {
+      "name": "charactercreator.ico",
+      "sha256": "961ce8e409f0a5b649fbdb61ce4997fed9f94cd9454f9445fcb93033e0e3623a"
+    },
+    {
+      "name": "CharacterCreatorChineseHook.dll",
+      "sha256": "13913caadc7a44294b8d4eaed48d3978280376fd40d7e7199a13929b35517bd9"
+    },
+    {
+      "name": "CharacterCreatorChineseLauncher.exe",
+      "sha256": "ae5fa32d3417fd5ecf3540a9e859b48c3979a123e007a7f88911683ada590b16"
+    },
+    {
+      "name": "translations\\dictionary_ui_zh.json",
+      "sha256": "65664ba8ecd8b6a4d3ced125188c9600214d461ae7266d95c8fc3bb28dce6365"
+    },
+    {
+      "name": "translations\\dictionary_qm_zh.json",
+      "sha256": "434f36fe7fdc9e67913f7cf37f583d6621d9f9343353b070bd941c51b7b52dec"
+    },
+    {
+      "name": "translations\\dictionary_qt_source_zh.json",
+      "sha256": "783d37c91c6b2741be2bc01f9e5e4fd46afadbd45fc5eb3736af2ddba15c793a"
+    }
+  ],
+  "support_sha256": "1d6e5ac4ed18386bcf6bc684de87dc4590dd1376fb1d34f673399b642fd1de2f",
+  "versions": [
+    {
+      "name": "CharacterCreatorChineseHook.dll",
+      "product_version": "1.0.0",
+      "file_version": "1.0.0"
+    },
+    {
+      "name": "CharacterCreatorChineseLauncher.exe",
+      "product_version": "1.0.0",
+      "file_version": "1.0.0"
+    }
+  ],
+  "original_files_unchanged": {
+    "Qt5Gui.dll": "FDA68E099C43D5A45327A768F8544735CCB11E9B9ACCBFD3CE71E5B7FD549911",
+    "Qt5Widgets.dll": "70ED3F63F13E6977C255FF73BA1072BA6944A86E2353DD892903568EFF2F4BB5",
+    "Qt5QuickWidgets.dll": "5F70412FF95AFF7F5AE8BCD4751F96AE2FC79D6538AD7C8A95FF2C2F80FDA5FF",
+    "Qt5Qml.dll": "A55C45B3048C2470F1A1E502D4029DD940128000C7844A313EA29B361BF6BC3D",
+    "Qt5Quick.dll": "B1A633149F1289BD3A84F8D3A246833570B34A9B0EF957022C07CAE0D8BFE6D4",
+    "CharacterCreator.exe": "DDF27EAE7F32F4FDD242AB7495F73AE9CFD19C303A6BF3621D463C824DFB2202",
+    "Qt5Core.dll": "7A7AFB46CA2BE0D73E3CCB181D0ECEB5AA0A78C655A4A20E5DFC610745427446"
+  }
+}

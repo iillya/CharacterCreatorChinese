@@ -1,0 +1,30 @@
+{
+  "Characterize_main": {
+    "Bone \"%1\" is being used for the \"%2\".\nClear?": "骨骼“%1”正用于“%2”。\n要清除吗？"
+  },
+  "DBStatusMask": {
+    "[CM2Plugin] Verify APSN Error\nPlease contact Reallusion Support": "验证失败。\n请联系 Reallusion 技术支持。"
+  },
+  "FirstTimeUseMask": {
+    "[CM2Plugin] It will take a few minutes to call the Smart Gallery to sync your content for the first time.\n\nPress [Start] to start Online Content Explore": "首次同步内容可能需要几分钟。\n\n点击“开始”打开在线内容浏览。"
+  },
+  "ExportFbxDialog": {
+    "Clear All": "全部清除"
+  },
+  "ExportFbxOption": {
+    "Convert Skinned Expressions to Morphs": "将蒙皮表情转换为变形"
+  },
+  "SkinWeightEditor": {
+    "Edit Mode :": "编辑模式：",
+    "Max Influence per Vertex :": "每个顶点的最大影响数："
+  },
+  "showlogUI": {
+    "Console Log": "控制台日志"
+  },
+  "CustomButtonMenubar": {
+    "Edit": "编辑"
+  },
+  "QmlString": {
+    "[CM2Plugin]or": "或"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "schema": "sp-translation-v1",
+  "id": "charactercreator-qm-reviewed-029",
+  "translations": {
+    "Edit mode for ActorMIXER eye and mouth sliders only allows for bone repositioning.\nOnly these sliders will be visible in this mode.": "ActorMIXER 眼睛和嘴部滑块的编辑模式仅允许重新定位骨骼。\n此模式下只显示这些滑块。",
+    "Failed to verify your subscription for SkinGen Premium. Please sign in to the owner account on Reallusion Hub to access the plugin.": "验证 SkinGen Premium 订阅失败。请在 Reallusion Hub 中登录所有者账户以访问插件。",
+    "The version of the cloth is different from the character, which may cause imperfect cloth skinning. \nSelect cloth weight to apply :": "服装版本与角色不同，可能导致服装蒙皮不完善。\n请选择要应用的服装权重：",
+    "Create expression has failed.\nIncompatible mesh detected.\nThe target mesh must contain the same number of vertices as the base mesh.": "创建表情失败。\n检测到不兼容网格。\n目标网格必须与基础网格具有相同的顶点数量。",
+    "DX11 error: device or driver is unsupported. iClone will now close.\nPlease try to clean re-install the display driver and try again.": "DX11 错误：设备或驱动程序不受支持。iClone 现在将关闭。\n请彻底重新安装显示驱动程序后重试。",
+    "Failed to verify your subscription for AccuPOSE Infinity. Please sign in to the owner account on Reallusion Hub to access the plugin.": "验证 AccuPOSE Infinity 订阅失败。请在 Reallusion Hub 中登录所有者账户以访问插件。",
+    "GoZ only support CC generation 3 characters. We suggest you use Modify Panel to convert your current character to generation 3 first.": "GoZ 仅支持 CC 第 3 代角色。建议先在修改面板中将当前角色转换为第 3 代。",
+    "String in ICAppUtility\nTarget object has multiple material.\niClone can support only single material to replace PopcornFx emitter mesh.": "ICAppUtility 中的字符串\n目标对象包含多个材质。\niClone 仅支持使用单一材质网格替换 PopcornFX 发射器网格。",
+    "Timecode trial has expired.\nOverwriting this item is irreversible and any existing timecode will be removed.\n\nDo you want to continue?": "时间码试用已到期。\n覆盖此项目不可撤销，并会移除现有时间码。\n\n是否继续？"
+  }
+}

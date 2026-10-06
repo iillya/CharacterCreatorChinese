@@ -1,0 +1,427 @@
+{
+  "version": "1.0.0",
+  "padded_button_occurrences": 60,
+  "explicit_rtl_occurrences": 59,
+  "rows": [
+    {
+      "source": "build\\extraction\\resources\\CCAutoRig\\CCAutoRig.rcc\\plugin\\CCAutoRig\\CCAdjustBoneSection.ui",
+      "object_name": "qtAdjustBonePushButton",
+      "label": "Adjust Bones",
+      "trailing_spaces": 26,
+      "explicit_rtl": true
+    },
+    {
+      "source": "build\\extraction\\resources\\CCAutoRig\\CCAutoRig.rcc\\plugin\\CCAutoRig\\CCAdjustSkinnedBoneBasisSection.ui",
+      "object_name": "qtSectionTitlePushButton",
+      "label": "Proportion",
+      "trailing_spaces": 33,
+      "explicit_rtl": true
+    },
+    {
+      "source": "build\\extraction\\resources\\CCAutoRig\\CCAutoRig.rcc\\plugin\\CCAutoRig\\CCAutoRigSection.ui",
+      "object_name": "qtAutoRigPushButton",
+      "label": "AccuRIG",
+      "trailing_spaces": 78,
+      "explicit_rtl": true
+    },
+    {
+      "source": "build\\extraction\\resources\\CCBasics\\CCBasics.rcc\\plugin\\CCBasics\\AttributePropSetting.ui",
+      "object_name": "qtConvertToNonHumanCharacterPushButton",
+      "label": "Convert to Creature",
+      "trailing_spaces": 57,
+      "explicit_rtl": true
+    },
+    {
+      "source": "build\\extraction\\resources\\CCBasics\\CCBasics.rcc\\plugin\\CCBasics\\AttributePropSetting.ui",
+      "object_name": "qtConvertToNonStandardCharacterPushButton",
+      "label": "Convert to Humanoid",
+      "trailing_spaces": 54,
+      "explicit_rtl": true
+    },
+    {
+      "source": "build\\extraction\\resources\\CCBasics\\CCBasics.rcc\\plugin\\CCBasics\\CCAvatarSection.ui",
+      "object_name": "qtLoadNeutralPushButton",
+      "label": "Load CC3+ Neutral Base",
+      "trailing_spaces": 44,
+      "explicit_rtl": true
+    },
+    {
+      "source": "build\\extraction\\resources\\CCBasics\\CCBasics.rcc\\plugin\\CCBasics\\CCAvatarSection.ui",
+      "object_name": "qtLoadHdNeutralPushButton",
+      "label": "Load CC5 HD Neutral Base",
+      "trailing_spaces": 39,
+      "explicit_rtl": true
+    },
+    {
+      "source": "build\\extraction\\resources\\CCBasics\\CCBasics.rcc\\plugin\\CCBasics\\CCAvatarSection.ui",
+      "object_name": "qtConvertG1toG3PlusPushButton",
+      "label": " Convert CC1 to CC3+",
+      "trailing_spaces": 51,
+      "explicit_rtl": true
+    },
+    {
+      "source": "build\\extraction\\resources\\CCBasics\\CCBasics.rcc\\plugin\\CCBasics\\CCAvatarSection.ui",
+      "object_name": "qtConvertG3ToG3PlusPushButton",
+      "label": "Convert CC3 to CC3+",
+      "trailing_spaces": 50,
+      "explicit_rtl": true
+    },
+    {
+      "source": "build\\extraction\\resources\\CCBasics\\CCBasics.rcc\\plugin\\CCBasics\\CCAvatarSection.ui",
+      "object_name": "qtConvertGameBasePushButton",
+      "label": "Convert to Game Base",
+      "trailing_spaces": 49,
+      "explicit_rtl": true
+    },
+    {
+      "source": "build\\extraction\\resources\\CCBasics\\CCBasics.rcc\\plugin\\CCBasics\\CCAvatarSection.ui",
+      "object_name": "qtConvertToNonStdPushButton",
+      "label": "Optimize and Decimate",
+      "trailing_spaces": 48,
+      "explicit_rtl": true
+    },
+    {
+      "source": "build\\extraction\\resources\\CCBasics\\CCBasics.rcc\\plugin\\CCBasics\\CCEditMesh.ui",
+      "object_name": "qtEditMeshPushButton",
+      "label": "Edit Mesh",
+      "trailing_spaces": 33,
+      "explicit_rtl": true
+    },
+    {
+      "source": "build\\extraction\\resources\\CCBasics\\CCBasics.rcc\\plugin\\CCBasics\\CCEditSpringSection.ui",
+      "object_name": "qtEditSpringPushButton",
+      "label": "Edit Spring",
+      "trailing_spaces": 34,
+      "explicit_rtl": true
+    },
+    {
+      "source": "build\\extraction\\resources\\CCBasics\\CCBasics.rcc\\plugin\\CCBasics\\CCLoadCharacterSection.ui",
+      "object_name": "qtLoadDefaultCharacterPushButton",
+      "label": "Load Default Project",
+      "trailing_spaces": 52,
+      "explicit_rtl": true
+    },
+    {
+      "source": "build\\extraction\\resources\\CCBasics\\CCBasics.rcc\\plugin\\CCBasics\\CCLoadCharacterSection.ui",
+      "object_name": "qtLoadNeutralPushButton",
+      "label": "Load CC3+ Neutral Base",
+      "trailing_spaces": 44,
+      "explicit_rtl": true
+    },
+    {
+      "source": "build\\extraction\\resources\\CCBasics\\CCBasics.rcc\\plugin\\CCBasics\\CCLoadCharacterSection.ui",
+      "object_name": "qtLoadHdNeutralPushButton",
+      "label": "Load CC5 HD Neutral Base",
+      "trailing_spaces": 39,
+      "explicit_rtl": true
+    },
+    {
+      "source": "build\\extraction\\resources\\CCBasics\\CCBasics.rcc\\plugin\\CCBasics\\CCLoadCharacterSection.ui",
+      "object_name": "qtCreateCharacterPushButton",
+      "label": "Create Character",
+      "trailing_spaces": 59,
+      "explicit_rtl": true
+    },
+    {
+      "source": "build\\extraction\\resources\\CCBasics\\CCBasics.rcc\\plugin\\CCBasics\\CCLoadCharacterSection.ui",
+      "object_name": "qtTransformerPushButton",
+      "label": "Transformer",
+      "trailing_spaces": 67,
+      "explicit_rtl": true
+    },
+    {
+      "source": "build\\extraction\\resources\\CCBasics\\CCBasics.rcc\\plugin\\CCBasics\\CCLoadPropSection.ui",
+      "object_name": "qtCreatePropPushButton",
+      "label": "Create Prop",
+      "trailing_spaces": 68,
+      "explicit_rtl": true
+    },
+    {
+      "source": "build\\extraction\\resources\\CCBasics\\CCBasics.rcc\\plugin\\CCBasics\\CCModifySection.ui",
+      "object_name": "qtCharacterizePushButton",
+      "label": "Characterization",
+      "trailing_spaces": 72,
+      "explicit_rtl": true
+    },
+    {
+      "source": "build\\extraction\\resources\\CCBasics\\CCBasics.rcc\\plugin\\CCBasics\\CCModifySection.ui",
+      "object_name": "qtAvatarPoseOffsetPushButton",
+      "label": "Pose Offset",
+      "trailing_spaces": 69,
+      "explicit_rtl": true
+    },
+    {
+      "source": "build\\extraction\\resources\\CCBasics\\CCBasics.rcc\\plugin\\CCBasics\\CCModifySection.ui",
+      "object_name": "qtConformPushButton",
+      "label": "Conform",
+      "trailing_spaces": 74,
+      "explicit_rtl": true
+    },
+    {
+      "source": "build\\extraction\\resources\\CCBasics\\CCBasics.rcc\\plugin\\CCBasics\\CCModifySection.ui",
+      "object_name": "qtEditMeshPushButton",
+      "label": "Edit Mesh",
+      "trailing_spaces": 72,
+      "explicit_rtl": true
+    },
+    {
+      "source": "build\\extraction\\resources\\CCBasics\\CCBasics.rcc\\plugin\\CCBasics\\CCModifySection.ui",
+      "object_name": "qtAdjustBonePushButton",
+      "label": "Adjust Bones",
+      "trailing_spaces": 65,
+      "explicit_rtl": true
+    },
+    {
+      "source": "build\\extraction\\resources\\CCBasics\\CCBasics.rcc\\plugin\\CCBasics\\CCModifySection.ui",
+      "object_name": "qtClothSkinWeightPushButton",
+      "label": "Skin Weights",
+      "trailing_spaces": 66,
+      "explicit_rtl": true
+    },
+    {
+      "source": "build\\extraction\\resources\\CCBasics\\CCBasics.rcc\\plugin\\CCBasics\\CCModifySection.ui",
+      "object_name": "qtAdjustSkinnedBoneBasisButton",
+      "label": "Proportion",
+      "trailing_spaces": 71,
+      "explicit_rtl": true
+    },
+    {
+      "source": "build\\extraction\\resources\\CCBasics\\CCBasics.rcc\\plugin\\CCBasics\\CCModifySection.ui",
+      "object_name": "qtEditSpringPushButton",
+      "label": "Edit Spring",
+      "trailing_spaces": 71,
+      "explicit_rtl": true
+    },
+    {
+      "source": "build\\extraction\\resources\\CCBasics\\CCBasics.rcc\\plugin\\CCBasics\\CCModifySection.ui",
+      "object_name": "qtAdjustContactPointPushButton",
+      "label": "Adjust Floor Contacts",
+      "trailing_spaces": 52,
+      "explicit_rtl": true
+    },
+    {
+      "source": "build\\extraction\\resources\\CCBasics\\CCBasics.rcc\\plugin\\CCBasics\\CCModifySection.ui",
+      "object_name": "qtCharacterCollisionShapePushButton",
+      "label": "Collision Shape",
+      "trailing_spaces": 63,
+      "explicit_rtl": true
+    },
+    {
+      "source": "build\\extraction\\resources\\CCBasics\\CCBasics.rcc\\plugin\\CCBasics\\CCModifySection.ui",
+      "object_name": "qtHeelHightPushButton",
+      "label": "High Heels",
+      "trailing_spaces": 69,
+      "explicit_rtl": true
+    },
+    {
+      "source": "build\\extraction\\resources\\CCBasics\\CCBasics.rcc\\plugin\\CCBasics\\CCModifySection.ui",
+      "object_name": "qtCreateClothPushButton",
+      "label": "Transfer Skin Weights",
+      "trailing_spaces": 50,
+      "explicit_rtl": true
+    },
+    {
+      "source": "build\\extraction\\resources\\CCBasics\\CCBasics.rcc\\plugin\\CCBasics\\CCModifySection.ui",
+      "object_name": "qtCreateFaceHairPushButton",
+      "label": "Create Hair, Brows, Beard, Lashes",
+      "trailing_spaces": 16,
+      "explicit_rtl": true
+    },
+    {
+      "source": "build\\extraction\\resources\\CCBasics\\CCBasics.rcc\\plugin\\CCBasics\\CCModifySection.ui",
+      "object_name": "qtResetShapePushButton",
+      "label": "Reset Shape",
+      "trailing_spaces": 67,
+      "explicit_rtl": true
+    },
+    {
+      "source": "build\\extraction\\resources\\CCBasics\\CCBasics.rcc\\plugin\\CCBasics\\CCModifySection.ui",
+      "object_name": "qtAdjustFacehairExpressionPushButton",
+      "label": "  Facial Hair Vertex Assignment",
+      "trailing_spaces": 38,
+      "explicit_rtl": true
+    },
+    {
+      "source": "build\\extraction\\resources\\CCBasics\\CCBasics.rcc\\plugin\\CCBasics\\CCModifySection.ui",
+      "object_name": "qtConformHairPushButton",
+      "label": "   Assign Conformable Regions",
+      "trailing_spaces": 38,
+      "explicit_rtl": true
+    },
+    {
+      "source": "build\\extraction\\resources\\CCBasics\\CCBasics.rcc\\plugin\\CCBasics\\CCModifySection.ui",
+      "object_name": "qtConverAccessoryPushButton",
+      "label": "Convert to Accessory",
+      "trailing_spaces": 52,
+      "explicit_rtl": true
+    },
+    {
+      "source": "build\\extraction\\resources\\CCBasics\\CCBasics.rcc\\plugin\\CCBasics\\CCModifySection.ui",
+      "object_name": "qtConvertToSubItemPushButton",
+      "label": "Convert to Sub-item",
+      "trailing_spaces": 53,
+      "explicit_rtl": true
+    },
+    {
+      "source": "build\\extraction\\resources\\CCBasics\\CCBasics.rcc\\plugin\\CCBasics\\CCModifySection.ui",
+      "object_name": "qtRemoveSubItemPushButton",
+      "label": "Remove Sub-item",
+      "trailing_spaces": 59,
+      "explicit_rtl": true
+    },
+    {
+      "source": "build\\extraction\\resources\\CCBasics\\CCBasics.rcc\\plugin\\CCBasics\\CCModifySection.ui",
+      "object_name": "qtMergeMeshPushButton",
+      "label": "Merge Mesh",
+      "trailing_spaces": 68,
+      "explicit_rtl": true
+    },
+    {
+      "source": "build\\extraction\\resources\\CCBasics\\CCBasics.rcc\\plugin\\CCBasics\\CCModifySection.ui",
+      "object_name": "qtMergeAccessoryPushButton",
+      "label": "Merge Accessories",
+      "trailing_spaces": 61,
+      "explicit_rtl": true
+    },
+    {
+      "source": "build\\extraction\\resources\\CCBasics\\CCBasics.rcc\\plugin\\CCBasics\\CCModifySection.ui",
+      "object_name": "qtMergePropPushButton",
+      "label": "Merge Props",
+      "trailing_spaces": 70,
+      "explicit_rtl": true
+    },
+    {
+      "source": "build\\extraction\\resources\\CCLod\\CCLod.rcc\\plugin\\CCLod\\CCOptimizeSection.ui",
+      "object_name": "qtOptimizeMeshPushButton",
+      "label": "Polygon Reduction - Object",
+      "trailing_spaces": 43,
+      "explicit_rtl": true
+    },
+    {
+      "source": "build\\extraction\\resources\\CCLod\\CCLod.rcc\\plugin\\CCLod\\CCOptimizeSection.ui",
+      "object_name": "qtOptimizeElementPushButton",
+      "label": "Polygon Reduction - Element",
+      "trailing_spaces": 40,
+      "explicit_rtl": true
+    },
+    {
+      "source": "build\\extraction\\resources\\CCLod\\CCLod.rcc\\plugin\\CCLod\\CCOptimizeSection.ui",
+      "object_name": "qtRemeshInScenePushButton",
+      "label": "Remesh",
+      "trailing_spaces": 40,
+      "explicit_rtl": false
+    },
+    {
+      "source": "build\\extraction\\resources\\CCMeshSetup\\CCMeshSetup.rcc\\plugin\\CCMeshSetup\\CCAutoHideBodyMeshSection.ui",
+      "object_name": "qtBudyAutoHideMeshPushButton",
+      "label": "Hide Body Mesh",
+      "trailing_spaces": 16,
+      "explicit_rtl": true
+    },
+    {
+      "source": "build\\extraction\\resources\\CCMeshSetup\\CCMeshSetup.rcc\\plugin\\CCMeshSetup\\CCMeshSetupSection.ui",
+      "object_name": "qtHideBodyMeshPushButton",
+      "label": "Hide Body Mesh Tool",
+      "trailing_spaces": 18,
+      "explicit_rtl": true
+    },
+    {
+      "source": "build\\extraction\\resources\\CCSkinWeight\\CCSkinWeight.rcc\\plugin\\CCSkinWeight\\CCClothEditSection.ui",
+      "object_name": "qtEditSkinWeightPushButton",
+      "label": "Skin Weights",
+      "trailing_spaces": 27,
+      "explicit_rtl": true
+    },
+    {
+      "source": "build\\extraction\\resources\\CCZBFaceTools\\CCZBFaceTools.rcc\\plugin\\CCZBFaceTools\\FaceToolsSection.ui",
+      "object_name": "qtFaceToolPushButton",
+      "label": "Face Tools",
+      "trailing_spaces": 71,
+      "explicit_rtl": true
+    },
+    {
+      "source": "build\\extraction\\resources\\ICAppUtility\\ICAppUtility.rcc\\CCImportFbxAsWhatDlg.ui",
+      "object_name": "qtCharacterBtn",
+      "label": "Character",
+      "trailing_spaces": 25,
+      "explicit_rtl": true
+    },
+    {
+      "source": "build\\extraction\\resources\\ICAppUtility\\ICAppUtility.rcc\\CCImportFbxAsWhatDlg.ui",
+      "object_name": "qtPropBtn",
+      "label": "Prop",
+      "trailing_spaces": 31,
+      "explicit_rtl": true
+    },
+    {
+      "source": "build\\extraction\\resources\\ICAvatar\\ICAvatar.rcc\\plugin\\ICAvatar\\ActorProportionSection.ui",
+      "object_name": "qtAvatarProportionPushButton",
+      "label": "Pose Offset",
+      "trailing_spaces": 30,
+      "explicit_rtl": true
+    },
+    {
+      "source": "build\\extraction\\resources\\ICAvatar\\ICAvatar.rcc\\plugin\\ICAvatar\\CCAvatarPoseOffsetSection.ui",
+      "object_name": "qtPoseOffsetSectionTitlePushButton",
+      "label": "Pose Offset",
+      "trailing_spaces": 31,
+      "explicit_rtl": true
+    },
+    {
+      "source": "build\\extraction\\resources\\ICClothFitting\\ICClothFitting.rcc\\plugin\\ICClothFitting\\CCConformSection.ui",
+      "object_name": "qtConformPushButton",
+      "label": "Conform",
+      "trailing_spaces": 35,
+      "explicit_rtl": true
+    },
+    {
+      "source": "build\\extraction\\resources\\ICMotion\\ICMotion.rcc\\plugin\\ICMotion\\CCMotionSection.ui",
+      "object_name": "qtEditPosePushButton",
+      "label": "Edit Pose",
+      "trailing_spaces": 73,
+      "explicit_rtl": true
+    },
+    {
+      "source": "build\\extraction\\resources\\ICMotion\\ICMotion.rcc\\plugin\\ICMotion\\CCMotionSection.ui",
+      "object_name": "qtImportAnimationPushButton",
+      "label": "Import Animation",
+      "trailing_spaces": 60,
+      "explicit_rtl": true
+    },
+    {
+      "source": "build\\extraction\\resources\\ICMotion\\ICMotion.rcc\\plugin\\ICMotion\\CCMotionSection.ui",
+      "object_name": "qtEditFacialPushButton",
+      "label": "Edit Facial",
+      "trailing_spaces": 71,
+      "explicit_rtl": true
+    },
+    {
+      "source": "build\\extraction\\resources\\ICMotion\\ICMotion.rcc\\plugin\\ICMotion\\CCMotionSettingSection.ui",
+      "object_name": "qtSetHikTPosePushButton",
+      "label": "Set HIK T-Pose",
+      "trailing_spaces": 61,
+      "explicit_rtl": true
+    },
+    {
+      "source": "build\\extraction\\resources\\ICMotion\\ICMotion.rcc\\plugin\\ICMotion\\CCMotionSettingSection.ui",
+      "object_name": "qtExpressionManagerPushButton",
+      "label": "Facial Profile Editor",
+      "trailing_spaces": 53,
+      "explicit_rtl": true
+    },
+    {
+      "source": "build\\extraction\\resources\\ICMotion\\ICMotion.rcc\\plugin\\ICMotion\\CCSetHIKTPoseSection.ui",
+      "object_name": "qtSetHIKTPoseButton",
+      "label": "Set HIK T-Pose",
+      "trailing_spaces": 24,
+      "explicit_rtl": true
+    },
+    {
+      "source": "build\\extraction\\resources\\ICPhysicsSoftClothSection\\ICPhysicsSoftClothSection.rcc\\plugin\\ICPhysicsSoftClothSection\\SoftClothPreset.ui",
+      "object_name": "qtPaintPushButton",
+      "label": "Weight Map",
+      "trailing_spaces": 28,
+      "explicit_rtl": true
+    }
+  ]
+}
