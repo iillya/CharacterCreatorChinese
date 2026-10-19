@@ -1,4 +1,4 @@
-# Character Creator 5 中文补丁 v1.0.0
+# Character Creator 5 中文补丁 v1.0.1
 
 安装 [CharacterCreatorChineseInstaller.exe](dist/CharacterCreatorChineseInstaller.exe) 后，从“CharacterCreator 中文版”快捷方式启动。安装时默认勾选“使用 Character Creator 中文版打开 .ccProject 工程文件（当前用户）”，之后可双击工程打开。补丁只改变界面显示，不修改工程内容。直接启动原版 CharacterCreator.exe 仍使用原版界面。Windows 若已为 `.ccProject` 手动指定默认应用，需要在“打开方式”中选择汉化启动器；安装器不会覆盖该系统选择。
 
