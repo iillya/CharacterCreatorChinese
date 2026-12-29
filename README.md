@@ -1,4 +1,8 @@
-# Character Creator 5 中文补丁 v1.0.1
+# Character Creator 5 中文补丁 v1.0.2
+
+[下载正式版 v1.0.2](https://github.com/iillya/CharacterCreatorChinese/releases/tag/v1.0.2)
+
+安装前请保存工程。软件运行时，只要补丁文件可安全写入就能继续安装，重启软件后生效。仅在文件确实被占用且确认对应进程时，安装器才会询问是否强制关闭。工程关联失败时可用中文快捷方式启动。
 
 安装 [CharacterCreatorChineseInstaller.exe](dist/CharacterCreatorChineseInstaller.exe) 后，从“CharacterCreator 中文版”快捷方式启动。安装时默认勾选“使用 Character Creator 中文版打开 .ccProject 工程文件（当前用户）”，之后可双击工程打开。补丁只改变界面显示，不修改工程内容。直接启动原版 CharacterCreator.exe 仍使用原版界面。Windows 若已为 `.ccProject` 手动指定默认应用，需要在“打开方式”中选择汉化启动器；安装器不会覆盖该系统选择。
 
@@ -14,4 +18,4 @@
 
 按 Shift + ~（反引号键）可收集当前界面未翻译的文字，并保存到桌面。新增词典文件需放在 `ChineseLauncher/translations`，文件名以 `_zh.json` 结尾；重新启动软件后生效。
 
-升级前请保存工程并关闭 Character Creator，再运行安装包覆盖安装。已经运行的窗口需重新启动后才能使用新补丁。
+升级前请保存工程，建议关闭 Character Creator，再运行安装包覆盖安装。已经运行的窗口需重新启动后才能使用新补丁。
